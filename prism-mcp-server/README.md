@@ -73,7 +73,7 @@ Add the server to your `claude_desktop_config.json` (see `examples/claude_deskto
 }
 ```
 
-Restart Claude Desktop; the 45 Prism tools appear in the tools menu.
+Restart Claude Desktop; the 54 Prism tools appear in the tools menu.
 
 ## Use with the Anthropic API
 
@@ -122,7 +122,7 @@ A theme is a `:root` token swap over identical HTML and CSS. `get_theme_palette 
 
 ---
 
-## Tools (45)
+## Tools (54)
 
 ### Discovery & search (12)
 | Tool | Purpose |
@@ -232,7 +232,30 @@ Prism's terminal facets: everything [`prism-term`](../prism-term) draws in a ter
 
 **Record shape (schema 2).** Module code lives once, in the catalog's top-level `sources` map (`{ "prism-term/src/facets/…/x.js": "<ES module source>" }`), together with the `"_"` gallery helpers those modules import; a facet record points at its code through `module`, and several facets can share one module (for example the spinners in `loaders/originals.js`). The server resolves each facet's `source` as `sources[module]`, falling back to the per-facet `source` of a schema-1 catalog so older islands still load, and keeps the strings shared rather than copied per facet. `get_terminal_facet` returns that `source` plus `helpers`: each `"_"` helper in the facet's `imports` (resolved relative to `module`) that is present in `sources`, followed by any helpers those re-export. List and search results never carry code.
 
-Full parameter schemas are returned by `tools/list`. Per-tool example calls live in [`examples/`](./examples).
+### Prism Control Smart Deck — preferences (9)
+Tell **Prism Control's Smart Deck** (the one profile whose Smart Keys and Smart Dials Prism draws from what is on screen) what the user likes, in plain terms: "big icons", "camera on the left dial", "never show titles on stream", "keep Undo on that key in VS Code". Through Prism Control's `smart` named pipe (API v1; `prism-control/src/PrismControl.Smart/Control/`, client `utils/smart-pipe-client.js`).
+| Tool | Purpose |
+|------|---------|
+| `smart_status` | Reachable? "Allow AI preferences" on? Paired? Pending prompt (with its code)? What the deck follows (app, pack, context), decks with Smart slots (virtual decks can't approve), undo depth. Never errors: `reachable: false` with the reason when the channel is off. |
+| `smart_pair` | Start pairing (the top-left Smart Key of each physical deck shows **ALLOW AI?** and a 4-digit code; the user **holds** it 1.5 s) or poll it (`pending` · `approved` · `denied` · `expired`). |
+| `smart_get_prefs` | The preferences: on/off, label size, big icons, streamer-safe, paging, dial-by-category, app-switch delay, per-app pins and hidden verbs, plus the allowed values. |
+| `smart_set_pref` | Change several at once: `labelSize`, `bigIcons`, `streamerSafe`, `paging`, `dialCategories {camera: "left"}` (null unsets), `hidden {app, hide[], unhide[]}`, … Unknown keys are ignored and reported; `dryRun`. |
+| `smart_pin` | Pin a verb (key) or control (dial) of one app to a slot of a device kind, or `unpin`; validated against the pack, the context (optional) and the device grid. |
+| `smart_explain_slot` | "Why is this here?" for one Smart slot: what it shows, its binding, safety, the context rule that matched, the layout reason, whether it can run now. |
+| `smart_list` | `packs`, `contexts`, `verbs` (optionally in one context), `controls`, `devices` (connected decks + every kind's grid), `pins`, `history`. |
+| `smart_override` | A validated per-item user pack override (verb label/longLabel/glyph/monogram/priority/category, stricter safety, a keyboard-chord binding; control label/glyph/priority/category) written to `%APPDATA%\Prism\control\packs\<pack>.ai.json` (the user's own `<pack>.json` wins); `dryRun` first. |
+| `smart_undo` | Undo the last N AI changes (history 50). `changed_since` when the user edited the same thing afterwards: ask them before `force: true`. |
+
+**Consent and safety (enforced by Prism Control; the server only follows them).**
+1. **Off by default.** The pipe exists only while the user has switched **Allow AI preferences** on (Stream Deck app → a Smart Key → property inspector → AI preferences). Only then does Prism Control write the per-user discovery file `%APPDATA%\Prism\control\modules\smart\ingress.json` (`$PRISM_CONTROL_DIR` moves the root, `$PRISM_SMART_INGRESS` the file). **No file ⇒ `unreachable`**; the server never tries to switch anything on.
+2. **Per-user pipe + token.** `\\.\pipe\prism-control-smart-<128-bit hex>`: a current-user-only DACL, NETWORK denied, remote clients refused, a fresh name and 256-bit token on every start (re-read on every call; the first frame carries it and a wrong one is dropped unseen). The token is never logged, echoed or returned.
+3. **Approved on the device.** Only a 1.5 s **hold** on the glowing top-left Smart Key of a physical deck approves (a tap never does); Stream Deck Mobile, the Virtual Stream Deck and the MCP Deck never can (`no_physical_key`). Requests expire after 2 minutes; the PI can Deny or Revoke. Only `smart_status` and `smart_pair` work before approval.
+4. **Narrow by design.** Preferences, pins, hidden verbs and per-item overrides only. Overrides are validated like the packs load (no new errors) and may bind keyboard chords only — never text, macros, mouse, module or Sight bindings, never in display-only (online-competitive) packs, and safety only gets stricter. Nothing sends input, runs a verb or installs a profile.
+5. **Undo and audit.** Every change is undoable (50 steps) and audited (`%APPDATA%\Prism\control\modules\smart\audit.jsonl`, no secrets). 20 requests/s per session (`rate_limited` with `retryAfterMs`).
+
+Errors: `unreachable`, `ai_off`, `not_paired`, `no_physical_key`, `rate_limited`, `unknown_pack`, `unknown_item`, `unknown_context`, `not_in_context`, `unknown_device`, `invalid_slot`, `nothing_pinned`, `not_allowed`, `invalid_chord`, `invalid_override`, `safe_mode`, `changed_since`, `nothing_to_undo`.
+
+Full parameter schemas are returned by `tools/list` (the smart tools also carry MCP `annotations`: read-only, destructive, idempotent). Per-tool example calls live in [`examples/`](./examples).
 
 ---
 
@@ -288,7 +311,7 @@ prism-mcp-server/
 node --test          # or: npm test
 ```
 
-240 tests cover every tool (incl. the advanced-search & variant-matrix tools, the 5 terminal-catalog tools, `recommend_effects` and intent reading, the `themeSensitive` facet, the closed vocabularies, `compose` with fixed, Auto and custom palettes, standalone documents and the backdrop template, the `apply` guide, the 6 Collections tools + `export_collection` formats, the 3 AWS icon tools against a fixture sprite and the real one, the AWS diagram tools against the real kit and gallery specs (the security and IPv6 families, tables, flows, IPv6 packets, two-line notes, the gallery index), and the 2 theme tools against the real engine, top bar pairs included), the CSS/compose/validate utilities, the canonical theme token maps, the `CollectionStore`, the `TerminalCatalogStore` (island vs. JSON fallback, malformed or missing sources, hot reload, schema 1 per-facet source vs. schema 2 shared `sources` with helper resolution), the JSON-RPC protocol layer and the server instructions, and loading the real `Prism.html` islands and the real `prism-term` catalog (run commands for this site). The PNG export test skips when no Chrome or Edge can draw.
+253 tests cover every tool (incl. the 9 Smart Deck tools over a fake Prism Control pipe, the advanced-search & variant-matrix tools, the 5 terminal-catalog tools, `recommend_effects` and intent reading, the `themeSensitive` facet, the closed vocabularies, `compose` with fixed, Auto and custom palettes, standalone documents and the backdrop template, the `apply` guide, the 6 Collections tools + `export_collection` formats, the 3 AWS icon tools against a fixture sprite and the real one, the AWS diagram tools against the real kit and gallery specs (the security and IPv6 families, tables, flows, IPv6 packets, two-line notes, the gallery index), and the 2 theme tools against the real engine, top bar pairs included), the CSS/compose/validate utilities, the canonical theme token maps, the `CollectionStore`, the `TerminalCatalogStore` (island vs. JSON fallback, malformed or missing sources, hot reload, schema 1 per-facet source vs. schema 2 shared `sources` with helper resolution), the JSON-RPC protocol layer and the server instructions, and loading the real `Prism.html` islands and the real `prism-term` catalog (run commands for this site). The PNG export test skips when no Chrome or Edge can draw.
 
 ---
 

@@ -13,6 +13,7 @@
 
 import { CatalogStore } from './utils/catalog.js';
 import { TerminalCatalogStore, resolveTerminalPaths } from './utils/terminal-catalog.js';
+import { SmartPipeClient } from './utils/smart-pipe-client.js';
 import { CollectionStore } from './utils/collections.js';
 import { buildTools, ToolError } from './tools/index.js';
 import { createLogger } from './utils/logger.js';
@@ -31,6 +32,8 @@ export class PrismMCPServer {
    *                         is found next to catalogPath (Prism.html's
    *                         #prism-terminal-catalog island, else
    *                         prism-term/catalog/terminal-catalog.json)
+   *   smartControl / smartIngressPath  Prism Control's Smart Deck pipe client or its ingress.json (default:
+   *                             %APPDATA%\Prism\control\modules\smart\ingress.json, $PRISM_CONTROL_DIR, $PRISM_SMART_INGRESS)
    */
   constructor(catalogPath, opts = {}) {
     if (!catalogPath) throw new Error('PrismMCPServer requires a catalogPath');
@@ -50,6 +53,8 @@ export class PrismMCPServer {
       watch: opts.watch !== false,
       logger: this.logger,
     });
+    this.smartControl = opts.smartControl || new SmartPipeClient({ ingressPath: opts.smartIngressPath });
+    this.clientName = null;
     this.tools = buildTools();
     this.toolMap = new Map(this.tools.map((t) => [t.name, t]));
     this.initialized = false;
@@ -104,6 +109,7 @@ export class PrismMCPServer {
 
   onInitialize(params) {
     this.initialized = true;
+    this.clientName = (params && params.clientInfo && params.clientInfo.name) || null;
     const clientProto = params && params.protocolVersion;
     this.logger.info(`initialize from client (protocol ${clientProto || 'unspecified'})`);
     return {
@@ -139,7 +145,7 @@ export class PrismMCPServer {
     this.requestCount++;
     this.logger.debug(`tools/call ${params.name} args=${safeJson(args)}`);
     try {
-      const out = await tool.handler(args, { store: this.store, collections: this.collections, terminal: this.terminal, logger: this.logger });
+      const out = await tool.handler(args, { store: this.store, collections: this.collections, terminal: this.terminal, smartControl: this.smartControl, clientName: this.clientName, logger: this.logger });
       const ms = Date.now() - started;
       this.logger.info(`tool ${params.name} ok (${ms}ms)`);
       return {
@@ -209,6 +215,7 @@ export function serverInstructions(store, terminal) {
     'THEMES: a theme is a :root token swap over identical html and css. get_theme_palette { theme } gives the :root css, rootAttributes and autoCss; get_component_variants and get_variants_for_theme show components across themes; derive_theme turns one brand color into a contrast-safe dark and light palette (pass its { dark, light } to compose as tokens); check_theme_contrast audits any token map or shipped theme (on-fill inks, --control-line, the top bar included).',
     'AWS DIAGRAMS: get_diagram_spec with no id lists the gallery by feature (tables, flows, v6, two-line notes, poster); get_diagram_spec { id } returns an editable JSON spec. resolve_aws_icon maps any name (text, CloudFormation, Terraform, draw.io, Mermaid, PlantUML) to an icon id; containers such as a security group are frames (groups kind sg). build_diagram compiles a spec (flows for the request path, tables for security group, network ACL and route rules whose rows light per packet, v6 for IPv6 packets, two-line notes for dual-stack CIDRs) and returns lint; lint_diagram checks layout; export_diagram writes svg (animated, still or a moment), png, storyboard, drawio or mermaid; import_diagram reads draw.io, Mermaid, PlantUML, D2, CloudFormation and Terraform (rules: true draws security group tables).',
     `TERMINAL: the prism-term catalog of command-line facets${term ? ` (${term.facetCount} facets in ${term.galleryCount} galleries)` : ''}: spinners, progress bars and counters, charts, TUI controls, ops views and scenes. list_terminal_galleries to start, search_terminal_facets or list_terminal_facets (maxGlyphs and maxColor keep to what the target terminal can draw, maxWidth / maxHeight to its size), get_terminal_facet for the module source and the run commands (usage.cli, usage.npx, usage.curl).`,
+  'Prism Control SMART DECK tools (smart_*) set Smart Deck preferences in plain terms (big icons, label size, streamer-safe, "camera on the left dial", hidden or pinned verbs per app, validated per-item pack overrides) and explain why a slot shows what it shows. Flow: smart_status → if reachable:false, "Allow AI preferences" is off (only the user can switch it on; never try to enable it) → smart_pair, tell the user the 4-digit code and wait until they hold the glowing top-left Smart Key for 1.5 s → smart_get_prefs / smart_list → smart_set_pref / smart_pin / smart_override (dryRun first for overrides) → smart_undo if the user dislikes it. They never send input, run verbs or install profiles.',
     'OTHER: saved searches (create_saved_search), collections (create_collection, export_collection), and facet authoring (validate_facet, create_facet).',
   ].join('\n');
 }
