@@ -78,7 +78,7 @@ test('gamelink: nothing binds, reads or writes until enabled; disabled = the dem
     const disc = parseGameLinkFile(fs.readFileSync(t.gl.file, 'utf8'));
     assert.deepEqual(disc, { port, tokens: { cs2: CS2, companion: COMP } });
     const raw = JSON.parse(fs.readFileSync(t.gl.file, 'utf8'));
-    assert.equal(raw.pid, process.pid); assert.equal(raw.baseUrl, `http://127.0.0.1:${port}`); assert.equal(raw.plugin, 'com.jeremyfhall.prism');
+    assert.equal(raw.pid, process.pid); assert.equal(raw.baseUrl, `http://127.0.0.1:${port}`); assert.equal(raw.plugin, 'com.k33bz.prism');
     if (process.platform !== 'win32') assert.equal(fs.statSync(t.gl.file).mode & 0o777, 0o600);
     await t.gl.configure({ enabled: false });
     assert.equal(t.gl.status().listening, false);
@@ -251,7 +251,7 @@ test('gamelink: port policy — the wanted port, else the next nine; the port th
   // a fresh client reads the persisted port + tokens (the CS2 cfg keeps working across restarts)
   const dir2 = tmpdir();
   try {
-    fs.writeFileSync(path.join(dir2, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.jeremyfhall.prism', api: 1, port: 40123, tokens: { cs2: CS2, companion: COMP } }));
+    fs.writeFileSync(path.join(dir2, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.k33bz.prism', api: 1, port: 40123, tokens: { cs2: CS2, companion: COMP } }));
     const gl2 = createGameLink({ dir: dir2, port: 0 });
     await gl2.configure({ enabled: true });
     assert.equal((await req(gl2.port, 'GET', '/v1/health', { token: COMP })).status, 200, 'the persisted companion token');
@@ -501,14 +501,14 @@ test('gamelink: the persisted port — a fallback that worked is reused, a clear
   await new Promise((r) => blocker.close(r));
   try {
     // a fresh client (a plugin restart) starts on the persisted fallback, so an installed cfg keeps working
-    fs.writeFileSync(path.join(dir, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.jeremyfhall.prism', api: 1, port: base + 3, tokens: { cs2: CS2, companion: COMP } }));
+    fs.writeFileSync(path.join(dir, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.k33bz.prism', api: 1, port: base + 3, tokens: { cs2: CS2, companion: COMP } }));
     const g2 = createGameLink({ dir, defaultPort: base, steam, platform: 'linux' });
     await g2.configure({ enabled: true });
     assert.equal(g2.status().port, base + 3, 'the persisted port, first');
     assert.equal((await req(base + 3, 'GET', '/v1/health', { token: COMP })).status, 200);
     await g2.stop();
     // a persisted port outside the fallback range (an old custom port) is not reused
-    fs.writeFileSync(path.join(dir, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.jeremyfhall.prism', api: 1, port: base + 40 > 65535 ? base - 40 : base + 40, tokens: { cs2: CS2, companion: COMP } }));
+    fs.writeFileSync(path.join(dir, 'gamelink.json'), JSON.stringify({ v: 1, plugin: 'com.k33bz.prism', api: 1, port: base + 40 > 65535 ? base - 40 : base + 40, tokens: { cs2: CS2, companion: COMP } }));
     const g3 = createGameLink({ dir, defaultPort: base, steam, platform: 'linux' });
     await g3.configure({ enabled: true });
     assert.equal(g3.status().port, base, 'the default port');

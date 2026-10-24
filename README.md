@@ -8,7 +8,7 @@ Made by [crazy54](https://github.com/crazy54) (Jeremy Francis Hall) · modified 
 
 **[prism.k33bz.com](https://prism.k33bz.com)** · [open the gallery](https://prism.k33bz.com/Prism.html)
 
-A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **435 terminal facets** ([prism-term](./prism-term)) and **224 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
+A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **435 terminal facets** ([prism-term](./prism-term)) and **372 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
 
 ![Effects](https://img.shields.io/badge/effects-3687-ff9900) ![Galleries](https://img.shields.io/badge/galleries-18-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Offline](https://img.shields.io/badge/offline-100%25-3fb950) ![MCP](https://img.shields.io/badge/MCP-server%20included-c879ff) ![Single file](https://img.shields.io/badge/single%20file-HTML-e0a52b)
 
@@ -27,6 +27,7 @@ This is [k33bz/Prism](https://github.com/k33bz/Prism), a fork of [crazy54/Prism]
 - **Upstream's Refraction design language** (from its `feat/prism-design-language` branch): the Prism theme (Night and Day, with the `--rf-*` token layer) as a skin, its 46 Refraction signature facets in 14 galleries, and its accessibility labels on existing tiles. A per-gallery token layer resolves every `--rf-*` those facets read under every other theme too.
 - **Git-derived metadata:** every catalog record carries `addedOn`, `updatedOn` and `author` mined from history, the New Facets page is built from those dates with an adjustable window, and Search filters and sorts by author.
 - **From upstream's `feat/prism-design-language` branch:** [prism-term](./prism-term) (the terminal engine and its catalog), [Prism Deck](./prism-deck) (the Stream Deck engine, catalog and plugin), the Terminal and Stream Deck pages in `Prism.html`, the five terminal tools in the MCP server and the redesigned [website](./website), all by Jeremy Hall. The fork points them at [prism.k33bz.com](https://prism.k33bz.com), keeps the site free of monitoring and third-party requests, and adds an **AI console** to Prism Deck: keys, spans, whole-deck moments and two profiles after the owner's own Stream Deck console for coding agents ([`prism-deck/docs/ai-console.md`](./prism-deck/docs/ai-console.md)).
+- **From upstream's `main` (October 2026):** [Prism Control](./prism-control), its Game Link for Counter-Strike 2 and 136 new glyphs in Prism Deck, the Game Link demo page, and the nine Smart Deck preference tools in the MCP server, all by Jeremy Hall. The deck plugin id stays `com.k33bz.prism` here.
 
 Every facet records who introduced it (`author`: `crazy54` upstream, `k33bz` fork), so attribution travels with the catalog rather than living in this paragraph.
 
@@ -58,21 +59,32 @@ In Windows PowerShell 5, type `curl.exe` instead of `curl`. From a clone, `cd pr
 
 ## Prism Deck, for Stream Deck
 
-The third catalog lives on hardware: **224 Stream Deck facets** in 8 galleries (Themes, Icons, Motion, Spans, Dials & Strips, Screens, Apps, Games) for **30 devices**, from the Stream Deck Mini to the Stream Deck + and + XL and the Corsair Galleon 100 SD. Keys animate, art spans neighboring keys (the gaps behind the bezel are hidden pixels), dials and touch strips get their own segments, and the Galleon's screen gets live dashboards. Every frame is deterministic SVG, drawn by the zero-dependency [`prism-deck`](./prism-deck) engine.
+The third catalog lives on hardware: **372 Stream Deck facets** in 9 galleries (Themes, Icons, Motion, Spans, Dials & Strips, Screens, Apps, Games, Game Link) for **30 devices**, from the Stream Deck Mini to the Stream Deck + and + XL and the Corsair Galleon 100 SD. Keys animate, art spans neighboring keys (the gaps behind the bezel are hidden pixels), dials and touch strips get their own segments, and the Galleon's screen gets live dashboards. Every frame is deterministic SVG, drawn by the zero-dependency [`prism-deck`](./prism-deck) engine.
 
 - **The Stream Deck app:** the Prism Deck plugin (`com.k33bz.prism.streamDeckPlugin`), one icon pack per theme, and ready-made profiles, including the two **AI console** profiles (MK.2 and XL). Downloads at [prism.k33bz.com/deck/](https://prism.k33bz.com/deck/); see [Getting started](./prism-deck/README.md#getting-started).
 - **Linux:** the plugin runs in OpenDeck, StreamController gets page bundles, and Prism Deck Direct is a zero-dependency hidraw driver ([`prism-deck/docs/linux.md`](./prism-deck/docs/linux.md)).
 - **The browser:** the **Stream Deck** page in `Prism.html` (offline, from the island) and [prism.k33bz.com/deck/](https://prism.k33bz.com/deck/) play the real engine on virtual devices.
 - **Code:** `import { render, findFacet } from 'prism-deck'`.
 - **The AI console** (Apps › AI Console, plus three whole-deck moments in Spans): the thinking orb, one key per agent session, the permission prompt with Deny, Screen and hold-to-Allow keys, prompt routing, agent and job status tiles, a page key, an agent's question flowed across a row with its answers below, a work stream, confetti, an attention ripple and an outrun screensaver ([`prism-deck/docs/ai-console.md`](./prism-deck/docs/ai-console.md)).
+- **Game Link** (the Game Link gallery, plus CS2 profiles for seven devices): Counter-Strike 2 on the whole deck through Valve's Game State Integration, health on the keys, a whiteout when flashed, light for every kill. A fictional match replays in the browser at [prism.k33bz.com/deck/game-link.html](https://prism.k33bz.com/deck/game-link.html); the sources, including the bridge that reads Prism Control's data API, are described in [`prism-deck/src/apps/sources/README.md`](./prism-deck/src/apps/sources/README.md).
 
-Upstream's MCP server also has deck tools (design, layouts, exports, live edits); they are not in this fork's server yet.
+Upstream's MCP server also has deck tools (design, layouts, exports, live edits); they are not in this fork's server yet. Its nine Smart Deck preference tools for Prism Control (`smart_*`) are.
+
+---
+
+## Prism Control, a native plugin for the Stream Deck app
+
+[`prism-control/`](./prism-control) is upstream's Prism Control, a C#/.NET plugin for Elgato's Stream Deck app on Windows, carried here as it ships upstream. It turns a deck into a control surface for the PC in Prism's Refraction look: the **Smart Deck** (one profile whose Smart Keys and Smart Dials follow the app on screen, with packs for browsers, VS Code, OBS, Discord, Spotify, the Windows shell and more), **Prism Sight**, the browser, Windows and AI modules, **Game Link** for Counter-Strike 2 over Valve's Game State Integration, 136 glyphs, app themes (a player drawn in its own app's look), and a read-only loopback **data API** (system stats, now playing with album art, audio levels and spectrum, microphone, cooling) that Prism Deck reads through its `prism-control` source.
+
+- **Requires** Windows and the Elgato Stream Deck app. It is built with the .NET SDK by `prism-control/tools/build.ps1`, not by this repository's site build; nothing here compiles, packages or runs it.
+- **Docs:** [`prism-control/docs/api.md`](./prism-control/docs/api.md) (the data API: discovery file, auth handshake, endpoints, cadence), [`architecture.md`](./prism-control/docs/architecture.md) (solution layout, runtime, modules, the update scheduler, rendering, security notes) and [`authoring-actions.md`](./prism-control/docs/authoring-actions.md) (the action contract).
+- **In this fork** the physical deck is driven by the owner's own `deckd` daemon over raw HID, so Prism Control is here for parity with upstream and as a reference; its nine Smart Deck preference tools (`smart_*`) are in the MCP server.
 
 ---
 
 ## Install the MCP server
 
-The [Model Context Protocol](https://modelcontextprotocol.io) lets an AI agent call tools over a well-defined resource. The bundled server exposes Prism's catalogs as **45 tools** (discovery and intent-based recommendations, themed composition, facet creation, saved collections, AWS icons and diagrams, theme derivation, and the terminal catalog), so an agent can go from *"give me a pulsing KPI card with a wind background"* to **discovered, composed, deduplicated, validated HTML/CSS** in one turn.
+The [Model Context Protocol](https://modelcontextprotocol.io) lets an AI agent call tools over a well-defined resource. The bundled server exposes Prism's catalogs as **54 tools** (discovery and intent-based recommendations, themed composition, facet creation, saved collections, AWS icons and diagrams, theme derivation, the terminal catalog, and Prism Control's Smart Deck preferences), so an agent can go from *"give me a pulsing KPI card with a wind background"* to **discovered, composed, deduplicated, validated HTML/CSS** in one turn.
 
 It has **zero runtime dependencies** (pure Node.js ≥ 18) and speaks MCP JSON-RPC 2.0 over **stdio** — the transport Claude Desktop, Claude Code, and the Anthropic API use to launch a local MCP server as a subprocess.
 
@@ -93,7 +105,7 @@ There is **nothing to `npm install`** — the server has no dependencies. It run
 # Print catalog stats and exit (no server) — confirms it can read Prism.html
 node cli.js info --catalog ../Prism.html
 
-# List the 45 tools it exposes
+# List the 54 tools it exposes
 node cli.js tools
 
 # Run the server over stdio (Ctrl-C to stop). This is what a client launches.
@@ -122,7 +134,7 @@ Use **absolute paths** everywhere below — clients launch the server from their
 claude mcp add prism -- node /ABS/PATH/prism/prism-mcp-server/cli.js start --catalog /ABS/PATH/prism/Prism.html
 ```
 
-Then `claude mcp list` should show `prism`, and the 45 tools become available in your session. Remove it with `claude mcp remove prism`.
+Then `claude mcp list` should show `prism`, and the 54 tools become available in your session. Remove it with `claude mcp remove prism`.
 </details>
 
 <details>
@@ -201,7 +213,7 @@ Options:
 
 Logs go to **stderr** (stdout is reserved for the JSON-RPC channel), so they never corrupt the MCP protocol stream. Verbosity is also settable via `PRISM_MCP_LOG_LEVEL`. A `--port` flag is accepted but ignored — this build is stdio-only; add an HTTP/SSE transport by implementing one against `PrismMCPServer`.
 
-### The 45 tools
+### The 54 tools
 
 | Group | Tools |
 |---|---|
@@ -212,6 +224,7 @@ Logs go to **stderr** (stdout is reserved for the JSON-RPC channel), so they nev
 | **Content creation (3)** | `create_facet` · `update_facet` · `validate_facet` |
 | **Catalog management (3)** | `get_catalog_metadata` · `export_collection` (`bundle`/`document`/`schema`) · `get_token_reference` |
 | **AWS icons (3)** | `search_aws_icons` · `get_aws_icon` (the official AWS Architecture Icons, as standalone SVG or sprite symbols) · `resolve_aws_icon` (draw.io, Mermaid, PlantUML, Python diagrams, CloudFormation or Terraform names to an icon id) |
+| **Smart Deck (9)** | `smart_status` · `smart_pair` · `smart_get_prefs` · `smart_set_pref` · `smart_pin` · `smart_explain_slot` · `smart_list` · `smart_override` · `smart_undo` (Prism Control's Smart Deck preferences over its per-user pipe: Windows, with the plugin running and "Allow AI preferences" switched on; `reachable: false` otherwise) |
 | **Collections & favorites (6)** | `list_collections` · `get_collection` · `create_collection` · `add_to_collection` · `remove_from_collection` · `delete_collection` |
 | **Terminal catalog (5)** | `list_terminal_galleries` · `list_terminal_facets` · `search_terminal_facets` (filter by what the target terminal can draw: `maxGlyphs`, `maxColor`, a size budget) · `get_terminal_facet` (params, run commands, module source and helpers, a plain-text preview) · `get_terminal_catalog_stats`. They read the `#prism-terminal-catalog` island, else `prism-term/catalog/terminal-catalog.json`, and report `unavailable` when neither exists |
 | **AWS diagrams (5)** | `import_diagram` (draw.io, Mermaid, PlantUML, D2, CloudFormation or Terraform into a kit spec and svg; `rules` draws security group tables) · `export_diagram` (a kit diagram to draw.io, Mermaid, svg, a still or PNG at any moment, or a storyboard of its steps) · `build_diagram` (a JSON diagram spec with flows, rules and routes tables, IPv6 packets and two-line notes to a standalone SVG and the gallery svg, with the kit's checks, layout lint and the compiled story) · `lint_diagram` (layout findings for a spec or a gallery diagram) · `get_diagram_spec` (any gallery diagram's JSON spec, or the gallery listed by the primitives each uses) |
@@ -281,7 +294,7 @@ cd prism-mcp-server
 # Drive search -> get -> compose end to end against the real catalog
 node examples/quickstart.mjs ../Prism.html
 
-# Run the bundled Node-native test suite (240 tests, zero deps)
+# Run the bundled Node-native test suite (253 tests, zero deps)
 node --test test/*.test.js
 ```
 
@@ -406,15 +419,16 @@ The MCP server's `compose` / `compose_with_template` tools do all of this for yo
 ├── Prism.html              ← the whole tool: UI + all galleries + the JSON islands (web, terminal, deck)
 ├── README.md               ← you are here
 ├── prism-term/             ← the terminal engine, its 435-facet catalog, CLI, curl-site builder, terminal color schemes
-├── prism-deck/             ← the Stream Deck engine, its 224-facet catalog, plugin and profile builders, Linux driver
+├── prism-deck/             ← the Stream Deck engine, its 372-facet catalog, plugin and profile builders, Linux driver
+├── prism-control/          ← upstream's native Windows plugin for the Stream Deck app (C#/.NET): Smart Deck, Sight, Game Link, data API; docs/
 ├── website/                ← prism.k33bz.com: landing page, /terminal/, /deck/; `node website/build.mjs site-dist`
-├── prism-mcp-server/       ← the MCP server (zero-dependency Node, 45 tools)
+├── prism-mcp-server/       ← the MCP server (zero-dependency Node, 54 tools)
 │   ├── cli.js                 prism-mcp CLI (start / info / tools / help)
 │   ├── index.js               PrismMCPServer (JSON-RPC dispatch) + StdioTransport
-│   ├── tools/index.js         the tool definitions (tools/terminal.js: the 5 terminal tools)
+│   ├── tools/index.js         the tool definitions (tools/terminal.js: the 5 terminal tools; tools/smart.js: the 9 Smart Deck tools)
 │   ├── utils/                 catalog store, collections, themes mirror, theme application, intent reading, AWS icons and diagrams, css/compose/validate, logger
 │   ├── examples/              per-tool example calls + Claude Desktop / Anthropic API configs
-│   ├── test/                  Node-native test suite (240 tests)
+│   ├── test/                  Node-native test suite (253 tests)
 │   └── README.md              server internals & architecture
 ├── catalog/                ← the catalog + the maintenance pipeline
 │   ├── manifest.json          full catalog (mirror of the island)
@@ -467,7 +481,7 @@ node catalog/_check_facets.mjs        # per-facet render / animation / reduced-m
 
 ## The website
 
-[prism.k33bz.com](https://prism.k33bz.com) is built from [`website/`](./website) by `node website/build.mjs site-dist` (Node.js 18+, no `npm install`) and published by `.github/workflows/pages.yml` on every push to `main`. It serves the landing page, `Prism.html`, the terminal catalog (`/terminal/`) and its curl site (`/tty`, `/t/<gallery>`, `/f/<facet>`), the Stream Deck page (`/deck/`) with the plugin, icon pack and profile downloads, and the `prism-term` tarball for `npx`. Every count on it is filled from the catalogs at build time. The site has no analytics or monitoring and loads nothing from another origin; the build fails if a page would. Details: [`website/README.md`](./website/README.md).
+[prism.k33bz.com](https://prism.k33bz.com) is built from [`website/`](./website) by `node website/build.mjs site-dist` (Node.js 18+, no `npm install`) and published by `.github/workflows/pages.yml` on every push to `main`. It serves the landing page, `Prism.html`, the terminal catalog (`/terminal/`) and its curl site (`/tty`, `/t/<gallery>`, `/f/<facet>`), the Stream Deck page (`/deck/`) with the plugin, icon pack and profile downloads and its Game Link demo (`/deck/game-link.html`), and the `prism-term` tarball for `npx`. Every count on it is filled from the catalogs at build time. The site has no analytics or monitoring and loads nothing from another origin; the build fails if a page would. Details: [`website/README.md`](./website/README.md).
 
 ---
 

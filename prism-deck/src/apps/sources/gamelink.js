@@ -44,7 +44,7 @@ import { stable } from './_source.js';
 import { controlPath } from '../../plugin/paths.js';
 
 export const GAMELINK_API = 1;
-export const GAMELINK_PLUGIN = 'com.jeremyfhall.prism';
+export const GAMELINK_PLUGIN = 'com.k33bz.prism';
 export const DEFAULT_PORT = 38140;
 export const PORT_TRIES = 10;                 // 38140 … 38149
 export const GAMELINK_LIMITS = Object.freeze({ cs2Bytes: 64 * 1024, companionBytes: 256 * 1024, requestsPerSec: 50, requestBurst: 100, staleMs: 15_000, discoverMs: 5000 });

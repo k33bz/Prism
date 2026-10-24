@@ -161,7 +161,18 @@ export function parseModule(src, file) {
       if (n1.value === 'let' || n1.value === 'var') fail(`export ${n1.value} (a re-assignable export) — use const or a getter function`);
       if (n1.value === 'const') {
         if (at(k + 2).type !== 'name') fail('destructuring export const is not supported by the site bundler');
-        own.set(at(k + 2).value, at(k + 2).value); cut.push([S[k], S[k]]); continue;
+        own.set(at(k + 2).value, at(k + 2).value);
+        // every declarator of `export const a = 1, b = 2;` is an export: walk the statement at its own bracket
+        // depth (initializers keep their commas inside (), [] and {}; strings, templates and regexes are one token)
+        for (let j = k + 3, d = 0; j < S.length; j++) {
+          const { type: ty, value: v } = at(j);
+          if (ty === 'punct' && (v === '(' || v === '[' || v === '{')) d++;
+          else if (ty === 'punct' && (v === ')' || v === ']' || v === '}')) { if (--d < 0) break; }
+          else if (d === 0 && v === ';') break;
+          else if (d === 0 && ty === 'name' && (v === 'export' || v === 'import')) break;
+          else if (d === 0 && v === ',' && at(j + 1)?.type === 'name' && at(j + 2)?.value === '=') own.set(at(j + 1).value, at(j + 1).value);
+        }
+        cut.push([S[k], S[k]]); continue;
       }
       if (n1.value === 'function' || n1.value === 'class' || n1.value === 'async') {
         let j = k + 1; if (at(j).value === 'async') j++; j++; if (at(j).value === '*') j++;

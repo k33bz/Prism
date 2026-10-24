@@ -84,7 +84,9 @@ export function packPlan(themeId, { glyphs } = {}) {
         list.push({
           glyph: g.id, facet, state, stateName, mode, base, animated: g.loop > 0,
           name: `${g.title}${stateName ? ` · ${titleCase(stateName)}` : ''} · ${mode === 'light' ? 'Day' : 'Night'}`,
-          tags: [...new Set([...(g.tags || []), g.category, stateName, MODE_NAME[mode], theme.id, 'prism'].filter(Boolean).map((t) => String(t).toLowerCase()))],
+          // "animated" and "still" are the pack's own file tags (the GIF and its PNG twin get them below); a glyph's
+          // search tags must not claim them, or a static file is tagged animated (the gif glyph lists "animated").
+          tags: [...new Set([...(g.tags || []), g.category, stateName, MODE_NAME[mode], theme.id, 'prism'].filter(Boolean).map((t) => String(t).toLowerCase()))].filter((t) => t !== 'animated' && t !== 'still'),
         });
       });
     }
