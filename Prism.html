@@ -238483,6 +238483,9 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
 .tm-name-row{display:flex;align-items:center;gap:8px;min-width:0}
 .tm-name{flex:1;min-width:0;margin:0;font-size:13.5px;line-height:1.35;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tm-kind{flex:none;font:600 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--g);padding:4px 6px;border-radius:4px;background:rgba(var(--grgb),.11)}
+.tm-new{flex:none;font:700 9.5px/1 var(--mono);letter-spacing:.12em;color:var(--ink);padding:3px 5px;border-radius:4px;border:1px solid rgba(var(--accent-rgb),.75);background:rgba(var(--accent-rgb),.16)}
+.tm-chip.tm-newchip{--grgb:var(--accent-rgb);--gv:var(--accent);--g:var(--ink);height:34px;border-color:rgba(var(--accent-rgb),.55);color:var(--ink)}
+.tm-tile.is-new{border-color:rgba(var(--accent-rgb),.55)}
 .tm-desc{margin:0;font-size:12px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
 .tm-foot{display:flex;gap:8px;align-items:center;font:10.5px/1.2 var(--mono);color:var(--dim);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
 .tm-foot .tk{width:16px;height:2px;border-radius:2px;background:var(--gv);flex:none}
@@ -238654,6 +238657,7 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
       <div class="tm-row">
         <label class="tm-search"><span class="tm-sr">Search terminal facets</span><i data-icon="search"></i><input id="tm-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search 434 terminal facets"><kbd aria-hidden="true">/</kbd></label>
         <label class="tm-sel"><span>Kind</span><select id="tm-kind"><option value="">All kinds</option></select></label>
+        <button type="button" class="tm-chip tm-newchip" id="tm-new" aria-pressed="false" hidden><span class="tk"></span>New<small id="tm-new-n"></small></button>
         <label class="tm-sel"><span>Works in</span><select id="tm-runs"><option value="">Any terminal</option><option value="256">256-color terminals</option><option value="16">16-color terminals</option><option value="ascii">7-bit ASCII terminals</option></select></label>
         <span class="tm-spacer"></span>
         <button type="button" class="tm-btn is-ghost" id="tm-motion" hidden></button>
@@ -238899,7 +238903,19 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
   const byFacet = new Map(), galleryById = new Map();
   let NIGHT = 'prism-dark', DAY = 'prism-light', themeList = [];
   let motionPaused = false;
-  const state = { gallery: '', category: '', q: '', kind: '', runs: '' };
+  const state = { gallery: '', category: '', q: '', kind: '', runs: '', fresh: false };
+  let newInfo = { newest: null, n: 0 };
+  // "New" = facets whose `since` is the catalog's newest release; none when every facet shares one release.
+  function markNew(list) {
+    const part = (v) => String(v || '0').split('.').map((x) => parseInt(x, 10) || 0);
+    const cmp = (a, b) => { const x = part(a), y = part(b); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+    const vs = [...new Set(list.map((f) => f.since || '0.0.0'))].sort(cmp);
+    const newest = vs.length > 1 ? vs[vs.length - 1] : null;
+    let n = 0;
+    for (const f of list) if ((f._new = !!newest && (f.since || '0.0.0') === newest)) n++;
+    return { newest, n };
+  }
+
   const termTheme = () => (mode === 'day' ? DAY : NIGHT);
   const hex = (c) => '#' + ((c >>> 0) & 0xffffff).toString(16).padStart(6, '0');
 
@@ -238925,6 +238941,9 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
       f._coord = pad(g ? g._n : 0) + '.' + pad(seen[f.gallery], 3);
       byFacet.set(f.id, f);
     });
+    newInfo = markNew(facets);
+    for (const f of facets) if (f._new) { const g = galleryById.get(f.gallery); if (g) g._nNew = (g._nNew || 0) + 1; }
+    if (newInfo.n) { byId('tm-new').hidden = false; byId('tm-new-n').textContent = fmt(newInfo.n); byId('tm-new').title = fmt(newInfo.n) + ' facets new in ' + newInfo.newest; }
     document.querySelectorAll('[data-stat="facets"]').forEach((n) => { n.textContent = fmt(facets.length); });
     document.querySelectorAll('[data-stat="galleries"]').forEach((n) => { n.textContent = fmt(galleries.length); });
     byId('tm-q').placeholder = 'Search ' + fmt(facets.length) + ' terminal facets';
@@ -238985,6 +239004,7 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
     route.f = p.get('f') || '';
     if (galleryById.has(p.get('g'))) state.gallery = p.get('g');
     if (p.get('q')) { state.q = p.get('q'); byId('tm-q').value = state.q; }
+    if (p.get('new') === '1' && newInfo.n) state.fresh = true;
   }
   function writeRoute() {
     if (!SHELL || shellHash().split('?')[0] !== 'terminal') return;
@@ -238992,6 +239012,7 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
     if (detail.open && detail.rec) p.set('f', detail.rec.id);
     if (state.gallery) p.set('g', state.gallery);
     if (state.q) p.set('q', state.q);
+    if (state.fresh) p.set('new', '1');
     const qs = p.toString();
     try { SHELL.history.replaceState(SHELL.history.state, '', '#terminal' + (qs ? '?' + qs : '')); } catch (e) { /* ignore */ }
   }
@@ -239048,6 +239069,7 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
       if (state.gallery && f.gallery !== state.gallery) continue;
       if (state.category && f.category !== state.category) continue;
       if (state.kind && f.kind !== state.kind) continue;
+      if (state.fresh && !f._new) continue;
       if (!runsOn(f)) continue;
       const s = tokens.length ? score(f, tokens) : 1;
       if (s) out.push([s, f]);
@@ -239055,13 +239077,14 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
     if (tokens.length) out.sort((a, b) => b[0] - a[0] || a[1]._i - b[1]._i);
     return out.map((x) => x[1]);
   }
-  const isOverview = () => !state.gallery && !state.q && !state.kind && !state.runs;
+  const isOverview = () => !state.gallery && !state.q && !state.kind && !state.runs && !state.fresh;
   let qTimer = 0;
   byId('tm-q').addEventListener('input', (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); if (ready) update(); }, 120); });
   byId('tm-kind').addEventListener('change', (e) => { state.kind = e.target.value; update(); });
   byId('tm-runs').addEventListener('change', (e) => { state.runs = e.target.value; update(); });
+  byId('tm-new').addEventListener('click', () => { state.fresh = !state.fresh; update(); });
   byId('tm-clear').addEventListener('click', () => {
-    Object.assign(state, { gallery: '', category: '', q: '', kind: '', runs: '' });
+    Object.assign(state, { gallery: '', category: '', q: '', kind: '', runs: '', fresh: false });
     byId('tm-q').value = ''; byId('tm-kind').value = ''; byId('tm-runs').value = '';
     update();
   });
@@ -239118,14 +239141,14 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
     let el = tiles.get(f.id);
     if (el) return el;
     el = document.createElement('article');
-    el.className = 'tm-tile';
+    el.className = 'tm-tile' + (f._new ? ' is-new' : '');
     el.dataset.id = f.id;
     el.dataset.g = f.gallery;
     el.innerHTML = '<div class="tm-screen"><span class="tm-coord">' + esc(f._coord) + '</span>' + liveBadge(f) + placeholder(f) + '</div>'
-      + '<div class="tm-meta"><div class="tm-name-row"><h3 class="tm-name">' + esc(f.title) + '</h3><span class="tm-kind">' + esc(f.kind) + '</span></div>'
+      + '<div class="tm-meta"><div class="tm-name-row"><h3 class="tm-name">' + esc(f.title) + '</h3>' + (f._new ? '<span class="tm-new">NEW</span>' : '') + '<span class="tm-kind">' + esc(f.kind) + '</span></div>'
       + '<p class="tm-desc">' + esc(f.description) + '</p>'
       + '<div class="tm-foot"><span class="tk"></span><span>' + esc(f.category) + '</span><span>·</span><span>' + f.size.w + '×' + f.size.h + '</span>' + (f.glyphs === 'ascii' ? '<span>·</span><span class="ascii">ASCII</span>' : '') + '</div></div>'
-      + '<button type="button" class="tm-hit" data-open="' + esc(f.id) + '" aria-label="' + esc(f.title + ' — ' + f.galleryTitle + ', ' + f.category + '. ' + f.description) + '"></button>';
+      + '<button type="button" class="tm-hit" data-open="' + esc(f.id) + '" aria-label="' + esc(f.title + (f._new ? ' (new)' : '') + ' — ' + f.galleryTitle + ', ' + f.category + '. ' + f.description) + '"></button>';
     tiles.set(f.id, el);
     return el;
   }
@@ -239194,13 +239217,14 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
   function highlights(list, n) {
     const byCat = new Map();
     for (const f of list) { if (!byCat.has(f.category)) byCat.set(f.category, []); byCat.get(f.category).push(f); }
-    const lanes = [...byCat.values()], out = [];
+    // new facets lead each category lane, so the overview always shows what's new
+    const lanes = [...byCat.values()].map((l) => l.filter((f) => f._new).concat(l.filter((f) => !f._new))), out = [];
     for (let i = 0; out.length < n && lanes.some((l) => l.length > i); i++) for (const l of lanes) if (l[i] && out.length < n) out.push(l[i]);
     return out;
   }
   let gridCols = 0;
   function groupHead(g, n) {
-    return '<div class="tm-group" data-g="' + esc(g.id) + '"><div class="tm-group-t"><p class="tm-eyebrow"><b>' + pad(g._n) + ' / ' + esc(g.title) + '</b><i>·</i>' + fmt(g.count) + ' facets<i>·</i><span class="nc">' + esc(lambda(g.id)) + '</span></p><h3>' + esc(g.title) + '</h3><p class="b">' + esc(g.blurb) + '</p></div>'
+    return '<div class="tm-group" data-g="' + esc(g.id) + '"><div class="tm-group-t"><p class="tm-eyebrow"><b>' + pad(g._n) + ' / ' + esc(g.title) + '</b><i>·</i>' + fmt(g.count) + ' facets' + (g._nNew ? '<i>·</i>' + fmt(g._nNew) + ' new' : '') + '<i>·</i><span class="nc">' + esc(lambda(g.id)) + '</span></p><h3>' + esc(g.title) + '</h3><p class="b">' + esc(g.blurb) + '</p></div>'
       + (n < g.count ? '<button type="button" class="tm-btn" data-open-gallery="' + esc(g.id) + '">All ' + fmt(g.count) + icon('arrow-right') + '</button>' : '') + '</div>';
   }
   function renderGrid() {
@@ -239233,11 +239257,12 @@ dialog.tm-d[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
     const g = galleryById.get(state.gallery);
     let msg;
     if (isOverview()) msg = '<b>' + fmt(facets.length) + '</b> facets in <b>' + galleries.length + '</b> galleries — highlights from each';
-    else if (state.q) msg = '<b>' + fmt(list.length) + '</b> ' + (list.length === 1 ? 'facet matches' : 'facets match') + ' “' + esc(state.q) + '”' + (g ? ' in ' + esc(g.title) : '');
-    else msg = '<b>' + fmt(list.length) + '</b> ' + (list.length === 1 ? 'facet' : 'facets') + (g ? ' in ' + esc(g.title) + (state.category ? ' · ' + esc(state.category) : '') : '') + (state.kind || state.runs ? ' (filtered)' : '');
+    else if (state.q) msg = '<b>' + fmt(list.length) + '</b> ' + (state.fresh ? 'new ' : '') + (list.length === 1 ? 'facet matches' : 'facets match') + ' “' + esc(state.q) + '”' + (g ? ' in ' + esc(g.title) : '');
+    else msg = '<b>' + fmt(list.length) + '</b> ' + (state.fresh ? 'new ' : '') + (list.length === 1 ? 'facet' : 'facets') + (g ? ' in ' + esc(g.title) + (state.category ? ' · ' + esc(state.category) : '') : '') + (state.kind || state.runs ? ' (filtered)' : '');
     byId('tm-status').innerHTML = msg;
     byId('tm-empty').hidden = list.length > 0;
     byId('tm-clear').hidden = isOverview() && !state.category;
+    byId('tm-new').setAttribute('aria-pressed', String(state.fresh));
   }
   function renderNav() {
     document.querySelectorAll('[data-gchip]').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-gchip') === state.gallery)));
@@ -239763,6 +239788,12 @@ button,input,select{font:inherit;color:inherit}
 .dk-name-row{display:flex;align-items:center;gap:8px;min-width:0}
 .dk-name{flex:1;min-width:0;margin:0;font-size:13.5px;line-height:1.35;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dk-kind{flex:none;font:600 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--g);padding:4px 6px;border-radius:4px;background:rgba(var(--grgb),.11)}
+.dk-new{flex:none;font:700 9.5px/1 var(--mono);letter-spacing:.12em;color:var(--ink);padding:3px 5px;border-radius:4px;border:1px solid rgba(var(--accent-rgb),.75);background:rgba(var(--accent-rgb),.16)}
+.dk-tile.is-new{border-color:rgba(var(--accent-rgb),.55)}
+.dk-newbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 0}
+.dk-newbar p{margin:0;font-size:12.5px;color:var(--muted)}
+.dk-chip.dk-newchip{--grgb:var(--accent-rgb);--gv:var(--accent);--g:var(--ink);border-color:rgba(var(--accent-rgb),.55);color:var(--ink)}
+.dk-galleries-new .dk-tile:not(.is-new),.dk-galleries-new .no-new{display:none}
 .dk-desc{margin:0;font-size:12px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
 .dk-foot{display:flex;gap:8px;align-items:center;font:10.5px/1.2 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden}
 .dk-foot .tk{width:16px;height:2px;border-radius:2px;background:var(--gv);flex:none}
@@ -240073,7 +240104,19 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
   // ── state ──
   let cat = null, deck = null, web = null, reg = null, themeReg = null, devs = null;
   let facets = [], records = new Map(), galleries = [], themeList = [], glyphList = [];
-  const st = { devices: DEFAULT_DEVICES.slice(), theme: 'prism', modeChosen: null, show: 'layout', offset: 0, onStage: null };
+  const st = { devices: DEFAULT_DEVICES.slice(), theme: 'prism', modeChosen: null, show: 'layout', offset: 0, onStage: null, fresh: false };
+  let newInfo = { newest: null, n: 0 };
+  // "New" = facets whose `since` is the catalog's newest release; none when every facet shares one release.
+  function markNew(list) {
+    const part = (v) => String(v || '0').split('.').map((x) => parseInt(x, 10) || 0);
+    const cmp = (a, b) => { const x = part(a), y = part(b); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+    const vs = [...new Set(list.map((f) => f.since || '0.0.0'))].sort(cmp);
+    const newest = vs.length > 1 ? vs[vs.length - 1] : null;
+    let n = 0;
+    for (const f of list) if ((f._new = !!newest && (f.since || '0.0.0') === newest)) n++;
+    return { newest, n };
+  }
+
   let motionPaused = false;
   const deckMode = () => st.modeChosen || (mode === 'day' ? 'light' : 'dark');
   function themeMode(id) { const t = themeList.find((x) => x.id === id); const m = deckMode(); return t && t.modes && t.modes.length && !t.modes.includes(m) ? t.modes[0] : m; }
@@ -240098,6 +240141,7 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
     if (typeof web.showcaseLayout !== 'function') { notice('The Stream Deck runtime in this copy of Prism is older than this page; rebuild the deck island (prism-deck: npm run catalog && npm run island).'); return; }
     facets = reg.allFacets();
     for (const r of cat.facets) records.set(r.id, r);
+    newInfo = markNew(facets);
     galleries = (cat.galleries || []).filter((g) => g.count > 0);
     galleries.forEach((g, i) => { g._n = i + 1; g._stop = stopFor(g.hue); });
     themeList = cat.themes || [];
@@ -240135,6 +240179,7 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
     const d = (p.get('d') || '').split(',').filter((x) => devs.DEVICE_IDS.includes(x)).slice(0, MAX_STAGE);
     if (d.length) st.devices = d;
     if (themeList.some((t) => t.id === p.get('t'))) st.theme = p.get('t');
+    if (p.get('new') === '1') st.fresh = true;
   }
   function writeRoute() {
     if (!SHELL || shellHash().split('?')[0] !== 'deck') return;
@@ -240142,6 +240187,7 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
     if (detail.open && detail.f) p.set('f', detail.f.id);
     if (st.devices.join(',') !== DEFAULT_DEVICES.join(',')) p.set('d', st.devices.join(','));
     if (st.theme !== 'prism') p.set('t', st.theme);
+    if (st.fresh && newInfo.n) p.set('new', '1');
     const qs = p.toString().replace(/%2C/g, ',');
     try { SHELL.history.replaceState(SHELL.history.state, '', '#deck' + (qs ? '?' + qs : '')); } catch (e) { /* ignore */ }
   }
@@ -240301,6 +240347,7 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
   }
   // 2.4.7 / 2.4.11: a chip reached by Tab in a scrolled chip row (Devices, Themes) is brought into view
   document.addEventListener('focusin', (e) => { const c = e.target.closest && e.target.closest('.dk-chips > *'); if (c) { const row = c.parentElement, r = c.getBoundingClientRect(), rr = row.getBoundingClientRect(); if (r.left < rr.left || r.right > rr.right) row.scrollLeft += (r.left < rr.left ? r.left - rr.left - 12 : r.right - rr.right + 12); } });
+  document.addEventListener('click', (e) => { if (!e.target.closest || !e.target.closest('#dk-new')) return; st.fresh = !st.fresh; e.target.closest('#dk-new').setAttribute('aria-pressed', String(st.fresh)); byId('dk-galleries').classList.toggle('dk-galleries-new', st.fresh); writeRoute(); });
   document.addEventListener('click', (e) => { const j = e.target.closest('[data-jump]'); if (j) { const t = byId('dk-g-' + j.dataset.jump); if (t) t.scrollIntoView({ behavior: reduceMQ.matches ? 'auto' : 'smooth', block: 'start' }); } });
 
   const tiles = new Map(), mounted = new Map(), near = new Set();
@@ -240312,13 +240359,14 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
   const isWide = (f) => f.surface !== 'key';
   function renderGalleries() {
     const box = byId('dk-galleries');
-    let html = '';
+    let html = newInfo.n ? '<div class="dk-newbar"><button type="button" class="dk-chip dk-newchip" id="dk-new" aria-pressed="' + st.fresh + '" title="' + fmt(newInfo.n) + ' facets new in ' + esc(newInfo.newest) + '"><span class="tk"></span>New only<small>' + fmt(newInfo.n) + '</small></button><p>Facets marked <span class="dk-new">NEW</span> are new in ' + esc(newInfo.newest) + '.</p></div>' : '';
+    box.classList.toggle('dk-galleries-new', st.fresh && newInfo.n > 0);
     for (const g of galleries) {
       const list = facets.filter((f) => f.gallery === g.id);
       if (!list.length) continue;
-      const wide = list.some(isWide);
-      html += '<div class="dk-group" id="dk-g-' + esc(g.id) + '" data-h="' + esc(g._stop ? g._stop.name : '') + '"><div class="dk-group-t"><p class="dk-eyebrow"><b>' + pad(g._n) + ' / ' + esc(g.title) + '</b><i>·</i>' + fmt(list.length) + ' ' + (list.length === 1 ? 'facet' : 'facets') + '<i>·</i><span class="nc">' + esc(lam(g)) + '</span></p><h3>' + esc(g.title) + '</h3><p class="b">' + esc(g.blurb) + '</p></div></div>';
-      html += '<div class="dk-grid' + (wide ? ' is-wide' : '') + '" data-grid="' + esc(g.id) + '"></div>';
+      const wide = list.some(isWide), nNew = list.filter((f) => f._new).length, nn = nNew ? '' : ' no-new';
+      html += '<div class="dk-group' + nn + '" id="dk-g-' + esc(g.id) + '" data-h="' + esc(g._stop ? g._stop.name : '') + '"><div class="dk-group-t"><p class="dk-eyebrow"><b>' + pad(g._n) + ' / ' + esc(g.title) + '</b><i>·</i>' + fmt(list.length) + ' ' + (list.length === 1 ? 'facet' : 'facets') + (nNew ? '<i>·</i>' + fmt(nNew) + ' new' : '') + '<i>·</i><span class="nc">' + esc(lam(g)) + '</span></p><h3>' + esc(g.title) + '</h3><p class="b">' + esc(g.blurb) + '</p></div></div>';
+      html += '<div class="dk-grid' + (wide ? ' is-wide' : '') + nn + '" data-grid="' + esc(g.id) + '"></div>';
     }
     box.innerHTML = html;
     for (const g of galleries) {
@@ -240332,16 +240380,16 @@ select option,select optgroup{background:var(--panel);color:var(--ink)}
     let el = tiles.get(f.id);
     if (el) return el;
     el = document.createElement('article');
-    el.className = 'dk-tile';
+    el.className = 'dk-tile' + (f._new ? ' is-new' : '');
     el.dataset.id = f.id;
     el.dataset.h = g._stop ? g._stop.name : '';
     const where = f.surface === 'key' ? 'key' : f.surface === 'strip' ? (f.segments === 1 ? 'dial segment' : 'touch strip') : f.surface === 'screen' ? (f.screens || []).join(' · ') : f.surface === 'deck' ? 'whole device' : 'span ' + (f.span ? (f.span.cols === 'all' ? 'all' : f.span.cols) + '×' + (f.span.rows === 'all' ? 'all' : f.span.rows) : '');
     const live = f.animated ? '<span class="dk-live' + (motionPaused ? ' is-paused">PAUSED' : '">LIVE') + '</span>' : '<span class="dk-live is-still">STILL</span>';
     el.innerHTML = '<div class="dk-screen"><span class="dk-coord">' + pad(g._n) + '.' + pad(k, 3) + '</span>' + live + '<div class="mount"><span class="ph" aria-hidden="true">' + icon(GAL_ICON[g.id] || 'grid') + '</span></div></div>'
-      + '<div class="dk-meta"><div class="dk-name-row"><h3 class="dk-name">' + esc(f.title) + '</h3><span class="dk-kind">' + esc(SURFACE_LABEL[f.surface] || f.surface) + '</span></div>'
+      + '<div class="dk-meta"><div class="dk-name-row"><h3 class="dk-name">' + esc(f.title) + '</h3>' + (f._new ? '<span class="dk-new">NEW</span>' : '') + '<span class="dk-kind">' + esc(SURFACE_LABEL[f.surface] || f.surface) + '</span></div>'
       + '<p class="dk-desc">' + esc(f.description) + '</p>'
       + '<div class="dk-foot"><span class="tk"></span><span>' + esc(f.category) + '</span>' + (f.surface === 'key' ? '' : '<span>·</span><span>' + esc(where) + '</span>') + (f.states && f.states.length ? '<span>·</span><span>' + f.states.length + ' states</span>' : '') + (f.animated ? '<span>·</span><span>' + f.fps + ' fps</span>' : '') + '</div></div>'
-      + '<button type="button" class="dk-hit" data-open="' + esc(f.id) + '" aria-label="' + esc(f.title + ' — ' + (g.title || f.gallery) + ', ' + f.category + '. ' + f.description) + '"></button>';
+      + '<button type="button" class="dk-hit" data-open="' + esc(f.id) + '" aria-label="' + esc(f.title + (f._new ? ' (new)' : '') + ' — ' + (g.title || f.gallery) + ', ' + f.category + '. ' + f.description) + '"></button>';
     tiles.set(f.id, el);
     return el;
   }
