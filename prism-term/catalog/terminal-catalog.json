@@ -949,10 +949,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-domain-warp",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-domain-warp",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-domain-warp",
     "snapshot": "prism-term snapshot fx-domain-warp --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-domain-warp'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-domain-warp"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-domain-warp"
    },
    "preview": {
     "w": 60,
@@ -1001,10 +1001,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-reaction-diffusion",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-reaction-diffusion",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-reaction-diffusion",
     "snapshot": "prism-term snapshot fx-reaction-diffusion --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-reaction-diffusion'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-reaction-diffusion"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-reaction-diffusion"
    },
    "preview": {
     "w": 60,
@@ -1053,10 +1053,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-silk-ribbons",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-silk-ribbons",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-silk-ribbons",
     "snapshot": "prism-term snapshot fx-silk-ribbons --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-silk-ribbons'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-silk-ribbons"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-silk-ribbons"
    },
    "preview": {
     "w": 60,
@@ -1313,10 +1313,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-sierpinski-zoom",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-sierpinski-zoom",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-sierpinski-zoom",
     "snapshot": "prism-term snapshot fx-sierpinski-zoom --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-sierpinski-zoom'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-sierpinski-zoom"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-sierpinski-zoom"
    },
    "preview": {
     "w": 60,
@@ -1365,10 +1365,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-lyapunov-space",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-lyapunov-space",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-lyapunov-space",
     "snapshot": "prism-term snapshot fx-lyapunov-space --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-lyapunov-space'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-lyapunov-space"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-lyapunov-space"
    },
    "preview": {
     "w": 60,
@@ -1416,10 +1416,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-phoenix-fractal",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-phoenix-fractal",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-phoenix-fractal",
     "snapshot": "prism-term snapshot fx-phoenix-fractal --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-phoenix-fractal'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-phoenix-fractal"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-phoenix-fractal"
    },
    "preview": {
     "w": 60,
@@ -1468,10 +1468,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-barnsley-fern",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-barnsley-fern",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-barnsley-fern",
     "snapshot": "prism-term snapshot fx-barnsley-fern --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-barnsley-fern'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-barnsley-fern"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-barnsley-fern"
    },
    "preview": {
     "w": 60,
@@ -1520,10 +1520,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-koch-bloom",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-koch-bloom",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-koch-bloom",
     "snapshot": "prism-term snapshot fx-koch-bloom --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-koch-bloom'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-koch-bloom"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-koch-bloom"
    },
    "preview": {
     "w": 60,
@@ -1579,10 +1579,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-strange-attractor",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-strange-attractor",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-strange-attractor",
     "snapshot": "prism-term snapshot fx-strange-attractor --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-strange-attractor'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-strange-attractor"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-strange-attractor"
    },
    "preview": {
     "w": 60,
@@ -1883,10 +1883,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-waterfall",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-waterfall",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-waterfall",
     "snapshot": "prism-term snapshot fx-waterfall --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-waterfall'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-waterfall"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-waterfall"
    },
    "preview": {
     "w": 60,
@@ -1934,10 +1934,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-whirlpool",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-whirlpool",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-whirlpool",
     "snapshot": "prism-term snapshot fx-whirlpool --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-whirlpool'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-whirlpool"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-whirlpool"
    },
    "preview": {
     "w": 60,
@@ -1986,10 +1986,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-geyser",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-geyser",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-geyser",
     "snapshot": "prism-term snapshot fx-geyser --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-geyser'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-geyser"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-geyser"
    },
    "preview": {
     "w": 60,
@@ -2038,10 +2038,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-rain-on-glass",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-rain-on-glass",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-rain-on-glass",
     "snapshot": "prism-term snapshot fx-rain-on-glass --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-rain-on-glass'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-rain-on-glass"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-rain-on-glass"
    },
    "preview": {
     "w": 60,
@@ -2090,10 +2090,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-ember-drift",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-ember-drift",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-ember-drift",
     "snapshot": "prism-term snapshot fx-ember-drift --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-ember-drift'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-ember-drift"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-ember-drift"
    },
    "preview": {
     "w": 60,
@@ -2350,10 +2350,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-daybreak",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-daybreak",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-daybreak",
     "snapshot": "prism-term snapshot fx-daybreak --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-daybreak'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-daybreak"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-daybreak"
    },
    "preview": {
     "w": 60,
@@ -2409,10 +2409,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-eclipse",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-eclipse",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-eclipse",
     "snapshot": "prism-term snapshot fx-eclipse --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-eclipse'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-eclipse"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-eclipse"
    },
    "preview": {
     "w": 60,
@@ -2469,10 +2469,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-prism-beam",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-prism-beam",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-prism-beam",
     "snapshot": "prism-term snapshot fx-prism-beam --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-prism-beam'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-prism-beam"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-prism-beam"
    },
    "preview": {
     "w": 60,
@@ -2527,10 +2527,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-meteor-shower",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-meteor-shower",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-meteor-shower",
     "snapshot": "prism-term snapshot fx-meteor-shower --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-meteor-shower'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-meteor-shower"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-meteor-shower"
    },
    "preview": {
     "w": 60,
@@ -2586,10 +2586,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-searchlights",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-searchlights",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-searchlights",
     "snapshot": "prism-term snapshot fx-searchlights --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-searchlights'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-searchlights"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-searchlights"
    },
    "preview": {
     "w": 60,
@@ -2645,10 +2645,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-moonlit-clouds",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-moonlit-clouds",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-moonlit-clouds",
     "snapshot": "prism-term snapshot fx-moonlit-clouds --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-moonlit-clouds'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-moonlit-clouds"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-moonlit-clouds"
    },
    "preview": {
     "w": 60,
@@ -2903,10 +2903,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-sync-roll",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-sync-roll",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-sync-roll",
     "snapshot": "prism-term snapshot fx-sync-roll --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-sync-roll'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-sync-roll"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-sync-roll"
    },
    "preview": {
     "w": 60,
@@ -2962,10 +2962,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-interlace",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-interlace",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-interlace",
     "snapshot": "prism-term snapshot fx-interlace --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-interlace'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-interlace"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-interlace"
    },
    "preview": {
     "w": 60,
@@ -3021,10 +3021,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-generation-loss",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-generation-loss",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-generation-loss",
     "snapshot": "prism-term snapshot fx-generation-loss --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-generation-loss'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-generation-loss"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-generation-loss"
    },
    "preview": {
     "w": 60,
@@ -3080,10 +3080,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-datamosh",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-datamosh",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-datamosh",
     "snapshot": "prism-term snapshot fx-datamosh --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-datamosh'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-datamosh"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-datamosh"
    },
    "preview": {
     "w": 60,
@@ -3138,10 +3138,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-chroma-drift",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-chroma-drift",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-chroma-drift",
     "snapshot": "prism-term snapshot fx-chroma-drift --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-chroma-drift'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-chroma-drift"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-chroma-drift"
    },
    "preview": {
     "w": 60,
@@ -3197,10 +3197,10 @@
    ],
    "usage": {
     "cli": "prism-term play fx-dead-pixels",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play fx-dead-pixels",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play fx-dead-pixels",
     "snapshot": "prism-term snapshot fx-dead-pixels --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('fx-dead-pixels'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/fx-dead-pixels"
+    "curl": "curl -sL https://prism.k33bz.com/f/fx-dead-pixels"
    },
    "preview": {
     "w": 60,
@@ -3517,10 +3517,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-platonic-morph",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-platonic-morph",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-platonic-morph",
     "snapshot": "prism-term snapshot objects-platonic-morph --size 52x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-platonic-morph'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-platonic-morph"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-platonic-morph"
    },
    "preview": {
     "w": 52,
@@ -3570,10 +3570,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-superellipsoid",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-superellipsoid",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-superellipsoid",
     "snapshot": "prism-term snapshot objects-superellipsoid --size 50x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-superellipsoid'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-superellipsoid"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-superellipsoid"
    },
    "preview": {
     "w": 50,
@@ -3622,10 +3622,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-icosphere-bloom",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-icosphere-bloom",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-icosphere-bloom",
     "snapshot": "prism-term snapshot objects-icosphere-bloom --size 50x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-icosphere-bloom'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-icosphere-bloom"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-icosphere-bloom"
    },
    "preview": {
     "w": 50,
@@ -3674,10 +3674,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-moebius-strip",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-moebius-strip",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-moebius-strip",
     "snapshot": "prism-term snapshot objects-moebius-strip --size 54x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-moebius-strip'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-moebius-strip"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-moebius-strip"
    },
    "preview": {
     "w": 54,
@@ -3726,10 +3726,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-gyro-top",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-gyro-top",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-gyro-top",
     "snapshot": "prism-term snapshot objects-gyro-top --size 50x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-gyro-top'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-gyro-top"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-gyro-top"
    },
    "preview": {
     "w": 50,
@@ -3945,10 +3945,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-dodeca-dual",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-dodeca-dual",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-dodeca-dual",
     "snapshot": "prism-term snapshot objects-dodeca-dual --size 48x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-dodeca-dual'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-dodeca-dual"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-dodeca-dual"
    },
    "preview": {
     "w": 48,
@@ -3997,10 +3997,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-gyroscope",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-gyroscope",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-gyroscope",
     "snapshot": "prism-term snapshot objects-gyroscope --size 48x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-gyroscope'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-gyroscope"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-gyroscope"
    },
    "preview": {
     "w": 48,
@@ -4050,10 +4050,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-pagoda-stack",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-pagoda-stack",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-pagoda-stack",
     "snapshot": "prism-term snapshot objects-pagoda-stack --size 44x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-pagoda-stack'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-pagoda-stack"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-pagoda-stack"
    },
    "preview": {
     "w": 44,
@@ -4102,10 +4102,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-tesseract",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-tesseract",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-tesseract",
     "snapshot": "prism-term snapshot objects-tesseract --size 46x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-tesseract'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-tesseract"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-tesseract"
    },
    "preview": {
     "w": 46,
@@ -4153,10 +4153,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-lissajous-knot",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-lissajous-knot",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-lissajous-knot",
     "snapshot": "prism-term snapshot objects-lissajous-knot --size 48x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-lissajous-knot'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-lissajous-knot"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-lissajous-knot"
    },
    "preview": {
     "w": 48,
@@ -4205,10 +4205,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-spring-coil",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-spring-coil",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-spring-coil",
     "snapshot": "prism-term snapshot objects-spring-coil --size 40x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-spring-coil'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-spring-coil"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-spring-coil"
    },
    "preview": {
     "w": 40,
@@ -4257,10 +4257,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-wire-terrain",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-wire-terrain",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-wire-terrain",
     "snapshot": "prism-term snapshot objects-wire-terrain --size 56x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-wire-terrain'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-wire-terrain"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-wire-terrain"
    },
    "preview": {
     "w": 56,
@@ -4468,10 +4468,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-comet-orbit",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-comet-orbit",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-comet-orbit",
     "snapshot": "prism-term snapshot objects-comet-orbit --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-comet-orbit'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-comet-orbit"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-comet-orbit"
    },
    "preview": {
     "w": 60,
@@ -4518,10 +4518,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-planet-moons",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-planet-moons",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-planet-moons",
     "snapshot": "prism-term snapshot objects-planet-moons --size 60x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-planet-moons'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-planet-moons"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-planet-moons"
    },
    "preview": {
     "w": 60,
@@ -4568,10 +4568,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-asteroid-tumble",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-asteroid-tumble",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-asteroid-tumble",
     "snapshot": "prism-term snapshot objects-asteroid-tumble --size 52x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-asteroid-tumble'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-asteroid-tumble"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-asteroid-tumble"
    },
    "preview": {
     "w": 52,
@@ -4618,10 +4618,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-orrery",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-orrery",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-orrery",
     "snapshot": "prism-term snapshot objects-orrery --size 56x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-orrery'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-orrery"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-orrery"
    },
    "preview": {
     "w": 56,
@@ -4669,10 +4669,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-day-night-globe",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-day-night-globe",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-day-night-globe",
     "snapshot": "prism-term snapshot objects-day-night-globe --size 56x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-day-night-globe'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-day-night-globe"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-day-night-globe"
    },
    "preview": {
     "w": 56,
@@ -4719,10 +4719,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-exo-transit",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-exo-transit",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-exo-transit",
     "snapshot": "prism-term snapshot objects-exo-transit --size 56x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-exo-transit'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-exo-transit"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-exo-transit"
    },
    "preview": {
     "w": 56,
@@ -4769,10 +4769,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-lava-world",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-lava-world",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-lava-world",
     "snapshot": "prism-term snapshot objects-lava-world --size 52x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-lava-world'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-lava-world"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-lava-world"
    },
    "preview": {
     "w": 52,
@@ -5052,10 +5052,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-piston-engine",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-piston-engine",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-piston-engine",
     "snapshot": "prism-term snapshot objects-piston-engine --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-piston-engine'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-piston-engine"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-piston-engine"
    },
    "preview": {
     "w": 60,
@@ -5105,10 +5105,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-pumpjack",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-pumpjack",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-pumpjack",
     "snapshot": "prism-term snapshot objects-pumpjack --size 68x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-pumpjack'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-pumpjack"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-pumpjack"
    },
    "preview": {
     "w": 60,
@@ -5158,10 +5158,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-robot-arm",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-robot-arm",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-robot-arm",
     "snapshot": "prism-term snapshot objects-robot-arm --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-robot-arm'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-robot-arm"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-robot-arm"
    },
    "preview": {
     "w": 60,
@@ -5210,10 +5210,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-escapement",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-escapement",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-escapement",
     "snapshot": "prism-term snapshot objects-escapement --size 56x26",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-escapement'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-escapement"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-escapement"
    },
    "preview": {
     "w": 56,
@@ -5262,10 +5262,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-windmill",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-windmill",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-windmill",
     "snapshot": "prism-term snapshot objects-windmill --size 64x26",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-windmill'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-windmill"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-windmill"
    },
    "preview": {
     "w": 60,
@@ -5315,10 +5315,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-radar-dish",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-radar-dish",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-radar-dish",
     "snapshot": "prism-term snapshot objects-radar-dish --size 72x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-radar-dish'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-radar-dish"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-radar-dish"
    },
    "preview": {
     "w": 60,
@@ -5611,10 +5611,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-beating-heart",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-beating-heart",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-beating-heart",
     "snapshot": "prism-term snapshot objects-beating-heart --size 44x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-beating-heart'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-beating-heart"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-beating-heart"
    },
    "preview": {
     "w": 44,
@@ -5664,10 +5664,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-power-pulse",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-power-pulse",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-power-pulse",
     "snapshot": "prism-term snapshot objects-power-pulse --size 44x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-power-pulse'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-power-pulse"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-power-pulse"
    },
    "preview": {
     "w": 44,
@@ -5717,10 +5717,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-battery-charge",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-battery-charge",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-battery-charge",
     "snapshot": "prism-term snapshot objects-battery-charge --size 56x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-battery-charge'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-battery-charge"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-battery-charge"
    },
    "preview": {
     "w": 56,
@@ -5771,10 +5771,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-infinity-ribbon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-infinity-ribbon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-infinity-ribbon",
     "snapshot": "prism-term snapshot objects-infinity-ribbon --size 64x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-infinity-ribbon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-infinity-ribbon"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-infinity-ribbon"
    },
    "preview": {
     "w": 60,
@@ -5825,10 +5825,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-compass",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-compass",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-compass",
     "snapshot": "prism-term snapshot objects-compass --size 48x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-compass'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-compass"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-compass"
    },
    "preview": {
     "w": 48,
@@ -5879,10 +5879,10 @@
    ],
    "usage": {
     "cli": "prism-term play objects-umbrella-rain",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play objects-umbrella-rain",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play objects-umbrella-rain",
     "snapshot": "prism-term snapshot objects-umbrella-rain --size 56x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('objects-umbrella-rain'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/objects-umbrella-rain"
+    "curl": "curl -sL https://prism.k33bz.com/f/objects-umbrella-rain"
    },
    "preview": {
     "w": 56,
@@ -6139,10 +6139,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-grinder-sparks",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-grinder-sparks",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-grinder-sparks",
     "snapshot": "prism-term snapshot sim-grinder-sparks --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-grinder-sparks'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-grinder-sparks"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-grinder-sparks"
    },
    "preview": {
     "w": 60,
@@ -6190,10 +6190,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-confetti-cannon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-confetti-cannon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-confetti-cannon",
     "snapshot": "prism-term snapshot sim-confetti-cannon --size 70x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-confetti-cannon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-confetti-cannon"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-confetti-cannon"
    },
    "preview": {
     "w": 60,
@@ -6242,10 +6242,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-lava-fountain",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-lava-fountain",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-lava-fountain",
     "snapshot": "prism-term snapshot sim-lava-fountain --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-lava-fountain'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-lava-fountain"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-lava-fountain"
    },
    "preview": {
     "w": 60,
@@ -6293,10 +6293,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-bubbles",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-bubbles",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-bubbles",
     "snapshot": "prism-term snapshot sim-bubbles --size 46x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-bubbles'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-bubbles"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-bubbles"
    },
    "preview": {
     "w": 46,
@@ -6345,10 +6345,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-dust-motes",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-dust-motes",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-dust-motes",
     "snapshot": "prism-term snapshot sim-dust-motes --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-dust-motes'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-dust-motes"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-dust-motes"
    },
    "preview": {
     "w": 60,
@@ -6396,10 +6396,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-iron-filings",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-iron-filings",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-iron-filings",
     "snapshot": "prism-term snapshot sim-iron-filings --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-iron-filings'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-iron-filings"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-iron-filings"
    },
    "preview": {
     "w": 60,
@@ -6679,10 +6679,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-rule-110",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-rule-110",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-rule-110",
     "snapshot": "prism-term snapshot sim-rule-110 --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-rule-110'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-rule-110"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-rule-110"
    },
    "preview": {
     "w": 60,
@@ -6737,10 +6737,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-forest-fire",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-forest-fire",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-forest-fire",
     "snapshot": "prism-term snapshot sim-forest-fire --size 72x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-forest-fire'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-forest-fire"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-forest-fire"
    },
    "preview": {
     "w": 60,
@@ -6795,10 +6795,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-cyclic-ca",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-cyclic-ca",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-cyclic-ca",
     "snapshot": "prism-term snapshot sim-cyclic-ca --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-cyclic-ca'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-cyclic-ca"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-cyclic-ca"
    },
    "preview": {
     "w": 60,
@@ -6854,10 +6854,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-sandpile",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-sandpile",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-sandpile",
     "snapshot": "prism-term snapshot sim-sandpile --size 60x26",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-sandpile'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-sandpile"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-sandpile"
    },
    "preview": {
     "w": 60,
@@ -6912,10 +6912,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-seeds",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-seeds",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-seeds",
     "snapshot": "prism-term snapshot sim-seeds --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-seeds'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-seeds"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-seeds"
    },
    "preview": {
     "w": 60,
@@ -6971,10 +6971,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-majority-vote",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-majority-vote",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-majority-vote",
     "snapshot": "prism-term snapshot sim-majority-vote --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-majority-vote'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-majority-vote"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-majority-vote"
    },
    "preview": {
     "w": 60,
@@ -7305,10 +7305,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-cloth-flag",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-cloth-flag",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-cloth-flag",
     "snapshot": "prism-term snapshot sim-cloth-flag --size 70x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-cloth-flag'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-cloth-flag"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-cloth-flag"
    },
    "preview": {
     "w": 60,
@@ -7357,10 +7357,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-soft-blob",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-soft-blob",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-soft-blob",
     "snapshot": "prism-term snapshot sim-soft-blob --size 56x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-soft-blob'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-soft-blob"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-soft-blob"
    },
    "preview": {
     "w": 56,
@@ -7408,10 +7408,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-domino-run",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-domino-run",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-domino-run",
     "snapshot": "prism-term snapshot sim-domino-run --size 76x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-domino-run'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-domino-run"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-domino-run"
    },
    "preview": {
     "w": 60,
@@ -7460,10 +7460,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-orbital-slingshot",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-orbital-slingshot",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-orbital-slingshot",
     "snapshot": "prism-term snapshot sim-orbital-slingshot --size 64x26",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-orbital-slingshot'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-orbital-slingshot"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-orbital-slingshot"
    },
    "preview": {
     "w": 60,
@@ -7518,10 +7518,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-newtons-cradle",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-newtons-cradle",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-newtons-cradle",
     "snapshot": "prism-term snapshot sim-newtons-cradle --size 56x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-newtons-cradle'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-newtons-cradle"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-newtons-cradle"
    },
    "preview": {
     "w": 56,
@@ -7738,10 +7738,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-fish-school",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-fish-school",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-fish-school",
     "snapshot": "prism-term snapshot sim-fish-school --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-fish-school'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-fish-school"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-fish-school"
    },
    "preview": {
     "w": 60,
@@ -7788,10 +7788,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-murmuration",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-murmuration",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-murmuration",
     "snapshot": "prism-term snapshot sim-murmuration --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-murmuration'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-murmuration"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-murmuration"
    },
    "preview": {
     "w": 60,
@@ -7845,10 +7845,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-fireflies",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-fireflies",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-fireflies",
     "snapshot": "prism-term snapshot sim-fireflies --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-fireflies'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-fireflies"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-fireflies"
    },
    "preview": {
     "w": 60,
@@ -7896,10 +7896,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-ant-trails",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-ant-trails",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-ant-trails",
     "snapshot": "prism-term snapshot sim-ant-trails --size 64x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-ant-trails'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-ant-trails"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-ant-trails"
    },
    "preview": {
     "w": 60,
@@ -7947,10 +7947,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-lotka-volterra",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-lotka-volterra",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-lotka-volterra",
     "snapshot": "prism-term snapshot sim-lotka-volterra --size 72x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-lotka-volterra'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-lotka-volterra"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-lotka-volterra"
    },
    "preview": {
     "w": 60,
@@ -7997,10 +7997,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-coral-growth",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-coral-growth",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-coral-growth",
     "snapshot": "prism-term snapshot sim-coral-growth --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-coral-growth'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-coral-growth"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-coral-growth"
    },
    "preview": {
     "w": 60,
@@ -8047,10 +8047,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-mycelium",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-mycelium",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-mycelium",
     "snapshot": "prism-term snapshot sim-mycelium --size 64x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-mycelium'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-mycelium"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-mycelium"
    },
    "preview": {
     "w": 60,
@@ -8210,10 +8210,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-thunderstorm",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-thunderstorm",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-thunderstorm",
     "snapshot": "prism-term snapshot sim-thunderstorm --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-thunderstorm'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-thunderstorm"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-thunderstorm"
    },
    "preview": {
     "w": 60,
@@ -8260,10 +8260,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-hurricane",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-hurricane",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-hurricane",
     "snapshot": "prism-term snapshot sim-hurricane --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-hurricane'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-hurricane"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-hurricane"
    },
    "preview": {
     "w": 60,
@@ -8310,10 +8310,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-tornado",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-tornado",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-tornado",
     "snapshot": "prism-term snapshot sim-tornado --size 64x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-tornado'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-tornado"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-tornado"
    },
    "preview": {
     "w": 60,
@@ -8360,10 +8360,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-hailstorm",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-hailstorm",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-hailstorm",
     "snapshot": "prism-term snapshot sim-hailstorm --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-hailstorm'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-hailstorm"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-hailstorm"
    },
    "preview": {
     "w": 60,
@@ -8410,10 +8410,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-fog-bank",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-fog-bank",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-fog-bank",
     "snapshot": "prism-term snapshot sim-fog-bank --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-fog-bank'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-fog-bank"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-fog-bank"
    },
    "preview": {
     "w": 60,
@@ -8460,10 +8460,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-sandstorm",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-sandstorm",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-sandstorm",
     "snapshot": "prism-term snapshot sim-sandstorm --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-sandstorm'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-sandstorm"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-sandstorm"
    },
    "preview": {
     "w": 60,
@@ -8511,10 +8511,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-blizzard",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-blizzard",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-blizzard",
     "snapshot": "prism-term snapshot sim-blizzard --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-blizzard'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-blizzard"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-blizzard"
    },
    "preview": {
     "w": 60,
@@ -8562,10 +8562,10 @@
    ],
    "usage": {
     "cli": "prism-term play sim-monsoon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play sim-monsoon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play sim-monsoon",
     "snapshot": "prism-term snapshot sim-monsoon --size 72x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('sim-monsoon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/sim-monsoon"
+    "curl": "curl -sL https://prism.k33bz.com/f/sim-monsoon"
    },
    "preview": {
     "w": 60,
@@ -9085,10 +9085,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-shadebobs",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-shadebobs",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-shadebobs",
     "snapshot": "prism-term snapshot retro-shadebobs --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-shadebobs'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-shadebobs"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-shadebobs"
    },
    "preview": {
     "w": 60,
@@ -9149,10 +9149,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-chessboard-zoomer",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-chessboard-zoomer",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-chessboard-zoomer",
     "snapshot": "prism-term snapshot retro-chessboard-zoomer --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-chessboard-zoomer'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-chessboard-zoomer"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-chessboard-zoomer"
    },
    "preview": {
     "w": 60,
@@ -9444,10 +9444,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sine-dot-grid",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sine-dot-grid",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sine-dot-grid",
     "snapshot": "prism-term snapshot retro-sine-dot-grid --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sine-dot-grid'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sine-dot-grid"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sine-dot-grid"
    },
    "preview": {
     "w": 60,
@@ -9502,10 +9502,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-glass-bar",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-glass-bar",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-glass-bar",
     "snapshot": "prism-term snapshot retro-glass-bar --size 80x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-glass-bar'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-glass-bar"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-glass-bar"
    },
    "preview": {
     "w": 60,
@@ -9566,10 +9566,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-copper-plasma",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-copper-plasma",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-copper-plasma",
     "snapshot": "prism-term snapshot retro-copper-plasma --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-copper-plasma'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-copper-plasma"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-copper-plasma"
    },
    "preview": {
     "w": 60,
@@ -9624,10 +9624,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-raster-curtains",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-raster-curtains",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-raster-curtains",
     "snapshot": "prism-term snapshot retro-raster-curtains --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-raster-curtains'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-raster-curtains"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-raster-curtains"
    },
    "preview": {
     "w": 60,
@@ -9682,10 +9682,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-venetian-rasters",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-venetian-rasters",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-venetian-rasters",
     "snapshot": "prism-term snapshot retro-venetian-rasters --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-venetian-rasters'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-venetian-rasters"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-venetian-rasters"
    },
    "preview": {
     "w": 60,
@@ -9740,10 +9740,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-moire-rings",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-moire-rings",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-moire-rings",
     "snapshot": "prism-term snapshot retro-moire-rings --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-moire-rings'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-moire-rings"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-moire-rings"
    },
    "preview": {
     "w": 60,
@@ -10111,10 +10111,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-door-game",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-door-game",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-door-game",
     "snapshot": "prism-term snapshot retro-door-game --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-door-game'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-door-game"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-door-game"
    },
    "preview": {
     "w": 60,
@@ -10173,10 +10173,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-file-area",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-file-area",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-file-area",
     "snapshot": "prism-term snapshot retro-file-area --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-file-area'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-file-area"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-file-area"
    },
    "preview": {
     "w": 60,
@@ -10234,10 +10234,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-oneliner-wall",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-oneliner-wall",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-oneliner-wall",
     "snapshot": "prism-term snapshot retro-oneliner-wall --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-oneliner-wall'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-oneliner-wall"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-oneliner-wall"
    },
    "preview": {
     "w": 60,
@@ -10295,10 +10295,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sysop-chat",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sysop-chat",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sysop-chat",
     "snapshot": "prism-term snapshot retro-sysop-chat --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sysop-chat'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sysop-chat"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sysop-chat"
    },
    "preview": {
     "w": 60,
@@ -10362,10 +10362,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-ansi-firedoor",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-ansi-firedoor",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-ansi-firedoor",
     "snapshot": "prism-term snapshot retro-ansi-firedoor --size 78x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-ansi-firedoor'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-ansi-firedoor"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-ansi-firedoor"
    },
    "preview": {
     "w": 60,
@@ -10653,10 +10653,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sid-voices",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sid-voices",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sid-voices",
     "snapshot": "prism-term snapshot retro-sid-voices --size 70x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sid-voices'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sid-voices"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sid-voices"
    },
    "preview": {
     "w": 60,
@@ -10706,10 +10706,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-piano-roll",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-piano-roll",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-piano-roll",
     "snapshot": "prism-term snapshot retro-piano-roll --size 64x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-piano-roll'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-piano-roll"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-piano-roll"
    },
    "preview": {
     "w": 60,
@@ -10760,10 +10760,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-step-sequencer",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-step-sequencer",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-step-sequencer",
     "snapshot": "prism-term snapshot retro-step-sequencer --size 68x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-step-sequencer'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-step-sequencer"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-step-sequencer"
    },
    "preview": {
     "w": 60,
@@ -10814,10 +10814,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sample-scrubber",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sample-scrubber",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sample-scrubber",
     "snapshot": "prism-term snapshot retro-sample-scrubber --size 72x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sample-scrubber'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sample-scrubber"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sample-scrubber"
    },
    "preview": {
     "w": 60,
@@ -10868,10 +10868,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-eq-towers",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-eq-towers",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-eq-towers",
     "snapshot": "prism-term snapshot retro-eq-towers --size 64x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-eq-towers'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-eq-towers"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-eq-towers"
    },
    "preview": {
     "w": 60,
@@ -10921,10 +10921,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-channel-scopes",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-channel-scopes",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-channel-scopes",
     "snapshot": "prism-term snapshot retro-channel-scopes --size 64x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-channel-scopes'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-channel-scopes"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-channel-scopes"
    },
    "preview": {
     "w": 60,
@@ -11125,10 +11125,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sunset-drive",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sunset-drive",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sunset-drive",
     "snapshot": "prism-term snapshot retro-sunset-drive --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sunset-drive'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sunset-drive"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sunset-drive"
    },
    "preview": {
     "w": 60,
@@ -11178,10 +11178,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-rain-drive",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-rain-drive",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-rain-drive",
     "snapshot": "prism-term snapshot retro-rain-drive --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-rain-drive'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-rain-drive"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-rain-drive"
    },
    "preview": {
     "w": 60,
@@ -11238,10 +11238,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-neon-tunnel",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-neon-tunnel",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-neon-tunnel",
     "snapshot": "prism-term snapshot retro-neon-tunnel --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-neon-tunnel'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-neon-tunnel"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-neon-tunnel"
    },
    "preview": {
     "w": 60,
@@ -11291,10 +11291,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-night-dash",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-night-dash",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-night-dash",
     "snapshot": "prism-term snapshot retro-night-dash --size 76x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-night-dash'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-night-dash"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-night-dash"
    },
    "preview": {
     "w": 60,
@@ -11351,10 +11351,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-wireframe-flyover",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-wireframe-flyover",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-wireframe-flyover",
     "snapshot": "prism-term snapshot retro-wireframe-flyover --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-wireframe-flyover'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-wireframe-flyover"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-wireframe-flyover"
    },
    "preview": {
     "w": 60,
@@ -11409,10 +11409,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-chrome-horizon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-chrome-horizon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-chrome-horizon",
     "snapshot": "prism-term snapshot retro-chrome-horizon --size 72x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-chrome-horizon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-chrome-horizon"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-chrome-horizon"
    },
    "preview": {
     "w": 60,
@@ -11462,10 +11462,10 @@
    ],
    "usage": {
     "cli": "prism-term play retro-sun-pulse",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play retro-sun-pulse",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play retro-sun-pulse",
     "snapshot": "prism-term snapshot retro-sun-pulse --size 64x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('retro-sun-pulse'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/retro-sun-pulse"
+    "curl": "curl -sL https://prism.k33bz.com/f/retro-sun-pulse"
    },
    "preview": {
     "w": 60,
@@ -12000,10 +12000,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-echo-stack",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-echo-stack",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-echo-stack",
     "snapshot": "prism-term snapshot text-echo-stack --size 76x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-echo-stack'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-echo-stack"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-echo-stack"
    },
    "preview": {
     "w": 60,
@@ -12461,10 +12461,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-particle-assemble",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-particle-assemble",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-particle-assemble",
     "snapshot": "prism-term snapshot text-particle-assemble --size 76x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-particle-assemble'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-particle-assemble"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-particle-assemble"
    },
    "preview": {
     "w": 60,
@@ -12517,10 +12517,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-redacted",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-redacted",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-redacted",
     "snapshot": "prism-term snapshot text-redacted --size 50x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-redacted'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-redacted"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-redacted"
    },
    "preview": {
     "w": 50,
@@ -12728,10 +12728,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-sliced",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-sliced",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-sliced",
     "snapshot": "prism-term snapshot text-sliced --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-sliced'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-sliced"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-sliced"
    },
    "preview": {
     "w": 60,
@@ -12783,10 +12783,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-shatter",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-shatter",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-shatter",
     "snapshot": "prism-term snapshot text-shatter --size 76x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-shatter'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-shatter"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-shatter"
    },
    "preview": {
     "w": 60,
@@ -12838,10 +12838,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-interlace",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-interlace",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-interlace",
     "snapshot": "prism-term snapshot text-interlace --size 76x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-interlace'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-interlace"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-interlace"
    },
    "preview": {
     "w": 60,
@@ -12893,10 +12893,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-rubber",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-rubber",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-rubber",
     "snapshot": "prism-term snapshot text-rubber --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-rubber'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-rubber"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-rubber"
    },
    "preview": {
     "w": 60,
@@ -12948,10 +12948,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-signal-loss",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-signal-loss",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-signal-loss",
     "snapshot": "prism-term snapshot text-signal-loss --size 76x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-signal-loss'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-signal-loss"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-signal-loss"
    },
    "preview": {
     "w": 60,
@@ -13003,10 +13003,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-corrupt",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-corrupt",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-corrupt",
     "snapshot": "prism-term snapshot text-corrupt --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-corrupt'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-corrupt"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-corrupt"
    },
    "preview": {
     "w": 60,
@@ -13058,10 +13058,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-ghosting",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-ghosting",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-ghosting",
     "snapshot": "prism-term snapshot text-ghosting --size 76x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-ghosting'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-ghosting"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-ghosting"
    },
    "preview": {
     "w": 60,
@@ -13366,10 +13366,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-spotlight",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-spotlight",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-spotlight",
     "snapshot": "prism-term snapshot text-spotlight --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-spotlight'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-spotlight"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-spotlight"
    },
    "preview": {
     "w": 60,
@@ -13420,10 +13420,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-gold-foil",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-gold-foil",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-gold-foil",
     "snapshot": "prism-term snapshot text-gold-foil --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-gold-foil'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-gold-foil"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-gold-foil"
    },
    "preview": {
     "w": 60,
@@ -13474,10 +13474,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-aurora",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-aurora",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-aurora",
     "snapshot": "prism-term snapshot text-aurora --size 76x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-aurora'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-aurora"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-aurora"
    },
    "preview": {
     "w": 60,
@@ -13527,10 +13527,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-stained-glass",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-stained-glass",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-stained-glass",
     "snapshot": "prism-term snapshot text-stained-glass --size 72x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-stained-glass'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-stained-glass"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-stained-glass"
    },
    "preview": {
     "w": 60,
@@ -13580,10 +13580,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-riso-duotone",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-riso-duotone",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-riso-duotone",
     "snapshot": "prism-term snapshot text-riso-duotone --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-riso-duotone'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-riso-duotone"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-riso-duotone"
    },
    "preview": {
     "w": 60,
@@ -13837,10 +13837,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-bounce-in",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-bounce-in",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-bounce-in",
     "snapshot": "prism-term snapshot text-bounce-in --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-bounce-in'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-bounce-in"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-bounce-in"
    },
    "preview": {
     "w": 60,
@@ -13890,10 +13890,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-orbit-in",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-orbit-in",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-orbit-in",
     "snapshot": "prism-term snapshot text-orbit-in --size 72x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-orbit-in'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-orbit-in"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-orbit-in"
    },
    "preview": {
     "w": 60,
@@ -13943,10 +13943,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-pendulum",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-pendulum",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-pendulum",
     "snapshot": "prism-term snapshot text-pendulum --size 72x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-pendulum'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-pendulum"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-pendulum"
    },
    "preview": {
     "w": 60,
@@ -13996,10 +13996,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-waterfall",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-waterfall",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-waterfall",
     "snapshot": "prism-term snapshot text-waterfall --size 72x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-waterfall'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-waterfall"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-waterfall"
    },
    "preview": {
     "w": 60,
@@ -14049,10 +14049,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-spring-chain",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-spring-chain",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-spring-chain",
     "snapshot": "prism-term snapshot text-spring-chain --size 76x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-spring-chain'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-spring-chain"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-spring-chain"
    },
    "preview": {
     "w": 60,
@@ -14102,10 +14102,10 @@
    ],
    "usage": {
     "cli": "prism-term play text-word-flip",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play text-word-flip",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play text-word-flip",
     "snapshot": "prism-term snapshot text-word-flip --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('text-word-flip'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/text-word-flip"
+    "curl": "curl -sL https://prism.k33bz.com/f/text-word-flip"
    },
    "preview": {
     "w": 60,
@@ -18238,10 +18238,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-buffered",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-buffered",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-buffered",
     "snapshot": "prism-term snapshot progress-buffered --size 64x5",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-buffered'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-buffered"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-buffered"
    },
    "preview": {
     "w": 60,
@@ -19146,10 +19146,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-glow-counter",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-glow-counter",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-glow-counter",
     "snapshot": "prism-term snapshot progress-glow-counter --size 70x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-glow-counter'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-glow-counter"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-glow-counter"
    },
    "preview": {
     "w": 60,
@@ -19199,10 +19199,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-front-panel",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-front-panel",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-front-panel",
     "snapshot": "prism-term snapshot progress-front-panel --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-front-panel'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-front-panel"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-front-panel"
    },
    "preview": {
     "w": 60,
@@ -19252,10 +19252,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-kwh-meter",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-kwh-meter",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-kwh-meter",
     "snapshot": "prism-term snapshot progress-kwh-meter --size 64x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-kwh-meter'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-kwh-meter"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-kwh-meter"
    },
    "preview": {
     "w": 60,
@@ -19304,10 +19304,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-abacus",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-abacus",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-abacus",
     "snapshot": "prism-term snapshot progress-abacus --size 60x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-abacus'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-abacus"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-abacus"
    },
    "preview": {
     "w": 60,
@@ -19690,10 +19690,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-byoyomi",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-byoyomi",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-byoyomi",
     "snapshot": "prism-term snapshot progress-byoyomi --size 60x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-byoyomi'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-byoyomi"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-byoyomi"
    },
    "preview": {
     "w": 60,
@@ -19742,10 +19742,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-totp",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-totp",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-totp",
     "snapshot": "prism-term snapshot progress-totp --size 56x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-totp'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-totp"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-totp"
    },
    "preview": {
     "w": 56,
@@ -19794,10 +19794,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-rate-limit",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-rate-limit",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-rate-limit",
     "snapshot": "prism-term snapshot progress-rate-limit --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-rate-limit'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-rate-limit"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-rate-limit"
    },
    "preview": {
     "w": 60,
@@ -19846,10 +19846,10 @@
    ],
    "usage": {
     "cli": "prism-term play progress-dns-ttl",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play progress-dns-ttl",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play progress-dns-ttl",
     "snapshot": "prism-term snapshot progress-dns-ttl --size 72x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('progress-dns-ttl'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/progress-dns-ttl"
+    "curl": "curl -sL https://prism.k33bz.com/f/progress-dns-ttl"
    },
    "preview": {
     "w": 60,
@@ -20646,10 +20646,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-spark-winloss",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-spark-winloss",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-spark-winloss",
     "snapshot": "prism-term snapshot charts-spark-winloss --size 64x7",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-spark-winloss'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-spark-winloss"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-spark-winloss"
    },
    "preview": {
     "w": 60,
@@ -20699,10 +20699,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-spark-horizon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-spark-horizon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-spark-horizon",
     "snapshot": "prism-term snapshot charts-spark-horizon --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-spark-horizon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-spark-horizon"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-spark-horizon"
    },
    "preview": {
     "w": 60,
@@ -20752,10 +20752,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-spark-band",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-spark-band",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-spark-band",
     "snapshot": "prism-term snapshot charts-spark-band --size 64x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-spark-band'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-spark-band"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-spark-band"
    },
    "preview": {
     "w": 60,
@@ -20805,10 +20805,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-spark-ghost",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-spark-ghost",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-spark-ghost",
     "snapshot": "prism-term snapshot charts-spark-ghost --size 64x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-spark-ghost'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-spark-ghost"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-spark-ghost"
    },
    "preview": {
     "w": 60,
@@ -20858,10 +20858,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-spark-events",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-spark-events",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-spark-events",
     "snapshot": "prism-term snapshot charts-spark-events --size 72x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-spark-events'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-spark-events"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-spark-events"
    },
    "preview": {
     "w": 60,
@@ -21268,10 +21268,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-burndown",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-burndown",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-burndown",
     "snapshot": "prism-term snapshot charts-burndown --size 72x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-burndown'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-burndown"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-burndown"
    },
    "preview": {
     "w": 60,
@@ -21321,10 +21321,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-step-autoscale",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-step-autoscale",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-step-autoscale",
     "snapshot": "prism-term snapshot charts-step-autoscale --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-step-autoscale'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-step-autoscale"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-step-autoscale"
    },
    "preview": {
     "w": 60,
@@ -21674,10 +21674,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-cost-bridge",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-cost-bridge",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-cost-bridge",
     "snapshot": "prism-term snapshot charts-cost-bridge --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-cost-bridge'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-cost-bridge"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-cost-bridge"
    },
    "preview": {
     "w": 60,
@@ -21727,10 +21727,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-dumbbell",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-dumbbell",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-dumbbell",
     "snapshot": "prism-term snapshot charts-dumbbell --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-dumbbell'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-dumbbell"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-dumbbell"
    },
    "preview": {
     "w": 60,
@@ -22085,10 +22085,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-pool-meter",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-pool-meter",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-pool-meter",
     "snapshot": "prism-term snapshot charts-pool-meter --size 72x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-pool-meter'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-pool-meter"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-pool-meter"
    },
    "preview": {
     "w": 60,
@@ -22138,10 +22138,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-offset-meter",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-offset-meter",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-offset-meter",
     "snapshot": "prism-term snapshot charts-offset-meter --size 72x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-offset-meter'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-offset-meter"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-offset-meter"
    },
    "preview": {
     "w": 60,
@@ -22400,10 +22400,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-treemap",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-treemap",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-treemap",
     "snapshot": "prism-term snapshot charts-treemap --size 80x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-treemap'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-treemap"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-treemap"
    },
    "preview": {
     "w": 60,
@@ -22454,10 +22454,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-waffle",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-waffle",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-waffle",
     "snapshot": "prism-term snapshot charts-waffle --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-waffle'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-waffle"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-waffle"
    },
    "preview": {
     "w": 60,
@@ -22508,10 +22508,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-cohort",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-cohort",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-cohort",
     "snapshot": "prism-term snapshot charts-cohort --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-cohort'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-cohort"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-cohort"
    },
    "preview": {
     "w": 60,
@@ -22562,10 +22562,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-joint-density",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-joint-density",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-joint-density",
     "snapshot": "prism-term snapshot charts-joint-density --size 72x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-joint-density'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-joint-density"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-joint-density"
    },
    "preview": {
     "w": 60,
@@ -22771,10 +22771,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-kpi-burn",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-kpi-burn",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-kpi-burn",
     "snapshot": "prism-term snapshot charts-kpi-burn --size 80x6",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-kpi-burn'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-kpi-burn"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-kpi-burn"
    },
    "preview": {
     "w": 60,
@@ -22824,10 +22824,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-kpi-alert",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-kpi-alert",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-kpi-alert",
     "snapshot": "prism-term snapshot charts-kpi-alert --size 80x7",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-kpi-alert'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-kpi-alert"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-kpi-alert"
    },
    "preview": {
     "w": 60,
@@ -22879,10 +22879,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-kpi-funnel",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-kpi-funnel",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-kpi-funnel",
     "snapshot": "prism-term snapshot charts-kpi-funnel --size 80x6",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-kpi-funnel'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-kpi-funnel"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-kpi-funnel"
    },
    "preview": {
     "w": 60,
@@ -22934,10 +22934,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-kpi-ratio",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-kpi-ratio",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-kpi-ratio",
     "snapshot": "prism-term snapshot charts-kpi-ratio --size 72x6",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-kpi-ratio'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-kpi-ratio"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-kpi-ratio"
    },
    "preview": {
     "w": 60,
@@ -22989,10 +22989,10 @@
    ],
    "usage": {
     "cli": "prism-term play charts-kpi-runway",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play charts-kpi-runway",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play charts-kpi-runway",
     "snapshot": "prism-term snapshot charts-kpi-runway --size 80x6",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('charts-kpi-runway'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/charts-kpi-runway"
+    "curl": "curl -sL https://prism.k33bz.com/f/charts-kpi-runway"
    },
    "preview": {
     "w": 60,
@@ -23236,10 +23236,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-thinking-budget",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-thinking-budget",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-thinking-budget",
     "snapshot": "prism-term snapshot ai-thinking-budget --size 64x7",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-thinking-budget'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-thinking-budget"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-thinking-budget"
    },
    "preview": {
     "w": 60,
@@ -23287,10 +23287,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-interrupt-steer",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-interrupt-steer",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-interrupt-steer",
     "snapshot": "prism-term snapshot ai-interrupt-steer --size 64x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-interrupt-steer'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-interrupt-steer"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-interrupt-steer"
    },
    "preview": {
     "w": 60,
@@ -23338,10 +23338,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-queued-messages",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-queued-messages",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-queued-messages",
     "snapshot": "prism-term snapshot ai-queued-messages --size 64x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-queued-messages'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-queued-messages"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-queued-messages"
    },
    "preview": {
     "w": 60,
@@ -23389,10 +23389,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-thought-branches",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-thought-branches",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-thought-branches",
     "snapshot": "prism-term snapshot ai-thought-branches --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-thought-branches'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-thought-branches"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-thought-branches"
    },
    "preview": {
     "w": 60,
@@ -23440,10 +23440,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-self-check",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-self-check",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-self-check",
     "snapshot": "prism-term snapshot ai-self-check --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-self-check'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-self-check"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-self-check"
    },
    "preview": {
     "w": 60,
@@ -23491,10 +23491,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-effort-levels",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-effort-levels",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-effort-levels",
     "snapshot": "prism-term snapshot ai-effort-levels --size 72x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-effort-levels'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-effort-levels"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-effort-levels"
    },
    "preview": {
     "w": 60,
@@ -23738,10 +23738,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-cited-stream",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-cited-stream",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-cited-stream",
     "snapshot": "prism-term snapshot ai-cited-stream --size 64x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-cited-stream'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-cited-stream"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-cited-stream"
    },
    "preview": {
     "w": 60,
@@ -23789,10 +23789,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-speculative-decoding",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-speculative-decoding",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-speculative-decoding",
     "snapshot": "prism-term snapshot ai-speculative-decoding --size 64x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-speculative-decoding'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-speculative-decoding"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-speculative-decoding"
    },
    "preview": {
     "w": 60,
@@ -23840,10 +23840,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-finish-reasons",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-finish-reasons",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-finish-reasons",
     "snapshot": "prism-term snapshot ai-finish-reasons --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-finish-reasons'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-finish-reasons"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-finish-reasons"
    },
    "preview": {
     "w": 60,
@@ -23891,10 +23891,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-parallel-samples",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-parallel-samples",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-parallel-samples",
     "snapshot": "prism-term snapshot ai-parallel-samples --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-parallel-samples'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-parallel-samples"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-parallel-samples"
    },
    "preview": {
     "w": 60,
@@ -23942,10 +23942,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-live-transcript",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-live-transcript",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-live-transcript",
     "snapshot": "prism-term snapshot ai-live-transcript --size 64x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-live-transcript'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-live-transcript"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-live-transcript"
    },
    "preview": {
     "w": 60,
@@ -23993,10 +23993,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-sse-frames",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-sse-frames",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-sse-frames",
     "snapshot": "prism-term snapshot ai-sse-frames --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-sse-frames'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-sse-frames"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-sse-frames"
    },
    "preview": {
     "w": 60,
@@ -24240,10 +24240,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-tool-retry",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-tool-retry",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-tool-retry",
     "snapshot": "prism-term snapshot ai-tool-retry --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-tool-retry'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-tool-retry"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-tool-retry"
    },
    "preview": {
     "w": 60,
@@ -24291,10 +24291,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-tool-live-output",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-tool-live-output",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-tool-live-output",
     "snapshot": "prism-term snapshot ai-tool-live-output --size 64x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-tool-live-output'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-tool-live-output"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-tool-live-output"
    },
    "preview": {
     "w": 60,
@@ -24342,10 +24342,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-search-results",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-search-results",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-search-results",
     "snapshot": "prism-term snapshot ai-search-results --size 64x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-search-results'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-search-results"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-search-results"
    },
    "preview": {
     "w": 60,
@@ -24393,10 +24393,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-tool-ledger",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-tool-ledger",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-tool-ledger",
     "snapshot": "prism-term snapshot ai-tool-ledger --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-tool-ledger'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-tool-ledger"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-tool-ledger"
    },
    "preview": {
     "w": 60,
@@ -24444,10 +24444,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-tool-server",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-tool-server",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-tool-server",
     "snapshot": "prism-term snapshot ai-tool-server --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-tool-server'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-tool-server"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-tool-server"
    },
    "preview": {
     "w": 60,
@@ -24495,10 +24495,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-screen-agent",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-screen-agent",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-screen-agent",
     "snapshot": "prism-term snapshot ai-screen-agent --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-screen-agent'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-screen-agent"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-screen-agent"
    },
    "preview": {
     "w": 60,
@@ -24693,10 +24693,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-subagent-tree",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-subagent-tree",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-subagent-tree",
     "snapshot": "prism-term snapshot ai-subagent-tree --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-subagent-tree'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-subagent-tree"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-subagent-tree"
    },
    "preview": {
     "w": 60,
@@ -24744,10 +24744,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-rag-trace",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-rag-trace",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-rag-trace",
     "snapshot": "prism-term snapshot ai-rag-trace --size 72x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-rag-trace'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-rag-trace"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-rag-trace"
    },
    "preview": {
     "w": 60,
@@ -24795,10 +24795,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-agent-loop",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-agent-loop",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-agent-loop",
     "snapshot": "prism-term snapshot ai-agent-loop --size 64x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-agent-loop'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-agent-loop"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-agent-loop"
    },
    "preview": {
     "w": 60,
@@ -24846,10 +24846,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-eval-run",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-eval-run",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-eval-run",
     "snapshot": "prism-term snapshot ai-eval-run --size 72x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-eval-run'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-eval-run"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-eval-run"
    },
    "preview": {
     "w": 60,
@@ -24897,10 +24897,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-agent-memory",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-agent-memory",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-agent-memory",
     "snapshot": "prism-term snapshot ai-agent-memory --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-agent-memory'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-agent-memory"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-agent-memory"
    },
    "preview": {
     "w": 60,
@@ -24948,10 +24948,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-guardrails",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-guardrails",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-guardrails",
     "snapshot": "prism-term snapshot ai-guardrails --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-guardrails'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-guardrails"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-guardrails"
    },
    "preview": {
     "w": 60,
@@ -24999,10 +24999,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-batch-jobs",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-batch-jobs",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-batch-jobs",
     "snapshot": "prism-term snapshot ai-batch-jobs --size 72x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-batch-jobs'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-batch-jobs"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-batch-jobs"
    },
    "preview": {
     "w": 60,
@@ -25197,10 +25197,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-logprob-heat",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-logprob-heat",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-logprob-heat",
     "snapshot": "prism-term snapshot ai-logprob-heat --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-logprob-heat'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-logprob-heat"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-logprob-heat"
    },
    "preview": {
     "w": 60,
@@ -25248,10 +25248,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-embedding-neighbors",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-embedding-neighbors",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-embedding-neighbors",
     "snapshot": "prism-term snapshot ai-embedding-neighbors --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-embedding-neighbors'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-embedding-neighbors"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-embedding-neighbors"
    },
    "preview": {
     "w": 60,
@@ -25299,10 +25299,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-prompt-cache",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-prompt-cache",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-prompt-cache",
     "snapshot": "prism-term snapshot ai-prompt-cache --size 72x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-prompt-cache'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-prompt-cache"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-prompt-cache"
    },
    "preview": {
     "w": 60,
@@ -25350,10 +25350,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-moe-routing",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-moe-routing",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-moe-routing",
     "snapshot": "prism-term snapshot ai-moe-routing --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-moe-routing'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-moe-routing"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-moe-routing"
    },
    "preview": {
     "w": 60,
@@ -25401,10 +25401,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-beam-search",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-beam-search",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-beam-search",
     "snapshot": "prism-term snapshot ai-beam-search --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-beam-search'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-beam-search"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-beam-search"
    },
    "preview": {
     "w": 60,
@@ -25452,10 +25452,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-continuous-batching",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-continuous-batching",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-continuous-batching",
     "snapshot": "prism-term snapshot ai-continuous-batching --size 72x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-continuous-batching'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-continuous-batching"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-continuous-batching"
    },
    "preview": {
     "w": 60,
@@ -25503,10 +25503,10 @@
    ],
    "usage": {
     "cli": "prism-term play ai-quantization",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ai-quantization",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ai-quantization",
     "snapshot": "prism-term snapshot ai-quantization --size 64x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ai-quantization'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ai-quantization"
+    "curl": "curl -sL https://prism.k33bz.com/f/ai-quantization"
    },
    "preview": {
     "w": 60,
@@ -26765,10 +26765,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-gpu-monitor",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-gpu-monitor",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-gpu-monitor",
     "snapshot": "prism-term snapshot ops-gpu-monitor --size 92x29",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-gpu-monitor'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-gpu-monitor"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-gpu-monitor"
    },
    "preview": {
     "w": 60,
@@ -27016,10 +27016,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-smartctl",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-smartctl",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-smartctl",
     "snapshot": "prism-term snapshot ops-smartctl --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-smartctl'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-smartctl"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-smartctl"
    },
    "preview": {
     "w": 60,
@@ -27070,10 +27070,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-lsblk",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-lsblk",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-lsblk",
     "snapshot": "prism-term snapshot ops-lsblk --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-lsblk'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-lsblk"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-lsblk"
    },
    "preview": {
     "w": 60,
@@ -27123,10 +27123,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-e2fsck",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-e2fsck",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-e2fsck",
     "snapshot": "prism-term snapshot ops-e2fsck --size 80x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-e2fsck'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-e2fsck"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-e2fsck"
    },
    "preview": {
     "w": 60,
@@ -27671,10 +27671,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-supervisorctl",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-supervisorctl",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-supervisorctl",
     "snapshot": "prism-term snapshot ops-supervisorctl --size 80x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-supervisorctl'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-supervisorctl"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-supervisorctl"
    },
    "preview": {
     "w": 60,
@@ -27725,10 +27725,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-strace",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-strace",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-strace",
     "snapshot": "prism-term snapshot ops-strace --size 80x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-strace'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-strace"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-strace"
    },
    "preview": {
     "w": 60,
@@ -28028,10 +28028,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-docker-build",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-docker-build",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-docker-build",
     "snapshot": "prism-term snapshot ops-docker-build --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-docker-build'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-docker-build"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-docker-build"
    },
    "preview": {
     "w": 60,
@@ -28282,10 +28282,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-grep",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-grep",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-grep",
     "snapshot": "prism-term snapshot ops-grep --size 80x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-grep'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-grep"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-grep"
    },
    "preview": {
     "w": 60,
@@ -28336,10 +28336,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-coredumpctl",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-coredumpctl",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-coredumpctl",
     "snapshot": "prism-term snapshot ops-coredumpctl --size 80x18",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-coredumpctl'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-coredumpctl"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-coredumpctl"
    },
    "preview": {
     "w": 60,
@@ -28590,10 +28590,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-ssh-hostkey",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-ssh-hostkey",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-ssh-hostkey",
     "snapshot": "prism-term snapshot ops-ssh-hostkey --size 80x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-ssh-hostkey'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-ssh-hostkey"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-ssh-hostkey"
    },
    "preview": {
     "w": 60,
@@ -28644,10 +28644,10 @@
    ],
    "usage": {
     "cli": "prism-term play ops-w",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ops-w",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ops-w",
     "snapshot": "prism-term snapshot ops-w --size 80x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ops-w'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ops-w"
+    "curl": "curl -sL https://prism.k33bz.com/f/ops-w"
    },
    "preview": {
     "w": 60,
@@ -30679,10 +30679,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-combobox",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-combobox",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-combobox",
     "snapshot": "prism-term snapshot input-combobox --size 56x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-combobox'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-combobox"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-combobox"
    },
    "preview": {
     "w": 56,
@@ -30729,10 +30729,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-transfer-list",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-transfer-list",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-transfer-list",
     "snapshot": "prism-term snapshot input-transfer-list --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-transfer-list'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-transfer-list"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-transfer-list"
    },
    "preview": {
     "w": 60,
@@ -30779,10 +30779,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-reorder-list",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-reorder-list",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-reorder-list",
     "snapshot": "prism-term snapshot input-reorder-list --size 52x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-reorder-list'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-reorder-list"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-reorder-list"
    },
    "preview": {
     "w": 52,
@@ -30829,10 +30829,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-cascading-columns",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-cascading-columns",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-cascading-columns",
     "snapshot": "prism-term snapshot input-cascading-columns --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-cascading-columns'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-cascading-columns"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-cascading-columns"
    },
    "preview": {
     "w": 60,
@@ -30879,10 +30879,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-radio-cards",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-radio-cards",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-radio-cards",
     "snapshot": "prism-term snapshot input-radio-cards --size 72x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-radio-cards'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-radio-cards"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-radio-cards"
    },
    "preview": {
     "w": 60,
@@ -30929,10 +30929,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-row-actions",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-row-actions",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-row-actions",
     "snapshot": "prism-term snapshot input-row-actions --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-row-actions'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-row-actions"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-row-actions"
    },
    "preview": {
     "w": 60,
@@ -31175,10 +31175,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-checkbox-tree",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-checkbox-tree",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-checkbox-tree",
     "snapshot": "prism-term snapshot input-checkbox-tree --size 56x13",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-checkbox-tree'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-checkbox-tree"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-checkbox-tree"
    },
    "preview": {
     "w": 56,
@@ -31225,10 +31225,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-segmented",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-segmented",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-segmented",
     "snapshot": "prism-term snapshot input-segmented --size 60x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-segmented'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-segmented"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-segmented"
    },
    "preview": {
     "w": 60,
@@ -31276,10 +31276,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-filter-chips",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-filter-chips",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-filter-chips",
     "snapshot": "prism-term snapshot input-filter-chips --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-filter-chips'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-filter-chips"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-filter-chips"
    },
    "preview": {
     "w": 60,
@@ -31326,10 +31326,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-permission-grid",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-permission-grid",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-permission-grid",
     "snapshot": "prism-term snapshot input-permission-grid --size 64x11",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-permission-grid'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-permission-grid"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-permission-grid"
    },
    "preview": {
     "w": 60,
@@ -31376,10 +31376,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-hold-confirm",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-hold-confirm",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-hold-confirm",
     "snapshot": "prism-term snapshot input-hold-confirm --size 56x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-hold-confirm'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-hold-confirm"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-hold-confirm"
    },
    "preview": {
     "w": 56,
@@ -31623,10 +31623,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-cron-field",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-cron-field",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-cron-field",
     "snapshot": "prism-term snapshot input-cron-field --size 60x9",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-cron-field'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-cron-field"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-cron-field"
    },
    "preview": {
     "w": 60,
@@ -31674,10 +31674,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-tag-input",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-tag-input",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-tag-input",
     "snapshot": "prism-term snapshot input-tag-input --size 60x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-tag-input'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-tag-input"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-tag-input"
    },
    "preview": {
     "w": 60,
@@ -31725,10 +31725,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-otp-code",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-otp-code",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-otp-code",
     "snapshot": "prism-term snapshot input-otp-code --size 52x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-otp-code'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-otp-code"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-otp-code"
    },
    "preview": {
     "w": 52,
@@ -31776,10 +31776,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-regex-field",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-regex-field",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-regex-field",
     "snapshot": "prism-term snapshot input-regex-field --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-regex-field'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-regex-field"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-regex-field"
    },
    "preview": {
     "w": 60,
@@ -31974,10 +31974,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-history-search",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-history-search",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-history-search",
     "snapshot": "prism-term snapshot input-history-search --size 64x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-history-search'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-history-search"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-history-search"
    },
    "preview": {
     "w": 60,
@@ -32025,10 +32025,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-ex-command",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-ex-command",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-ex-command",
     "snapshot": "prism-term snapshot input-ex-command --size 72x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-ex-command'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-ex-command"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-ex-command"
    },
    "preview": {
     "w": 60,
@@ -32076,10 +32076,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-keymap-help",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-keymap-help",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-keymap-help",
     "snapshot": "prism-term snapshot input-keymap-help --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-keymap-help'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-keymap-help"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-keymap-help"
    },
    "preview": {
     "w": 60,
@@ -32127,10 +32127,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-recent-switcher",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-recent-switcher",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-recent-switcher",
     "snapshot": "prism-term snapshot input-recent-switcher --size 60x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-recent-switcher'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-recent-switcher"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-recent-switcher"
    },
    "preview": {
     "w": 60,
@@ -32178,10 +32178,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-palette-steps",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-palette-steps",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-palette-steps",
     "snapshot": "prism-term snapshot input-palette-steps --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-palette-steps'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-palette-steps"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-palette-steps"
    },
    "preview": {
     "w": 60,
@@ -32474,10 +32474,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-save-dialog",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-save-dialog",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-save-dialog",
     "snapshot": "prism-term snapshot input-save-dialog --size 64x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-save-dialog'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-save-dialog"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-save-dialog"
    },
    "preview": {
     "w": 60,
@@ -32525,10 +32525,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-error-details",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-error-details",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-error-details",
     "snapshot": "prism-term snapshot input-error-details --size 64x13",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-error-details'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-error-details"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-error-details"
    },
    "preview": {
     "w": 60,
@@ -32576,10 +32576,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-conflict-dialog",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-conflict-dialog",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-conflict-dialog",
     "snapshot": "prism-term snapshot input-conflict-dialog --size 72x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-conflict-dialog'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-conflict-dialog"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-conflict-dialog"
    },
    "preview": {
     "w": 60,
@@ -32823,10 +32823,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-breadcrumbs",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-breadcrumbs",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-breadcrumbs",
     "snapshot": "prism-term snapshot input-breadcrumbs --size 72x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-breadcrumbs'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-breadcrumbs"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-breadcrumbs"
    },
    "preview": {
     "w": 60,
@@ -32874,10 +32874,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-pagination",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-pagination",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-pagination",
     "snapshot": "prism-term snapshot input-pagination --size 64x10",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-pagination'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-pagination"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-pagination"
    },
    "preview": {
     "w": 60,
@@ -32925,10 +32925,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-toolbar-overflow",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-toolbar-overflow",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-toolbar-overflow",
     "snapshot": "prism-term snapshot input-toolbar-overflow --size 72x8",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-toolbar-overflow'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-toolbar-overflow"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-toolbar-overflow"
    },
    "preview": {
     "w": 60,
@@ -32976,10 +32976,10 @@
    ],
    "usage": {
     "cli": "prism-term play input-side-nav",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play input-side-nav",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play input-side-nav",
     "snapshot": "prism-term snapshot input-side-nav --size 64x12",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('input-side-nav'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/input-side-nav"
+    "curl": "curl -sL https://prism.k33bz.com/f/input-side-nav"
    },
    "preview": {
     "w": 60,
@@ -35005,10 +35005,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-dolphins",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-dolphins",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-dolphins",
     "snapshot": "prism-term snapshot ascii-dolphins --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-dolphins'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-dolphins"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-dolphins"
    },
    "preview": {
     "w": 60,
@@ -35058,10 +35058,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-campfire",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-campfire",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-campfire",
     "snapshot": "prism-term snapshot ascii-campfire --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-campfire'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-campfire"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-campfire"
    },
    "preview": {
     "w": 60,
@@ -35361,10 +35361,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-lighthouse",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-lighthouse",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-lighthouse",
     "snapshot": "prism-term snapshot ascii-lighthouse --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-lighthouse'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-lighthouse"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-lighthouse"
    },
    "preview": {
     "w": 60,
@@ -35413,10 +35413,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-storm-ship",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-storm-ship",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-storm-ship",
     "snapshot": "prism-term snapshot ascii-storm-ship --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-storm-ship'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-storm-ship"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-storm-ship"
    },
    "preview": {
     "w": 60,
@@ -35465,10 +35465,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-waterfall",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-waterfall",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-waterfall",
     "snapshot": "prism-term snapshot ascii-waterfall --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-waterfall'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-waterfall"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-waterfall"
    },
    "preview": {
     "w": 60,
@@ -35517,10 +35517,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-balloon",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-balloon",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-balloon",
     "snapshot": "prism-term snapshot ascii-balloon --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-balloon'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-balloon"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-balloon"
    },
    "preview": {
     "w": 60,
@@ -35569,10 +35569,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-castle",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-castle",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-castle",
     "snapshot": "prism-term snapshot ascii-castle --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-castle'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-castle"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-castle"
    },
    "preview": {
     "w": 60,
@@ -35622,10 +35622,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-whale",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-whale",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-whale",
     "snapshot": "prism-term snapshot ascii-whale --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-whale'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-whale"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-whale"
    },
    "preview": {
     "w": 60,
@@ -35674,10 +35674,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-caravan",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-caravan",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-caravan",
     "snapshot": "prism-term snapshot ascii-caravan --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-caravan'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-caravan"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-caravan"
    },
    "preview": {
     "w": 60,
@@ -35726,10 +35726,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-fireflies",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-fireflies",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-fireflies",
     "snapshot": "prism-term snapshot ascii-fireflies --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-fireflies'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-fireflies"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-fireflies"
    },
    "preview": {
     "w": 60,
@@ -35980,10 +35980,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-bios-post",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-bios-post",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-bios-post",
     "snapshot": "prism-term snapshot ascii-bios-post --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-bios-post'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-bios-post"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-bios-post"
    },
    "preview": {
     "w": 60,
@@ -36032,10 +36032,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-tape-loader",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-tape-loader",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-tape-loader",
     "snapshot": "prism-term snapshot ascii-tape-loader --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-tape-loader'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-tape-loader"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-tape-loader"
    },
    "preview": {
     "w": 60,
@@ -36083,10 +36083,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-chomp-sync",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-chomp-sync",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-chomp-sync",
     "snapshot": "prism-term snapshot ascii-chomp-sync --size 80x16",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-chomp-sync'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-chomp-sync"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-chomp-sync"
    },
    "preview": {
     "w": 60,
@@ -36134,10 +36134,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-beachball",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-beachball",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-beachball",
     "snapshot": "prism-term snapshot ascii-beachball --size 48x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-beachball'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-beachball"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-beachball"
    },
    "preview": {
     "w": 48,
@@ -36186,10 +36186,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-defrag",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-defrag",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-defrag",
     "snapshot": "prism-term snapshot ascii-defrag --size 80x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-defrag'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-defrag"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-defrag"
    },
    "preview": {
     "w": 60,
@@ -36238,10 +36238,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-file-copy",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-file-copy",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-file-copy",
     "snapshot": "prism-term snapshot ascii-file-copy --size 64x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-file-copy'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-file-copy"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-file-copy"
    },
    "preview": {
     "w": 60,
@@ -36290,10 +36290,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-container-crane",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-container-crane",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-container-crane",
     "snapshot": "prism-term snapshot ascii-container-crane --size 80x20",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-container-crane'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-container-crane"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-container-crane"
    },
    "preview": {
     "w": 60,
@@ -36341,10 +36341,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-chase-lights",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-chase-lights",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-chase-lights",
     "snapshot": "prism-term snapshot ascii-chase-lights --size 64x14",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-chase-lights'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-chase-lights"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-chase-lights"
    },
    "preview": {
     "w": 60,
@@ -36832,10 +36832,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-block-stacker",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-block-stacker",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-block-stacker",
     "snapshot": "prism-term snapshot ascii-block-stacker --size 64x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-block-stacker'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-block-stacker"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-block-stacker"
    },
    "preview": {
     "w": 60,
@@ -36884,10 +36884,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-dungeon-crawl",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-dungeon-crawl",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-dungeon-crawl",
     "snapshot": "prism-term snapshot ascii-dungeon-crawl --size 80x24",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-dungeon-crawl'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-dungeon-crawl"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-dungeon-crawl"
    },
    "preview": {
     "w": 60,
@@ -36936,10 +36936,10 @@
    ],
    "usage": {
     "cli": "prism-term play ascii-starship-command",
-    "npx": "npx -y --package=https://prism.jeremyfhall.com/dl/prism-term.tgz prism-term play ascii-starship-command",
+    "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term play ascii-starship-command",
     "snapshot": "prism-term snapshot ascii-starship-command --size 72x22",
     "code": "import { play, findFacet } from 'prism-term';\nawait play(findFacet('ascii-starship-command'));",
-    "curl": "curl -sL https://prism.jeremyfhall.com/f/ascii-starship-command"
+    "curl": "curl -sL https://prism.k33bz.com/f/ascii-starship-command"
    },
    "preview": {
     "w": 60,

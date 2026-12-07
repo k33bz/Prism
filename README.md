@@ -8,7 +8,7 @@ Made by [crazy54](https://github.com/crazy54) (Jeremy Francis Hall) · modified 
 
 **[prism.k33bz.com](https://prism.k33bz.com)** · [open the gallery](https://prism.k33bz.com/Prism.html)
 
-A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **435 terminal facets** ([prism-term](./prism-term)) and **372 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
+A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **691 terminal facets** ([prism-term](./prism-term)) and **372 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
 
 ![Effects](https://img.shields.io/badge/effects-3687-ff9900) ![Galleries](https://img.shields.io/badge/galleries-18-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Offline](https://img.shields.io/badge/offline-100%25-3fb950) ![MCP](https://img.shields.io/badge/MCP-server%20included-c879ff) ![Single file](https://img.shields.io/badge/single%20file-HTML-e0a52b)
 
@@ -28,6 +28,7 @@ This is [k33bz/Prism](https://github.com/k33bz/Prism), a fork of [crazy54/Prism]
 - **Git-derived metadata:** every catalog record carries `addedOn`, `updatedOn` and `author` mined from history, the New Facets page is built from those dates with an adjustable window, and Search filters and sorts by author.
 - **From upstream's `feat/prism-design-language` branch:** [prism-term](./prism-term) (the terminal engine and its catalog), [Prism Deck](./prism-deck) (the Stream Deck engine, catalog and plugin), the Terminal and Stream Deck pages in `Prism.html`, the five terminal tools in the MCP server and the redesigned [website](./website), all by Jeremy Hall. The fork points them at [prism.k33bz.com](https://prism.k33bz.com), keeps the site free of monitoring and third-party requests, and adds an **AI console** to Prism Deck: keys, spans, whole-deck moments and two profiles after the owner's own Stream Deck console for coding agents ([`prism-deck/docs/ai-console.md`](./prism-deck/docs/ai-console.md)).
 - **From upstream's `main` (October 2026):** [Prism Control](./prism-control), its Game Link for Counter-Strike 2 and 136 new glyphs in Prism Deck, the Game Link demo page, and the nine Smart Deck preference tools in the MCP server, all by Jeremy Hall. The deck plugin id stays `com.k33bz.prism` here.
+- **From upstream's `main` (November 2026):** 256 more terminal facets (435 to 691, in the same 17 galleries) and the **New** filter on the Terminal and Stream Deck pages, by Jeremy Hall.
 
 Every facet records who introduced it (`author`: `crazy54` upstream, `k33bz` fork), so attribution travels with the catalog rather than living in this paragraph.
 
@@ -46,7 +47,7 @@ It serves two audiences from the same source of truth:
 
 ## Prism for the terminal
 
-The second catalog is drawn in text: **435 terminal facets** in **17 galleries** (spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects), sorted into galleries and categories like the web catalog. Every facet is drawn by [`prism-term`](./prism-term), a zero-dependency Node engine that adapts to the terminal it lands in: truecolor down to mono, braille and block glyphs down to 7-bit ASCII, 80 by 24 and up.
+The second catalog is drawn in text: **691 terminal facets** in **17 galleries** (spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects), sorted into galleries and categories like the web catalog. Every facet is drawn by [`prism-term`](./prism-term), a zero-dependency Node engine that adapts to the terminal it lands in: truecolor down to mono, braille and block glyphs down to 7-bit ASCII, 80 by 24 and up.
 
 | Where | What you get | Start with |
 |---|---|---|
@@ -418,7 +419,7 @@ The MCP server's `compose` / `compose_with_template` tools do all of this for yo
 .
 ├── Prism.html              ← the whole tool: UI + all galleries + the JSON islands (web, terminal, deck)
 ├── README.md               ← you are here
-├── prism-term/             ← the terminal engine, its 435-facet catalog, CLI, curl-site builder, terminal color schemes
+├── prism-term/             ← the terminal engine, its 691-facet catalog, CLI, curl-site builder, terminal color schemes
 ├── prism-deck/             ← the Stream Deck engine, its 372-facet catalog, plugin and profile builders, Linux driver
 ├── prism-control/          ← upstream's native Windows plugin for the Stream Deck app (C#/.NET): Smart Deck, Sight, Game Link, data API; docs/
 ├── website/                ← prism.k33bz.com: landing page, /terminal/, /deck/; `node website/build.mjs site-dist`
