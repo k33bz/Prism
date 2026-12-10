@@ -1,0 +1,30 @@
+# Build the site on every branch push, without publishing it, so a change that would break
+# the Pages deploy on main shows up on its pull request first. pages.yml runs the same build
+# on main and deploys it; this one only builds.
+#
+# It runs in both places. Forgejo (the primary repo) runs it on its own runner, and the result
+# shows on the pull request there. Forgejo also mirrors branches to GitHub, where it runs on
+# the same x64 ubuntu runner as the deploy: that run is the one that matches what Pages will
+# do (see "Build" in website/README.md for the CPU difference that broke a deploy).
+name: Site check
+on:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # The same command as pages.yml. It stops on a stale catalog or island, a count that
+      # disagrees with the catalogs, a broken link, or a page that would load from another origin.
+      - run: node website/build.mjs site-dist
