@@ -107,8 +107,6 @@ The Galleon 100 SD also needs `python3` (standard library only) for its keep-ali
 
 ### AI live editing (off by default)
 
-> **In this repository:** the plugin's live channel is here, but the MCP server's deck tools (`deck_*`, `deck_live_*`) are not yet: they live in upstream's `prism-mcp-server` (crazy54/Prism, branch `feat/prism-design-language`). Leave **Allow AI editing** off until they arrive; nothing in this repository connects to the channel.
-
 With **Allow AI editing** switched on in the plugin settings, an assistant connected through Prism's MCP server ([`prism-mcp-server`](../prism-mcp-server)) can change how **Prism's own keys and dials look**: glyphs, facets, themes, titles, dial feedback or a whole layout page. It can't run programs, press hotkeys, type, open URLs, switch profiles or touch other plugins' keys.
 
 1. **Switch it on.** Open any Prism key's property inspector and turn on **Allow AI editing** under *Plugin settings*. While it's off, nothing listens and no file is written.
@@ -173,7 +171,7 @@ Run `npm link` in this folder for a global `prism-deck` command. `shoot.mjs` tak
 | [`src/web/README.md`](./src/web/README.md) | the browser runtime (virtual devices, offline island loader) |
 | [`docs/ASSIGNMENTS.md`](./docs/ASSIGNMENTS.md) | who built which themes, glyphs, galleries and apps |
 
-The key grammar (safe area, type sizes at 72 and 144 px, the state language) comes from Refraction, Prism's design language (`design/README.md` in upstream's `feat/prism-design-language` branch; this repository has no `design/` folder yet).
+The key grammar (safe area, type sizes at 72 and 144 px, the state language) comes from Refraction, Prism's design language ([`design/README.md`](../design/README.md)).
 
 ## Generated files
 

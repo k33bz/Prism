@@ -6674,7 +6674,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/artist.js",
@@ -6801,7 +6801,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/rewind-10.js",
@@ -6928,7 +6928,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/forward-10.js",
@@ -7055,7 +7055,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/chapter-next.js",
@@ -7181,7 +7181,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/frame-next.js",
@@ -7308,7 +7308,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/chapter-prev.js",
@@ -7433,7 +7433,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/frame-prev.js",
@@ -7560,7 +7560,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/queue.js",
@@ -7687,7 +7687,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/replay.js",
@@ -7821,7 +7821,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/speed.js",
@@ -9693,7 +9693,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/fade.js",
@@ -9820,7 +9820,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/screenshot.js",
@@ -13000,7 +13000,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/zoom-reset.js",
@@ -13127,7 +13127,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/address-bar.js",
@@ -13253,7 +13253,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/arrow-down.js",
@@ -13378,7 +13378,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/arrow-left.js",
@@ -13503,7 +13503,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/arrow-right.js",
@@ -13630,7 +13630,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/arrow-up.js",
@@ -13758,7 +13758,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/close.js",
@@ -13891,7 +13891,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/fullscreen.js",
@@ -14017,7 +14017,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/goto-line.js",
@@ -14144,7 +14144,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/link.js",
@@ -14277,7 +14277,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pin.js",
@@ -14404,7 +14404,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/radial.js",
@@ -14531,7 +14531,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/scroll.js",
@@ -14657,7 +14657,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/scroll-bottom.js",
@@ -14783,7 +14783,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/scroll-top.js",
@@ -14910,7 +14910,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/tab.js",
@@ -15036,7 +15036,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/tab-group.js",
@@ -15162,7 +15162,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/zoom-in.js",
@@ -15287,7 +15287,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/zoom-out.js",
@@ -15945,7 +15945,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/bold.js",
@@ -16078,7 +16078,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/captions.js",
@@ -16205,7 +16205,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/comment.js",
@@ -16332,7 +16332,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/emoji.js",
@@ -16459,7 +16459,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/font-size.js",
@@ -16586,7 +16586,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/format.js",
@@ -16713,7 +16713,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/gif.js",
@@ -16840,7 +16840,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/heading.js",
@@ -16967,7 +16967,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/indent.js",
@@ -17094,7 +17094,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/italic.js",
@@ -17221,7 +17221,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/keyboard.js",
@@ -17348,7 +17348,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/layers.js",
@@ -17481,7 +17481,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/heart.js",
@@ -17608,7 +17608,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/settings.js",
@@ -17741,7 +17741,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/star.js",
@@ -17867,7 +17867,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/sticker.js",
@@ -17993,7 +17993,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/strike.js",
@@ -18128,7 +18128,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/eye.js",
@@ -19056,7 +19056,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/build.js",
@@ -19183,7 +19183,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/definition.js",
@@ -19310,7 +19310,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/diff.js",
@@ -19443,7 +19443,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/fold.js",
@@ -19570,7 +19570,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/references.js",
@@ -19696,7 +19696,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/step-into.js",
@@ -19822,7 +19822,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/step-out.js",
@@ -19949,7 +19949,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/symbol.js",
@@ -20631,7 +20631,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/leaf.js",
@@ -20758,7 +20758,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/align.js",
@@ -20886,7 +20886,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/auto-complete.js",
@@ -21013,7 +21013,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/bank.js",
@@ -21140,7 +21140,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/bank-left.js",
@@ -21267,7 +21267,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/bank-right.js",
@@ -21395,7 +21395,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/booster.js",
@@ -21529,7 +21529,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/brake.js",
@@ -21662,7 +21662,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/chain-lift.js",
@@ -21789,7 +21789,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/track-curve-left.js",
@@ -21916,7 +21916,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/track-curve-right.js",
@@ -22044,7 +22044,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/falloff.js",
@@ -22172,7 +22172,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pitch-level.js",
@@ -22306,7 +22306,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/heatmap.js",
@@ -22434,7 +22434,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/bank-level.js",
@@ -22562,7 +22562,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/length-plus.js",
@@ -22689,7 +22689,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/loop.js",
@@ -22816,7 +22816,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/path.js",
@@ -22943,7 +22943,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pitch.js",
@@ -23071,7 +23071,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pitch-down.js",
@@ -23199,7 +23199,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pitch-up.js",
@@ -23327,7 +23327,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/length-minus.js",
@@ -23454,7 +23454,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/smooth.js",
@@ -23583,7 +23583,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/special.js",
@@ -23710,7 +23710,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/stairs.js",
@@ -23838,7 +23838,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/station.js",
@@ -23965,7 +23965,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/track-straight.js",
@@ -24093,7 +24093,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/terrain.js",
@@ -24220,7 +24220,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/brush.js",
@@ -24347,7 +24347,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/clear.js",
@@ -24473,7 +24473,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/copy.js",
@@ -24600,7 +24600,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/cursor.js",
@@ -24726,7 +24726,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/cut.js",
@@ -24859,7 +24859,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/delete.js",
@@ -24992,7 +24992,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/edit.js",
@@ -25118,7 +25118,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/forward.js",
@@ -25250,7 +25250,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/magnet.js",
@@ -25377,7 +25377,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/move.js",
@@ -25502,7 +25502,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/paste.js",
@@ -25635,7 +25635,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/rename.js",
@@ -25760,7 +25760,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/replace.js",
@@ -25886,7 +25886,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/rotate.js",
@@ -26013,7 +26013,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/scale.js",
@@ -26141,7 +26141,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/select.js",
@@ -26274,7 +26274,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/snap.js",
@@ -26400,7 +26400,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/view-details.js",
@@ -26527,7 +26527,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/fit.js",
@@ -26659,7 +26659,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/hdr.js",
@@ -26786,7 +26786,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/view-icons.js",
@@ -26912,7 +26912,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/maximize.js",
@@ -27038,7 +27038,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/minimize.js",
@@ -27165,7 +27165,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/monitor.js",
@@ -27298,7 +27298,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/panel.js",
@@ -27431,7 +27431,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/pip.js",
@@ -27564,7 +27564,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/sidebar.js",
@@ -27692,7 +27692,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/layout.js",
@@ -27818,7 +27818,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/snap-left.js",
@@ -27944,7 +27944,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/snap-right.js",
@@ -28070,7 +28070,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/split-down.js",
@@ -28197,7 +28197,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/split.js",
@@ -28329,7 +28329,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/theater.js",
@@ -28456,7 +28456,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/window.js",
@@ -28589,7 +28589,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/beam.js",
@@ -28722,7 +28722,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/boost.js",
@@ -28849,7 +28849,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/crouch.js",
@@ -28976,7 +28976,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/exocraft.js",
@@ -29109,7 +29109,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/follow.js",
@@ -29236,7 +29236,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/freighter.js",
@@ -29363,7 +29363,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/galaxy.js",
@@ -29490,7 +29490,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/gamepad.js",
@@ -29618,7 +29618,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/height.js",
@@ -29751,7 +29751,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/jetpack.js",
@@ -29877,7 +29877,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/jump.js",
@@ -30004,7 +30004,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/land.js",
@@ -30131,7 +30131,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/roll.js",
@@ -30264,7 +30264,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/scanner.js",
@@ -30391,7 +30391,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/sun.js",
@@ -30524,7 +30524,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/walk.js",
@@ -30657,7 +30657,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/icons/warp.js",
@@ -48248,7 +48248,7 @@
      "device": "studio"
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/deck.js",
@@ -48351,7 +48351,7 @@
      "device": "studio"
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/span.js",
@@ -48471,7 +48471,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -48593,7 +48593,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -48716,7 +48716,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -48837,7 +48837,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -48960,7 +48960,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -49083,7 +49083,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -49205,7 +49205,7 @@
      }
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/vitals.js",
@@ -49286,7 +49286,7 @@
      "device": "plusxl"
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/strip.js",
@@ -49379,7 +49379,7 @@
      "segments": 1
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/strip.js",
@@ -49466,7 +49466,7 @@
      "device": "neo"
     }
    ],
-   "since": "0.1.0",
+   "since": "0.8.0",
    "credits": null,
    "game": null,
    "module": "prism-deck/src/facets/gamelink/screen.js",
@@ -49563,11 +49563,11 @@
   "prism-deck/src/facets/gamelink/_gl-kit.js": "// Game Link kit (not a facet): how every gamelink-* facet reads ctx.data.gamelink, picks its effect tier and turns\n// the game's events into QUANTIZED effect states. Pure: no drawing here (that's _gl-draw.js), no clocks of its own.\n//\n//   gameLinkOf(ctx)      → view { mode: 'demo' | 'waiting' | 'live', s (the v1 state or null), nowMs }\n//                          absent → the demo round (simGameLink(ctx.t), nowMs = t × 1000); null → waiting; else live (ctx.now)\n//   tierOf(ctx)          → 'full' | 'soft' | 'calm' | 'still'   (ctx.motion and the `effects` param; Still = static state only)\n//   faceOf(view)         → 'demo-…' never: 'waiting' | 'menu' | 'loading' | 'watching' | 'live' | 'dead' | 'spectating' | 'paused'\n//   fxOf(view, tier)     → the deck's effect state this instant: every field is a small integer step, so the frames of\n//                          one effect are a handful of distinct images per surface (runtimes dedupe identical frames)\n//   slotModel(slot, view, fx) → what one instrument shows (title, value, unit, sub, tone, bar …)\n//   layoutOf(ctx)        → which instrument sits on each key / readout surface of a deck\n//\n// The CS2 rules (lead/DECISIONS.md) are enforced here:\n//   - no bomb timer, ever: 'planted' is a steady pulse at a FIXED rate, phased on the wall clock (never on the plant\n//     time); nothing grows with time since the plant. The source never shows facets when the plant arrived (no\n//     bombPlanted event in the view: gamelink-fix L9), so the pulse itself is the plant's onset\n//   - flash follows the game: the whiteout level is the game's `flashed` value (held through silence by the source),\n//     only ever capped by the rise slew of the latest strike; ≤ 1 strike a second comes from the normalizer\n//   - self vs spectating: effects come from OUR events only (the normalizer's); a spectating face never shows vitals\n//     of the player we watch (the state never contains them)\n\nimport { simGameLink } from './_gl-sim.js';\nimport { clamp } from '../../scene/easing.js';\n\n/** The data every Game Link facet reads (the catalog's dataShape). */\nexport const DATA_SHAPE = Object.freeze({\n  gamelink: 'Game Link v1 (src/apps/sources/README.md § Game Link): { v, game, status, player { fresh, alive, team, health, armor, helmet, flashed 0–1, money, equip }, weapon { name, kind, clip, clipMax, reserve, reserveUnit, reloading, low }, stats, round { phase, number, bomb, result, reason }, match { map, title, side, us, them, target, matchPoint, result }, events [] } · absent = demo round · null = waiting',\n});\n\n// ── the three answers ─────────────────────────────────────────────────────────\n\n/** ctx.data.gamelink → { mode, s, nowMs }. */\nexport function gameLinkOf(ctx) {\n  const d = ctx.data;\n  if (!d || !Object.hasOwn(d, 'gamelink') || d.gamelink === undefined) return { mode: 'demo', s: simGameLink(ctx.t), nowMs: Math.round(ctx.t * 1000) };\n  const g = d.gamelink;\n  if (!g || typeof g !== 'object') return { mode: 'waiting', s: null, nowMs: ctx.now };\n  return { mode: 'live', s: g, nowMs: ctx.now };\n}\n\n/** The `effects` param every Game Link facet carries (default soft; full is opt-in; off = static state only). */\nexport const EFFECTS_PARAM = Object.freeze({ type: 'select', default: 'soft', options: ['soft', 'full', 'off'], label: 'Effects (soft · full · off)' });\n\n/** The effect tier: Still (or effects off) → static state only; Calm → gentle; else the param. */\nexport function tierOf(ctx) {\n  const e = ctx.params?.effects ?? 'soft';\n  if (ctx.reduced || ctx.motion === 'still' || e === 'off') return 'still';\n  if (ctx.motion === 'calm') return 'calm';\n  return e === 'full' ? 'full' : 'soft';\n}\n\n/** The deck's face. */\nexport function faceOf(view) {\n  if (view.mode === 'waiting' || !view.s) return 'waiting';\n  const s = view.s;\n  switch (s.status) {\n    case 'menu': return 'menu';\n    case 'loading': return 'loading';\n    case 'watching': return 'watching';\n    case 'paused': return 'paused';\n    case 'spectating': case 'between': return 'spectating';\n    case 'live': return s.player && s.player.fresh !== false && s.player.alive === false ? 'dead' : 'live';\n    default: return 'menu';\n  }\n}\n\n/** Where the match is: 'warmup' | 'freeze' | 'live' | 'planted' | 'over' | 'halftime' | 'gameover' | null. */\nexport function phaseOf(s) {\n  if (!s?.match) return null;\n  const m = s.match, r = s.round;\n  if (m.phase === 'gameover') return 'gameover';\n  if (m.phase === 'intermission') return 'halftime';\n  if (m.phase === 'warmup') return 'warmup';\n  if (!r) return m.phase === 'live' ? 'live' : null;\n  if (r.phase === 'over') return 'over';\n  if (r.phase === 'freezetime') return 'freeze';\n  return r.bomb === 'planted' ? 'planted' : 'live';\n}\n\n// ── time and quantization ─────────────────────────────────────────────────────\n\n/** The newest event of one of `types` no older than `win` s (and not from the future) → { e, a (age s) } | null. */\nexport function newest(view, types, win) {\n  const list = view.s?.events;\n  if (!Array.isArray(list)) return null;\n  const set = typeof types === 'string' ? [types] : types;\n  for (let i = list.length - 1; i >= 0; i--) {\n    const e = list[i];\n    if (!e || !set.includes(e.type) || !Number.isFinite(e.at)) continue;\n    const a = (view.nowMs - e.at) / 1000;\n    if (a < -0.05) continue;\n    return a < win ? { e, a: Math.max(0, a) } : null;\n  }\n  return null;\n}\n\n/** The step (0 … n − 1) of an effect lasting `dur` s at age a, or -1 once it is over. */\nexport const stepOf = (a, dur, n) => (a >= dur ? -1 : Math.min(n - 1, Math.floor((a / dur) * n + 1e-9)));\n\n/** Flash whiteout levels per tier (the fade's distinct images per surface: rise + fall stay ≤ 8 sends on soft / full). */\nexport const FLASH_Q = Object.freeze({ full: 6, soft: 6, calm: 3 });\n/** The whiteout's peak opacity per tier (the photosensitivity cap: never a 100 % white field). */\nexport const FLASH_PEAK = Object.freeze({ full: 0.93, soft: 0.85, calm: 0.45 });\n/** Rise slew: the first frame of a strike shows at most half the peak; the full peak waits this long (s). */\nexport const FLASH_RISE = Object.freeze({ full: 0.08, soft: 0.12, calm: 0.5 });\n/** After a flash clears, light without a new strike stays faint this long (s): ≤ 1 bright onset a second. */\nexport const FLASH_REARM_S = 1;\n/** Planted: one pulse a second, whatever happens (a FIXED rate: not a timer). */\nexport const BOMB_PULSE_S = 1;\nconst PULSE_STEPS = [0, 1, 2, 3, 3, 2, 1, 0];   // a quantized triangle wave, 8 steps a period\n/** Damage never paints more than this opacity (edge shards only, never a red field). */\nexport const HURT_MAX_ALPHA = 0.55;\n\nconst DUR = { hurt: 0.6, kill: 1.0, death: 2.4, round: 1.8, defuse: 1.2, explode: 1.4, money: 1.6, hurtLabel: 1.5 };\n\n/**\n * The effect state at this instant. Every number is a step index, so identical instants of an effect give identical\n * frames. → { tier, flash, flashStill, hurt, kill, death, round, plant, pulse, defuse, explode, breathe, dim, face, phase }\n */\nexport function fxOf(view, tier) {\n  const s = view.s, face = faceOf(view), phase = phaseOf(s);\n  const fx = { tier, face, phase, flash: 0, flashRise: false, flashQ: FLASH_Q[tier] || 6, flashStill: false, hurt: null, kill: null, death: null, round: null, plant: null, pulse: 0, planted: false, defuse: null, explode: null, breathe: 0, dim: 0 };\n  if (face === 'spectating' || face === 'watching' || face === 'paused') fx.dim = 2;\n  else if (face === 'dead') fx.dim = 1;\n  if (!s || face === 'watching' || face === 'waiting' || face === 'menu' || face === 'loading') return fx;\n  const still = tier === 'still', calm = tier === 'calm';\n  const p = s.player;\n\n  // flash: follows the game's value; the latest strike limits the rise\n  const f = p && p.fresh !== false ? clamp(+p.flashed || 0) : 0;\n  if (still) fx.flashStill = f >= 0.3;\n  else if (f > 0) {\n    const Q = fx.flashQ;\n    const lf = Math.min(Q, Math.max(1, Math.ceil(f * Q - 1e-6)));\n    let lr = Q;\n    const rise = FLASH_RISE[tier];\n    const slew = (a) => (calm ? (a < rise / 2 ? 1 : a < rise ? 2 : Q) : a < rise ? Math.ceil(Q / 2) : Q);\n    const strike = newest(view, ['flashOnset', 'flashFull'], 1.5);\n    if (strike) lr = slew(strike.a);\n    // photosensitivity: light that comes back within a second of a clear without a new strike (the normalizer allows\n    // one a second) stays faint, then rises with the same slew: the deck never strobes on a stream that flickers\n    const clear = newest(view, 'flashClear', FLASH_REARM_S + rise);\n    if (clear && !(strike && strike.e.at > clear.e.at)) lr = Math.min(lr, clear.a < FLASH_REARM_S ? 1 : slew(clear.a - FLASH_REARM_S));\n    fx.flash = Math.min(lf, lr);\n    fx.flashRise = lr < lf;\n  }\n  if (still) {\n    fx.planted = phase === 'planted';\n    return fx;\n  }\n\n  // death: the glass cracks (drawn in over 0.3 s), holds, then fades into the dimmed face\n  const de = newest(view, 'death', DUR.death);\n  if (de) {\n    const a = de.a;\n    const k = calm ? (a < 1.6 ? 3 : a < 2.0 ? 4 : 5) : a < 0.3 ? Math.floor(a / 0.1) : a < 1.6 ? 3 : a < 2.0 ? 4 : 5;\n    fx.death = { k, grow: k < 3 ? (k + 1) / 3 : 1, alpha: k <= 3 ? 1 : k === 4 ? 0.5 : 0.22, origin: 'health' };\n  }\n  // damage: a center-out splash of refracted shards, reach scaled by the damage taken (no direction exists: none invented)\n  const hu = newest(view, 'hurt', DUR.hurt);\n  if (hu && !(de && Math.abs(de.e.at - hu.e.at) < 1)) {\n    const n = calm ? 2 : 6;\n    const k = stepOf(hu.a, DUR.hurt, n);\n    if (k >= 0) fx.hurt = { k, n, reach: clamp(0.3 + (+hu.e.damage || 0) / 90, 0.35, 1), dmg: +hu.e.damage || 0 };\n  }\n  // kill: a spectral shard burst on the kill counter, rippling across the deck; headshot sharper; multi-kills escalate\n  const ki = newest(view, 'kill', DUR.kill);\n  if (ki) {\n    const mk = s.events.find((e) => e.type === 'multiKill' && e.at === ki.e.at);\n    const count = Math.max(1, Math.min(5, +(mk?.count ?? ki.e.roundKills ?? 1) || 1));\n    const n = calm ? 4 : 10;\n    const k = stepOf(ki.a, DUR.kill, n);\n    if (k >= 0) fx.kill = { k, n, headshot: !!ki.e.headshot, count, label: mk?.label || null };\n  }\n  // round end: a sweep in the winner's color with the reason's flavor (a loss is a cool fade)\n  const ro = newest(view, ['roundWon', 'roundLost'], DUR.round);\n  if (ro) {\n    const won = ro.e.type === 'roundWon';\n    const a = ro.a;\n    let sweep = -1, wash = 0;\n    if (won && !calm) { if (a < 0.9) sweep = Math.floor(a / 0.09); wash = a < 0.9 ? 0 : a < 1.35 ? 2 : 1; }\n    else wash = a < 0.6 ? 3 : a < 1.2 ? 2 : 1;\n    if (calm) wash = Math.min(2, wash);\n    fx.round = { won, reason: ro.e.reason || null, team: ro.e.winTeam || null, sweep, sweeps: 10, wash };\n  }\n  // the bomb: planted = a steady alarm at a fixed rate (no onset of its own: the plant's time is never visible);\n  // defused cool, exploded warm\n  fx.planted = phase === 'planted';\n  if (fx.planted) {\n    const ph = (((view.nowMs / 1000) / BOMB_PULSE_S) % 1 + 1) % 1;\n    fx.pulse = PULSE_STEPS[Math.min(7, Math.floor(ph * 8))];\n  }\n  const bd = newest(view, 'bombDefused', DUR.defuse);\n  if (bd) { const n = calm ? 3 : 10; const k = stepOf(bd.a, DUR.defuse, n); if (k >= 0) fx.defuse = { k, n }; }\n  const bx = newest(view, 'bombExploded', DUR.explode);\n  if (bx) { const n = calm ? 3 : 10; const k = stepOf(bx.a, DUR.explode, n); if (k >= 0) fx.explode = { k, n }; }\n  // freezetime: calm breathing (three levels, a 4 s breath on the wall clock)\n  if (phase === 'freeze' && face === 'live') {\n    const ph = ((view.nowMs / 4000) % 1 + 1) % 1;\n    fx.breathe = Math.round((0.5 - 0.5 * Math.cos(ph * Math.PI * 2)) * 2);\n  }\n  return fx;\n}\n\n/** Is anything transient running (a frame that differs from the plain HUD)? */\nexport const fxBusy = (fx) => !!(fx.flash || fx.hurt || fx.kill || fx.death || fx.round || fx.plant || fx.defuse || fx.explode);\n\n// ── words and numbers ─────────────────────────────────────────────────────────\n\nconst WEAPONS = {\n  ak47: 'AK-47', m4a1_silencer: 'M4A1-S', m4a1: 'M4A4', awp: 'AWP', deagle: 'Deagle', usp_silencer: 'USP-S', glock: 'Glock-18', hkp2000: 'P2000',\n  p250: 'P250', fiveseven: 'Five-SeveN', tec9: 'Tec-9', cz75a: 'CZ75', elite: 'Dualies', revolver: 'R8', famas: 'FAMAS', galilar: 'Galil AR', aug: 'AUG',\n  sg556: 'SG 553', ssg08: 'SSG 08', scar20: 'SCAR-20', g3sg1: 'G3SG1', mac10: 'MAC-10', mp9: 'MP9', mp7: 'MP7', mp5sd: 'MP5-SD', ump45: 'UMP-45', p90: 'P90',\n  bizon: 'PP-Bizon', nova: 'Nova', xm1014: 'XM1014', sawedoff: 'Sawed-Off', mag7: 'MAG-7', m249: 'M249', negev: 'Negev', taser: 'Zeus', c4: 'C4',\n  flashbang: 'Flash', smokegrenade: 'Smoke', hegrenade: 'HE', molotov: 'Molotov', incgrenade: 'Incendiary', decoy: 'Decoy', healthshot: 'Medi-Shot',\n};\n/** A weapon's display name ('m4a1_silencer' → 'M4A1-S'; any knife → 'Knife'; unknown → tidied ASCII). */\nexport function weaponTitle(name) {\n  const k = String(name || '').toLowerCase().replace(/^weapon_/, '');\n  if (!k) return '—';\n  if (/^(knife|bayonet)/.test(k)) return 'Knife';\n  return WEAPONS[k] || k.replace(/[^a-z0-9]+/g, ' ').trim().toUpperCase().slice(0, 12) || '—';\n}\nconst KINDS = { knife: 'Knife', pistol: 'Pistol', smg: 'SMG', rifle: 'Rifle', shotgun: 'Shotgun', mg: 'MG', sniper: 'Sniper', grenade: 'Grenade', c4: 'C4', taser: 'Taser', other: 'Weapon' };\nexport const kindTitle = (k) => KINDS[k] || 'Weapon';\n\n/** $1,234 (US grouping, the real minus for negatives). */\nexport function money(v, { sign = false } = {}) {\n  if (!Number.isFinite(v)) return '—';\n  const a = Math.round(Math.abs(v)).toString().replace(/\\B(?=(\\d{3})+(?!\\d))/g, ',');\n  return `${v < 0 ? '−' : sign ? '+' : ''}$${a}`;\n}\nconst num = (v) => (Number.isFinite(v) ? String(Math.round(v)) : '—');\nexport const REASONS = Object.freeze({ elimination: 'Elimination', bomb_defused: 'Defused', bomb_exploded: 'Detonated', time: 'Time', rescue: 'Rescue', other: 'Round over' });\nexport const MULTI = Object.freeze({ 2: 'Double', 3: 'Triple', 4: 'Quad', 5: 'Ace' });\nexport const MULTI_SHORT = Object.freeze({ 2: '2K', 3: '3K', 4: '4K', 5: 'ACE' });\n\n// ── instruments ───────────────────────────────────────────────────────────────\n\n/** Every instrument slot a Game Link surface can show. */\nexport const SLOTS = Object.freeze(['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round', 'kda', 'nades', 'weapon', 'gear', 'mvp', 'map', 'scene', 'blank']);\n/** Their Spectrum hues (every instrument keeps its own position on the Spectrum, as the rest of Prism does). */\nexport const SLOT_HUE = Object.freeze({ health: 8, armor: 217.5, ammo: 60.4, money: 138.9, kills: 296, score: 243.6, round: 34.2, kda: 269.8, nades: 165.1, weapon: 86.5, gear: 112.7, mvp: 60.4, map: 191.3, scene: 217.5, blank: 217.5 });\n/** The two sides' hues (CT cool azure, T warm amber): the round sweep and the score chip. */\nexport const TEAM_HUE = Object.freeze({ CT: 232, T: 62 });\n\n/**\n * What an instrument shows. → { title, value, unit, sub, subTone, tone, bar, barTone, word (a word, not a number),\n *   hue, pict, dimmed, flag }\n */\nexport function slotModel(slot, view, fx) {\n  const s = view.s, face = fx.face, phase = fx.phase;\n  const p = s?.player || null, w = s?.weapon || null, st = s?.stats || null, r = s?.round || null, m = s?.match || null;\n  const off = face === 'waiting' || face === 'menu' || face === 'loading' || face === 'watching';\n  const stale = face === 'spectating' || face === 'paused';   // our last values, dimmed\n  const out = { slot, title: '', value: '—', unit: null, sub: null, subTone: null, tone: 'idle', bar: null, barTone: null, word: false, hue: SLOT_HUE[slot] ?? 217.5, pict: slot, dimmed: off || stale || face === 'dead' };\n  const dead = face === 'dead' || (p && p.alive === false);\n  switch (slot) {\n    case 'health': {\n      out.title = 'Health';\n      const hp = p?.health;\n      if (off || !Number.isFinite(hp)) { out.tone = 'off'; break; }\n      out.value = num(hp); out.bar = clamp(hp / 100);\n      if (Number.isFinite(p.armor)) out.bar2 = clamp(p.armor / 100);   // the armor under it, as in the game's HUD\n      if (stale || dead || hp <= 0) { out.tone = 'off'; out.sub = 'Down'; out.barTone = 'off'; break; }\n      out.tone = hp <= 10 ? 'crit' : hp <= 25 ? 'warn' : hp > 50 ? 'ok' : 'idle';\n      out.barTone = hp <= 25 ? 'neg' : hp <= 50 ? 'warn' : 'ok';\n      const h = newest(view, 'hurt', DUR.hurtLabel);\n      if (h && Number.isFinite(h.e.damage)) { out.sub = `−${Math.round(h.e.damage)}`; out.subTone = 'neg'; }\n      break;\n    }\n    case 'armor': {\n      out.title = 'Armor';\n      const ar = p?.armor;\n      if (off || !Number.isFinite(ar)) { out.tone = 'off'; break; }\n      out.value = num(ar); out.bar = clamp(ar / 100); out.barTone = 'info';\n      out.helmet = !!p.helmet;\n      out.sub = p.helmet ? 'Helmet' : ar > 0 ? 'Vest' : 'None';\n      out.tone = stale || dead || ar <= 0 ? 'off' : 'idle';\n      break;\n    }\n    case 'ammo': {\n      out.title = 'Ammo';\n      if (off || stale || dead || !w) { out.tone = 'off'; out.sub = w ? weaponTitle(w.name) : null; break; }\n      out.weapon = w;\n      if (!Number.isFinite(w.clip)) { out.value = weaponTitle(w.name); out.word = true; out.sub = kindTitle(w.kind); out.pict = w.kind === 'knife' ? 'knife' : w.kind === 'grenade' ? 'nades' : 'ammo'; break; }\n      out.value = num(w.clip);\n      out.unit = Number.isFinite(w.clipMax) ? `/${w.clipMax}` : null;\n      out.bar = Number.isFinite(w.clipMax) && w.clipMax > 0 ? clamp(w.clip / w.clipMax) : null;\n      out.sub = w.reserveUnit === 'mags' && Number.isFinite(w.reserve) ? `${w.reserve} ${w.reserve === 1 ? 'mag' : 'mags'}` : weaponTitle(w.name);\n      if (w.reloading) { out.tone = 'busy'; out.sub = 'Reload'; out.barTone = 'off'; }\n      else if (w.clip <= 0) { out.tone = 'crit'; out.barTone = 'neg'; out.sub = w.reserveUnit === 'mags' && w.reserve === 0 ? 'Empty' : 'Reload'; }\n      else if (w.low) { out.tone = 'warn'; out.barTone = 'warn'; }\n      else out.barTone = 'active';\n      break;\n    }\n    case 'money': {\n      out.title = phase === 'freeze' && face === 'live' ? 'Buy' : 'Money';\n      if (off || !Number.isFinite(p?.money)) { out.tone = 'off'; break; }\n      out.value = money(p.money);\n      out.tone = stale ? 'off' : phase === 'freeze' && face === 'live' ? 'active' : 'idle';\n      const mv = newest(view, 'money', DUR.money);\n      if (mv && Number.isFinite(mv.e.delta) && !stale) { out.sub = money(mv.e.delta, { sign: true }); out.subTone = mv.e.delta > 0 ? 'ok' : 'muted'; }\n      else if (Number.isFinite(p.equip)) out.sub = `Gear ${money(p.equip)}`;\n      break;\n    }\n    case 'kills': {\n      out.title = 'Kills';\n      const k = st?.roundKills;\n      if (off || !Number.isFinite(k)) { out.tone = 'off'; out.sub = off ? null : 'this round'; break; }\n      out.value = num(k);\n      out.sub = k >= 2 ? MULTI_SHORT[Math.min(5, k)] : Number.isFinite(st.roundHs) && st.roundHs > 0 ? `${st.roundHs} HS` : Number.isFinite(st.kills) ? `${st.kills} in match` : 'this round';\n      out.tone = stale ? 'off' : k >= 2 ? 'active' : 'idle';\n      out.multi = k >= 2 ? MULTI_SHORT[Math.min(5, k)] : null;\n      break;\n    }\n    case 'score': {\n      out.title = m?.side || 'Score';\n      out.side = m?.side || null;\n      if (off || !m || !Number.isFinite(m.us) || !Number.isFinite(m.them)) { out.tone = 'off'; if (m && Number.isFinite(m.ct)) { out.value = `${m.ct}–${m.t}`; out.sub = 'CT – T'; } break; }\n      out.value = `${m.us}–${m.them}`;\n      if (phase === 'gameover') { out.sub = m.result === 'win' ? 'Victory' : m.result === 'loss' ? 'Defeat' : 'Draw'; out.tone = m.result === 'win' ? 'ok' : 'off'; }\n      else if (m.matchPoint) { out.sub = 'Match point'; out.tone = 'warn'; }\n      else if (phase === 'halftime') { out.sub = 'Sides swap'; }\n      else out.sub = Number.isFinite(m.target) ? `first to ${m.target}` : m.title || null;\n      if (stale && phase !== 'gameover') out.tone = 'off';\n      break;\n    }\n    case 'round': {\n      out.title = r && Number.isFinite(r.number) ? `Round ${r.number}` : m?.title || 'Round';\n      out.word = true;\n      if (face === 'waiting') { out.value = 'Waiting'; out.sub = 'for CS2'; out.tone = 'off'; out.pict = 'link'; break; }\n      if (face === 'menu') { out.value = 'Menu'; out.sub = 'in CS2'; out.tone = 'off'; break; }\n      if (face === 'loading') { out.value = 'Loading'; out.sub = m?.title || null; out.tone = 'busy'; break; }\n      if (face === 'watching') { out.value = 'Watching'; out.sub = 'not your match'; out.tone = 'off'; break; }\n      if (face === 'paused') { out.value = 'Paused'; out.tone = 'off'; break; }\n      const reason = r?.reason ? REASONS[r.reason] || null : null;\n      switch (phase) {\n        case 'gameover': out.title = 'Match'; out.value = 'Final'; out.sub = m?.result === 'win' ? 'Victory' : m?.result === 'loss' ? 'Defeat' : 'Draw'; out.tone = m?.result === 'win' ? 'ok' : 'idle'; break;\n        case 'halftime': out.value = 'Half'; out.sub = 'time'; break;\n        case 'warmup': out.title = m?.title || 'Warmup'; out.value = 'Warmup'; out.sub = null; break;\n        case 'freeze': out.value = 'Buy'; out.sub = m?.matchPoint ? 'Match point' : 'freeze time'; out.tone = 'active'; break;\n        case 'planted': out.value = 'Planted'; out.sub = 'bomb'; out.tone = 'warn'; out.pict = 'bomb'; break;\n        case 'over': out.value = r?.result === 'win' ? 'Won' : r?.result === 'loss' ? 'Lost' : 'Over'; out.sub = reason; out.tone = r?.result === 'win' ? 'ok' : 'idle'; out.pict = r?.result === 'win' ? 'flag' : 'round'; break;\n        case 'live': default: out.value = 'Live'; out.sub = m?.matchPoint ? 'Match point' : m?.title || null; out.tone = m?.matchPoint ? 'warn' : 'idle'; break;\n      }\n      if (face === 'spectating') { out.title = out.title || 'Round'; out.value = 'Spectating'; out.sub = phase === 'over' ? reason || (r?.result === 'win' ? 'Won' : r?.result === 'loss' ? 'Lost' : null) : phase === 'planted' ? 'Planted' : null; out.tone = 'off'; out.pict = 'eye'; }\n      else if (face === 'dead' && phase !== 'over') { out.value = 'Down'; out.sub = phase === 'planted' ? 'Planted' : out.sub; out.tone = 'off'; }\n      if (fx.tier === 'still' && phase === 'planted' && face !== 'spectating') { out.value = 'Planted'; out.tone = 'warn'; }\n      if (fx.flashStill) out.sub = 'Flashed';   // Still: a static label, never a whiteout\n      break;\n    }\n    case 'kda': {\n      out.title = 'K · A · D';\n      if (off || !st || !Number.isFinite(st.kills)) { out.tone = 'off'; break; }\n      out.value = `${num(st.kills)}/${num(st.deaths)}`;\n      out.sub = st.assists === 1 ? '1 assist' : `${num(st.assists)} assists`;\n      out.kda = [st.kills, st.assists, st.deaths];\n      out.tone = stale ? 'off' : 'idle';\n      break;\n    }\n    case 'nades': {\n      out.title = 'Utility';\n      const g = s?.cs2?.grenades;\n      out.nades = g && p?.fresh !== false && !off ? g : null;\n      if (!out.nades) { out.tone = 'off'; break; }\n      const total = Object.values(g).reduce((a, b) => a + (+b || 0), 0);\n      out.value = num(total); out.tone = stale ? 'off' : 'idle';\n      break;\n    }\n    case 'weapon': {\n      out.title = w ? kindTitle(w.kind) : 'Weapon';\n      out.word = true;\n      if (off || stale || !w) { out.tone = 'off'; out.value = '—'; out.word = false; break; }\n      out.value = weaponTitle(w.name);\n      out.sub = w.reloading ? 'Reloading' : null;\n      out.pict = w.kind === 'knife' ? 'knife' : w.kind === 'grenade' ? 'nades' : 'ammo';\n      break;\n    }\n    case 'gear': {\n      out.title = 'Gear';\n      if (off || !Number.isFinite(p?.equip)) { out.tone = 'off'; break; }\n      out.value = money(p.equip);\n      const kit = !!s?.cs2?.defuseKit, c4 = !!s?.cs2?.hasC4;\n      out.sub = kit ? 'Defuse kit' : c4 ? 'Bomb carrier' : p.helmet ? 'Helmet' : null;\n      out.kit = kit; out.c4 = c4;\n      out.tone = stale ? 'off' : c4 ? 'active' : 'idle';\n      break;\n    }\n    case 'mvp': {\n      out.title = 'MVP';\n      if (off || !Number.isFinite(st?.mvps)) { out.tone = 'off'; break; }\n      out.value = num(st.mvps); out.sub = Number.isFinite(st.score) ? `score ${st.score}` : null;\n      out.tone = stale ? 'off' : newest(view, 'mvp', 6) ? 'active' : 'idle';\n      break;\n    }\n    case 'map': {\n      out.title = m?.mode ? m.mode[0].toUpperCase() + m.mode.slice(1) : 'Map';\n      out.word = true;\n      if (!m) { out.tone = 'off'; out.word = false; break; }\n      out.value = m.title || m.map || '—';\n      out.sub = m.side ? `${m.side} side` : null;\n      out.tone = off ? 'off' : 'idle';\n      break;\n    }\n    default: break;\n  }\n  return out;\n}\n\n// ── layouts ───────────────────────────────────────────────────────────────────\n\nconst L = (...rows) => rows;\n/** Per device (deck facet): key slots row by row ('scene' cells form the prism scene), readout slots (screen widgets / strip segments). */\nconst LAYOUTS = {\n  galleon: { keys: L(['score', 'round', 'kills'], ['scene', 'scene', 'scene'], ['scene', 'scene', 'scene'], ['kda', 'nades', 'weapon']), readout: ['health', 'armor', 'ammo', 'money'] },\n  plus: { keys: L(['score', 'round', 'kills', 'kda'], ['scene', 'scene', 'scene', 'scene']), readout: ['health', 'armor', 'ammo', 'money'] },\n  plusxl: { keys: L(['score', 'round', 'kills', 'kda', 'nades', 'weapon', 'gear', 'mvp', 'map'], Array(9).fill('scene'), Array(9).fill('scene'), Array(9).fill('scene')), readout: ['health', 'armor', 'ammo', 'money', 'kills', 'score'] },\n  mk2: { keys: L(['health', 'armor', 'ammo', 'money', 'kills'], Array(5).fill('scene'), ['score', 'round', 'kda', 'nades', 'weapon']) },\n  xl: { keys: L(['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round', 'kda'], Array(8).fill('scene'), Array(8).fill('scene'), ['nades', 'weapon', 'scene', 'scene', 'scene', 'scene', 'gear', 'mvp']) },\n  mini: { keys: L(['health', 'armor', 'ammo'], ['money', 'kills', 'round']) },\n  neo: { keys: L(['health', 'armor', 'ammo', 'money'], ['kills', 'score', 'round', 'kda']), readout: ['round'] },\n  studio: { keys: L(['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round', 'kda', 'nades', 'weapon', 'gear', 'mvp', 'map', 'blank', 'blank', 'blank'], Array(16).fill('scene')) },\n};\nconst PRIORITY = ['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round', 'kda', 'nades', 'weapon', 'gear', 'mvp', 'map'];\n\n/**\n * Which instrument goes where on a deck. hud: no scene (every key an instrument, the rest blank). back: the\n * bottom-right key belongs to another action (the CS2 profiles' Back key): it is left blank, and if it held the round\n * (the face: Waiting, Planted, Won…) the round takes the place of the least important instrument left on the keys.\n * → { slots: [slot per grid cell, in cell order], readout: [slot per readout surface] }\n */\nexport function layoutOf(ctx, { hud = false, back = false } = {}) {\n  const cells = ctx.grid?.cells || [];\n  const cols = Math.max(1, ...cells.map((c) => c.col + 1)), rows = Math.max(1, ...cells.map((c) => c.row + 1));\n  const D = ctx.deck;\n  const nRead = D?.screen?.kind === 'galleon' ? 4 : D?.strip ? D.strip.segments : D?.screen?.kind === 'infobar' ? 1 : 0;\n  const known = LAYOUTS[ctx.device?.id] || LAYOUTS[ctx.device?.family];   // the 2022 Mini / XL use their family's layout\n  let grid = known && known.keys.length === rows && known.keys.every((r) => r.length === cols) ? known.keys : null;\n  let readout = known?.readout && known.readout.length === nRead ? known.readout : null;\n  if (!readout) readout = nRead === 1 ? ['round'] : PRIORITY.slice(0, nRead);\n  if (!grid) {\n    // generic: instruments on the first (and last) row, the scene between\n    const onReadout = new Set(nRead > 1 ? readout : []);\n    const pool = PRIORITY.filter((x) => !onReadout.has(x));\n    grid = Array.from({ length: rows }, (_, r) => Array.from({ length: cols }, () => 'scene'));\n    const fill = (r) => { for (let c = 0; c < cols; c++) grid[r][c] = pool.shift() || 'blank'; };\n    fill(0);\n    if (rows === 2 && cols < 4) fill(1);\n    if (rows >= 3) fill(rows - 1);\n  }\n  let slots = cells.map((c) => grid[c.row]?.[c.col] || 'blank');\n  if (hud) {\n    const onReadout = new Set(nRead > 1 ? readout : []);\n    const pool = PRIORITY.filter((x) => !onReadout.has(x) && !slots.includes(x));\n    slots = slots.map((x) => (x === 'scene' ? pool.shift() || 'blank' : x));\n  }\n  // ── the Back key (gamelink-fix) ──\n  if (back && cells.length > 1) {\n    const corner = cells.reduce((b, c, i) => (c.row > cells[b].row || (c.row === cells[b].row && c.col > cells[b].col) ? i : b), 0);\n    const gone = slots[corner];\n    slots = slots.map((x, i) => (i === corner ? 'blank' : x));\n    if (gone === 'round' && !readout.includes('round')) {\n      const rank = (x) => { const r = PRIORITY.indexOf(x); return r < 0 ? -1 : r; };\n      let worst = -1;\n      slots.forEach((x, i) => { if (x !== 'scene' && x !== 'blank' && x !== 'round' && (worst < 0 || rank(x) > rank(slots[worst]))) worst = i; });\n      if (worst >= 0) slots = slots.map((x, i) => (i === worst ? 'round' : x));\n    }\n  }\n  return { slots, readout };\n}\n",
   "prism-deck/src/facets/gamelink/_gl-pieces.js": "// Game Link pictograms (not a facet): generic instrument symbols on the 48-unit glyph grid (safe area 6–42), drawn\n// with glyph roles so every theme paints them like its own icons (k.pictogram). No game logos, no weapon models:\n// a medical cross, a shield, bullets, a coin, a crosshair, a generic round bomb …\n//\n//   PICT[name](pen, o)   name: health armor ammo money kills score round bomb kda nades weapon knife gear kit mvp map\n//                        eye link flag prism flash smoke he fire scene blank\n\nconst ACC = { role: 'accent', fill: true };\nconst LINE = { role: 'line' };\n\nfunction shield(p, { helmet = false } = {}) {\n  p.path('M24 7 L38.5 12.5 L38.5 23 C38.5 31.5 32.5 38 24 41.5 C15.5 38 9.5 31.5 9.5 23 L9.5 12.5 Z', { role: 'accent', weight: 1.1 });\n  if (helmet) p.path('M16 25 C16 19.5 19.5 16 24 16 C28.5 16 32 19.5 32 25 L32 27 L16 27 Z', ACC);\n  else p.line(24, 15, 24, 34, { role: 'dim', weight: 0.9 });\n}\n\nfunction bullet(p, x, y, w, h) {\n  const r = w / 2;\n  p.path(`M${x} ${y + h} L${x} ${y + r * 1.6} C${x} ${y + r * 0.4} ${x + r} ${y - r * 0.2} ${x + r} ${y - r * 0.2} C${x + r} ${y - r * 0.2} ${x + w} ${y + r * 0.4} ${x + w} ${y + r * 1.6} L${x + w} ${y + h} Z`, ACC);\n  p.line(x - 0.6, y + h + 2.2, x + w + 0.6, y + h + 2.2, { role: 'dim', weight: 0.9 });\n}\n\nfunction crosshair(p, { dot = true } = {}) {\n  p.circle(24, 24, 12.5, { role: 'accent', weight: 1.05 });\n  p.line(24, 6.5, 24, 15, LINE); p.line(24, 33, 24, 41.5, LINE); p.line(6.5, 24, 15, 24, LINE); p.line(33, 24, 41.5, 24, LINE);\n  if (dot) p.dot(24, 24, 2.6);\n}\n\nfunction star(p, cx = 24, cy = 25, R = 17, r = 7.4) {\n  const pts = [];\n  for (let i = 0; i < 10; i++) { const a = ((i * 36 - 90) * Math.PI) / 180, rr = i % 2 ? r : R; pts.push([cx + rr * Math.cos(a), cy + rr * Math.sin(a)]); }\n  p.polygon(pts, ACC);\n}\n\nexport const PICT = {\n  health: (p) => p.polygon([[19, 8], [29, 8], [29, 19], [40, 19], [40, 29], [29, 29], [29, 40], [19, 40], [19, 29], [8, 29], [8, 19], [19, 19]], ACC),\n  armor: (p, o = {}) => shield(p, o),\n  ammo: (p) => { bullet(p, 10, 12, 7, 23); bullet(p, 20.5, 12, 7, 23); bullet(p, 31, 12, 7, 23); },\n  weapon: (p) => { bullet(p, 19, 9, 10, 28); },\n  money: (p) => { p.circle(24, 24, 16, { role: 'accent', weight: 1.1 }); p.text('$', { x: 24, y: 31.5, size: 21, weight: 700, role: 'fill' }); },\n  kills: (p) => crosshair(p),\n  kda: (p) => { p.line(13, 11, 13, 37, { role: 'accent', weight: 1.2 }); p.line(21, 11, 21, 37, { role: 'accent', weight: 1.2 }); p.line(29, 11, 29, 37, { role: 'accent', weight: 1.2 }); p.line(36, 11, 36, 37, { role: 'dim', weight: 1.2 }); p.line(9, 30, 40, 18, LINE); },\n  score: (p) => { p.rect(9, 14, 11, 24, { r: 2.5, role: 'accent', fill: true }); p.rect(28, 20, 11, 18, { r: 2.5, role: 'dim', fill: true }); p.dot(24, 10, 2.2); },\n  round: (p) => { p.circle(24, 24, 15, { role: 'accent', weight: 1.1 }); p.circle(24, 24, 7, { role: 'dim', weight: 0.9 }); p.dot(24, 24, 2.6); },\n  flag: (p) => { p.line(13, 7, 13, 42, { role: 'line', weight: 1.1 }); p.polygon([[13, 8], [38, 13], [13, 25]], ACC); },\n  bomb: (p) => {\n    p.circle(22, 28, 12.5, ACC);\n    p.path('M29.5 18.5 C31 14.5 33.5 12.5 37 12', { role: 'line', weight: 1 });\n    p.line(37.5, 6.5, 37.5, 9, { role: 'spark', weight: 0.8 }); p.line(41.5, 11.5, 39.5, 11.5, { role: 'spark', weight: 0.8 }); p.line(40.8, 7.5, 39.2, 9.1, { role: 'spark', weight: 0.8 });\n    p.path('M16 24 C17 21.5 19 20 21.5 19.5', { role: 'spark', weight: 0.7, opacity: 0.8 });\n  },\n  nades: (p) => {\n    p.circle(24, 28, 12, ACC);\n    p.rect(20, 11, 8, 6, { r: 1.5, role: 'line', fill: true });\n    p.path('M28 14 L36 18 L36 24', { role: 'line', weight: 0.9 });\n    p.circle(17, 12, 3.5, { role: 'dim', weight: 0.8 });\n  },\n  flash: (p) => { p.circle(24, 24, 7.5, ACC); for (let i = 0; i < 8; i++) { const a = (i * 45 * Math.PI) / 180; p.line(24 + 11 * Math.cos(a), 24 + 11 * Math.sin(a), 24 + 17 * Math.cos(a), 24 + 17 * Math.sin(a), { role: 'accent', weight: 0.9 }); } },\n  smoke: (p) => p.path('M13 34 C7.5 34 7 26.5 12 25 C11 18.5 19 15 22.5 19.5 C25 13 35 14 34.5 21.5 C40.5 21.5 41.5 34 34.5 34 Z', ACC),\n  he: (p) => { p.circle(24, 27, 13, ACC); p.rect(20.5, 9.5, 7, 6, { r: 1.5, role: 'line', fill: true }); p.line(27, 12.5, 34, 16, { role: 'line', weight: 0.9 }); },\n  fire: (p) => p.path('M24 7 C27 15 35 18.5 35 28.5 A11 11 0 0 1 13 28.5 C13 22 17 19 18.5 14.5 C20.5 18 21.5 20.5 23.5 21.5 C25 17 24 11 24 7 Z', ACC),\n  knife: (p) => { p.path('M9 34 L33 10 C37 9 39.5 11.5 38 15 L15 38 Z', ACC); p.line(13, 30, 18, 35, { role: 'line', weight: 1.1 }); p.line(8, 40, 13, 35, { role: 'line', weight: 1.4 }); },\n  gear: (p) => { p.rect(9, 16, 30, 22, { r: 4, role: 'accent', weight: 1.1 }); p.path('M18 16 L18 11.5 L30 11.5 L30 16', { role: 'line', weight: 1 }); p.line(9, 25, 39, 25, { role: 'dim', weight: 0.9 }); p.rect(21, 22.5, 6, 5, { r: 1, role: 'accent', fill: true }); },\n  kit: (p) => { p.path('M14 9 L22 25', { role: 'accent', weight: 1.3 }); p.path('M34 9 L26 25', { role: 'accent', weight: 1.3 }); p.circle(24, 27, 3, { role: 'line', fill: true }); p.path('M22 29 L15 40', { role: 'line', weight: 1.6 }); p.path('M26 29 L33 40', { role: 'line', weight: 1.6 }); },\n  mvp: (p) => star(p),\n  map: (p) => { p.path('M24 41 C17 31 12 25.5 12 19 A12 12 0 0 1 36 19 C36 25.5 31 31 24 41 Z', { role: 'accent', weight: 1.1 }); p.circle(24, 19, 4.6, ACC); },\n  eye: (p) => { p.path('M6 24 C13 13 35 13 42 24 C35 35 13 35 6 24 Z', { role: 'line', weight: 1 }); p.circle(24, 24, 6, ACC); },\n  link: (p) => {\n    p.path('M21 27 L27 21', { role: 'accent', weight: 1.1 });\n    p.path('M19.5 18.5 L23 15 A7 7 0 0 1 33 25 L29.5 28.5', { role: 'line', weight: 1 });\n    p.path('M28.5 29.5 L25 33 A7 7 0 0 1 15 23 L18.5 19.5', { role: 'line', weight: 1 });\n  },\n  prism: (p) => { p.polygon([[24, 8], [41, 38], [7, 38]], { role: 'accent', weight: 1.1 }); p.line(24, 15, 15.5, 31, { role: 'spark', weight: 0.6, opacity: 0.8 }); },\n  scene: () => {},\n  blank: () => {},\n};\n\n/** The Utility key's four kinds (molotov and incendiary count as one fire). */\nexport const NADE_KINDS = Object.freeze([['flash', 'flashbang'], ['smoke', 'smoke'], ['he', 'he'], ['fire', 'molotov', 'incendiary']]);\n",
   "prism-deck/src/facets/gamelink/_gl-sim.js": "// The Game Link demo round: what Game Link facets show while nothing real is connected (the catalog, the web\n// player, conformance tests, and the plugin while Game Link is off, tagged DEMO). Pure and deterministic: fictional\n// CS2 GSI payloads, shaped like research/cs2-fixtures, replayed through the real normalizer\n// (src/apps/sources/gamelink-cs2.js), so the demo exercises exactly the code live data goes through.\n//\n//   simGameLink(t) → ctx.data.gamelink (v1) at t seconds; loops every SIM_LOOP s\n//     0–30 s  round 7, won: buy, round live, hurt, a flashbang (255, held, then a fade), a kill, a headshot double\n//             with low ammo, a reload, the bomb planted (a state: no timer), defused, round won, MVP\n//     30–60 s round 8, lost: hurt heavy, death, spectating a teammate (our last values, dimmed), round lost, between\n//   SIM_ROUNDS     the two scripted rounds ({ from, to, round, result })\n//   SIM_FRAMES     the raw payload timeline [{ t, payload }] (tests, the web replay)\n//\n// Times are on the sim's own clock: event `at` values are t × 1000 ms, so a facet that simulates computes\n// age = (t × 1000 − ev.at) / 1000. The plugin's simulated source calls simGameLink(Date.now() / 1000): there the\n// clock is the wall clock, the same as ctx.now. Every name and number is invented.\n\nimport { normalizeCs2, gameLinkView } from '../../apps/sources/gamelink-cs2.js';\n\nexport const SIM_LOOP = 60;\nexport const SIM_ROUNDS = Object.freeze([\n  Object.freeze({ from: 0, to: 30, round: 7, result: 'win' }),\n  Object.freeze({ from: 30, to: 60, round: 8, result: 'loss' }),\n]);\n\nconst SELF = '76500000000000001', MATE = '76500000000000002';   // fictional; the normalizer drops ids anyway\nconst clone = (o) => JSON.parse(JSON.stringify(o));\n\nconst W = {\n  knife: { name: 'weapon_knife', type: 'Knife', state: 'holstered' },\n  usp: { name: 'weapon_usp_silencer', type: 'Pistol', ammo_clip: 12, ammo_clip_max: 12, ammo_reserve: 2, state: 'active' },\n  m4: { name: 'weapon_m4a1_silencer', type: 'Rifle', ammo_clip: 20, ammo_clip_max: 20, ammo_reserve: 3, state: 'active' },\n  flash: { name: 'weapon_flashbang', type: 'Grenade', ammo_reserve: 1, state: 'holstered' },\n  famas: { name: 'weapon_famas', type: 'Rifle', ammo_clip: 25, ammo_clip_max: 25, ammo_reserve: 3, state: 'active' },\n};\n\nfunction world() {\n  return {\n    map: {\n      mode: 'competitive', name: 'de_inferno', phase: 'live', round: 6,\n      team_ct: { score: 4, consecutive_round_losses: 0, timeouts_remaining: 3, matches_won_this_series: 0 },\n      team_t: { score: 2, consecutive_round_losses: 2, timeouts_remaining: 3, matches_won_this_series: 0 },\n      num_matches_to_win_series: 0,\n      round_wins: { 1: 'ct_win_elimination', 2: 't_win_elimination', 3: 'ct_win_elimination', 4: 'ct_win_defuse', 5: 't_win_bomb', 6: 'ct_win_elimination' },\n    },\n    round: { phase: 'freezetime' },\n    player: {\n      steamid: SELF, name: 'DemoPilot', observer_slot: 6, team: 'CT', activity: 'playing',\n      state: { health: 100, armor: 0, helmet: false, flashed: 0, smoked: 0, burning: 0, money: 4750, round_kills: 0, round_killhs: 0, equip_value: 700 },\n      weapons: { weapon_0: { ...W.knife }, weapon_1: { ...W.usp } },\n      match_stats: { kills: 7, assists: 1, deaths: 4, mvps: 2, score: 17 },\n    },\n  };\n}\n\nconst st = (w) => w.player.state;\nconst gun = (w) => w.player.weapons.weapon_2;\nconst flashAt = (v) => (w) => { st(w).flashed = v; };\n\n// [t seconds, change] — applied in order to one evolving world; every frame after the first carries a delta block\nconst SCRIPT = [\n  [0, () => {}],\n  [1.5, (w) => { Object.assign(st(w), { money: 850, armor: 100, helmet: true, equip_value: 4600 }); w.player.weapons.weapon_1.state = 'holstered'; w.player.weapons.weapon_2 = { ...W.m4 }; }],\n  [2.5, (w) => { Object.assign(st(w), { money: 250, defusekit: true, equip_value: 5200 }); w.player.weapons.weapon_3 = { ...W.flash }; }],\n  [4, (w) => { w.round.phase = 'live'; }],\n  [6, (w) => { Object.assign(st(w), { health: 73, armor: 91 }); }],\n  [8, flashAt(255)],\n  [9.6, flashAt(177)], [10, flashAt(113)], [10.4, flashAt(64)], [10.8, flashAt(28)], [11.2, flashAt(7)], [11.6, flashAt(0)],\n  [13, (w) => { Object.assign(st(w), { round_kills: 1, money: 550 }); gun(w).ammo_clip = 13; Object.assign(w.player.match_stats, { kills: 8, score: 19 }); }],\n  [15, (w) => { Object.assign(st(w), { round_kills: 2, round_killhs: 1, money: 850 }); gun(w).ammo_clip = 4; Object.assign(w.player.match_stats, { kills: 9, score: 21 }); }],\n  [16, (w) => { gun(w).state = 'reloading'; }],\n  [17.6, (w) => { Object.assign(gun(w), { ammo_clip: 20, ammo_reserve: 2 }); }],\n  [18, (w) => { gun(w).state = 'active'; }],\n  [20, (w) => { w.round.bomb = 'planted'; }],\n  [27, (w) => {\n    w.round = { phase: 'over', win_team: 'CT', bomb: 'defused' };\n    w.map.round = 7; w.map.team_ct.score = 5; w.map.team_t.consecutive_round_losses = 3; w.map.round_wins[7] = 'ct_win_defuse';\n    Object.assign(st(w), { money: 4650 }); Object.assign(w.player.match_stats, { mvps: 3, score: 24 });\n  }],\n  [30, (w) => { w.round = { phase: 'freezetime' }; Object.assign(st(w), { health: 100, round_kills: 0, round_killhs: 0 }); }],\n  [33, (w) => { w.round.phase = 'live'; }],\n  [37, (w) => { Object.assign(st(w), { health: 38, armor: 64 }); }],\n  [38.5, (w) => {\n    const s = st(w);\n    Object.assign(s, { health: 0, armor: 0, helmet: false }); delete s.defusekit;\n    w.player.weapons = {}; w.player.match_stats.deaths = 5;\n  }],\n  [41.5, (w) => {\n    w.player = {\n      steamid: MATE, name: 'DemoWing', observer_slot: 2, team: 'CT', activity: 'playing',\n      state: { health: 81, armor: 100, helmet: true, flashed: 0, smoked: 0, burning: 0, money: 1900, round_kills: 1, round_killhs: 0, equip_value: 4100 },\n      weapons: { weapon_0: { ...W.knife }, weapon_1: { ...W.famas } },\n      match_stats: { kills: 11, assists: 3, deaths: 6, mvps: 1, score: 27 },\n    };\n  }],\n  [46, (w) => { st(w).flashed = 240; }],            // the teammate is flashed: never our whiteout\n  [47.5, (w) => { st(w).flashed = 0; }],\n  [52, (w) => {\n    w.round = { phase: 'over', win_team: 'T' };\n    w.map.round = 8; w.map.team_t.score = 3; w.map.team_t.consecutive_round_losses = 0; w.map.team_ct.consecutive_round_losses = 1; w.map.round_wins[8] = 't_win_elimination';\n  }],\n  [55, (w) => { w.player = null; }],\n];\n\nfunction payloadOf(w, i, t) {\n  const p = { provider: { name: 'Counter-Strike: Global Offensive', appid: 730, version: 14191, steamid: SELF, timestamp: 1791658800 + Math.floor(t) } };\n  p.map = clone(w.map);\n  if (w.round) p.round = clone(w.round);\n  if (w.player) p.player = clone(w.player);\n  if (i > 0) p.previously = {};\n  return p;\n}\n\nexport const SIM_FRAMES = (() => {\n  const w = world();\n  return Object.freeze(SCRIPT.map(([t, change], i) => { change(w); return Object.freeze({ t, payload: payloadOf(w, i, t) }); }));\n})();\n\nlet STATES = null;\nfunction states() {\n  if (!STATES) {\n    let s = null;\n    STATES = SIM_FRAMES.map((f) => { s = normalizeCs2(f.payload, s, { nowMs: Math.round(f.t * 1000) }).state; return { t: f.t, state: s }; });\n  }\n  return STATES;\n}\n\nlet memo = { key: null, value: null };\n\n/** ctx.data.gamelink of the demo round at t seconds (the same object for the same instant). */\nexport function simGameLink(t) {\n  const tt = Math.max(0, Number.isFinite(+t) ? +t : 0);\n  const k = Math.floor(tt / SIM_LOOP + 1e-9);\n  const phase = tt - k * SIM_LOOP;\n  const S = states();\n  let i = 0;\n  for (let j = 0; j < S.length; j++) if (S[j].t <= phase + 1e-9) i = j;\n  const v = gameLinkView(S[i].state, Math.round(phase * 1000));\n  const key = `${k}|${i}|${v.events.length}`;\n  if (memo.key === key) return memo.value;\n  const shift = Math.round(k * SIM_LOOP * 1000);\n  const value = { ...v, at: v.at + shift, rev: v.rev + k * 1000, events: v.events.map((e) => ({ ...e, at: e.at + shift, seq: e.seq + k * 1000 })) };\n  memo = { key, value };\n  return value;\n}\n",
-  "prism-deck/src/facets/gamelink/deck.js": "// gamelink-cs2-deck — the flagship: Counter-Strike 2 on the whole deck. The keys carry the instruments (score,\n// round, kills, K/D …) around a prism scene whose Spectrum is your health; the Galleon's four widgets (or the\n// Stream Deck +'s strip) carry health, armor, ammo and money. The game's moments play across every surface:\n//\n//   flashbang  white light floods the deck (keys, widgets, strip) and disperses into the Spectrum as it fades,\n//              following the game's own `flashed` value (held through silence; capped peak; rise slew ≥ 80 ms)\n//   damage     refracted shards splash out from the center, as far as the damage reaches (edges only, never red fields)\n//   kill       a spectral burst on the kill counter, a ripple across the deck; headshots sharper; 2K / 3K / 4K / ACE escalate\n//   death      the glass cracks from your health, then the deck dims to SPECTATING (never the watched player's vitals)\n//   round      a sweep of light in the winner's color (a loss: a cool fade); the round key says why\n//   bomb       planted = a steady pulse at a fixed rate on the round key and a warm prism (no timer, ever);\n//              defused = a cool burst, exploded = a warm one\n//   ambient    freeze time breathes with money up front; warmup, halftime, match point, the final scoreboard\n//\n// Faces: the DEMO round while Game Link is off (the plugin tags it), \"Waiting for CS2\" while it listens, live after.\n// Effects follow ctx.motion (Calm: gentle; Still: static state only) and the `effects` param (soft by default).\n\nimport { surface, keyInto, rect } from '../../scene/index.js';\nimport { textPath } from '../../scene/text.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, layoutOf, EFFECTS_PARAM, SLOT_HUE, DATA_SHAPE } from './_gl-kit.js';\nimport { fieldOf, mid, keyInstrument, panelInstrument, sceneOf, sceneKey, overlays } from './_gl-draw.js';\n\n/** The readout surfaces of a deck in panel px: Galleon widgets (TL, TR, BL, BR), strip segments, the Neo bar. */\nexport function readoutRects(ctx) {\n  const D = ctx.deck;\n  if (!D) return [];\n  const S = D.screen;\n  if (S?.kind === 'galleon') {\n    const W = ctx.device.screen?.widgets || { w: 360, h: 180, pitchX: 360, pitchY: 192, insetX: 0, insetY: 6 };\n    return [0, 1, 2, 3].map((j) => ({ x: S.x + (j % 2) * W.pitchX + (W.insetX || 0), y: S.y + (j >> 1) * W.pitchY + (W.insetY || 0), w: W.w, h: W.h, kind: 'screen' }));\n  }\n  if (D.strip) { const w = D.strip.w / D.strip.segments; return Array.from({ length: D.strip.segments }, (_, j) => ({ x: D.strip.x + j * w, y: D.strip.y, w, h: D.strip.h, kind: 'strip' })); }\n  if (S?.kind === 'infobar') return [{ x: S.x, y: S.y, w: S.w, h: S.h, kind: 'infobar' }];\n  return [];\n}\n\n/** The Neo info bar: one line (round · score · money), with the deck's flash and dim. */\nfunction infobarLine(p, view, fx, F, place) {\n  p.background({ tone: 'idle' });\n  const r = slotModel('round', view, fx), s = slotModel('score', view, fx), m = slotModel('money', view, fx);\n  const parts = [r.value, s.value !== '—' ? s.value : null, m.value !== '—' ? m.value : null].filter(Boolean);\n  const st = p.typeStyle('label');\n  const size = Math.min(p.h * 0.42, st.size * 1.3);\n  p.add(textPath(parts.join('  ·  '), { x: p.w / 2, y: p.h / 2 + size * 0.36, size, weight: st.weight, anchor: 'middle', maxWidth: p.w - p.m.text * 2, fill: p.colors.ink }));\n  overlays(p, fx, place, F, { slot: 'round' });\n}\n\n/** Render the whole Game Link deck (shared with the span variant): instruments, scene, readouts, effects. */\nexport function renderDeck(ctx, { hud = false, sceneOnly = false, back = false } = {}) {\n  const d = surface(ctx);\n  if (ctx.kind === 'deck') d.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n  const view = gameLinkOf(ctx), tier = tierOf(ctx), fx = fxOf(view, tier);\n  const { slots, readout } = sceneOnly ? { slots: ctx.grid.cells.map(() => 'scene'), readout: [] } : layoutOf(ctx, { hud, back });\n  const cells = ctx.grid.cells;\n  const reads = ctx.kind === 'deck' ? readoutRects(ctx) : [];\n  const where = (slot) => { const i = slots.indexOf(slot); if (i >= 0) return mid(cells[i]); const j = readout.indexOf(slot); return j >= 0 && reads[j] && reads[j].kind !== 'infobar' ? mid(reads[j]) : null; };\n  const F = fieldOf([...cells, ...reads], { keys: cells, origins: { kills: where('kills'), round: where('round'), health: where('health') }, K: Math.min(ctx.grid.key.w, ctx.grid.key.h) });\n  const sceneCells = cells.filter((c, i) => slots[i] === 'scene');\n  const scene = sceneOf(sceneCells, view, fx);\n  cells.forEach((c, i) => {\n    const slot = slots[i];\n    const M = slotModel(slot, view, fx);\n    const tone = slot === 'scene' ? 'off' : M.tone;\n    keyInto(d, c, (q) => {\n      keyInstrument(q, { ...M, tone }, fx);\n      if (slot === 'scene') sceneKey(q, c, scene);\n      overlays(q, fx, c, F, { slot });\n    }, { hue: M.hue, tone, tag: `k${c.i}` });\n  });\n  reads.forEach((r, j) => {\n    if (r.kind === 'infobar') { panelInto(d, r, (p) => infobarLine(p, view, fx, F, r), { kind: 'screen', tag: 'ib', hue: SLOT_HUE.round }); return; }\n    // the match over: the readout becomes the final scoreboard (score, result, K / A / D, MVPs)\n    const final = fx.phase === 'gameover' && reads.length >= 4 ? ['score', 'round', 'kda', 'mvp', 'money', 'kills'] : null;\n    const slot = (final || readout)[j] || 'blank';\n    const M = slotModel(slot, view, fx);\n    const st = view.s?.stats;\n    const meta = slot === 'money' && st && Number.isFinite(st.kills) && fx.face !== 'waiting' ? `K ${st.kills} · A ${st.assists ?? '—'} · D ${st.deaths ?? '—'}` : undefined;\n    panelInto(d, r, (p) => { panelInstrument(p, M, fx, { meta }); overlays(p, fx, r, F, { slot }); }, { kind: r.kind, tag: `w${j}`, hue: M.hue, tone: M.tone });\n  });\n  return d.svg();\n}\n\nexport default {\n  id: 'gamelink-cs2-deck',\n  title: 'CS2 Deck',\n  category: 'Whole Deck',\n  description: 'Counter-Strike 2 on the whole deck: vitals on keys and screens, plus flashbang whiteouts that disperse into the Spectrum, kill ripples, damage, death and round sweeps.',\n  tags: ['cs2', 'counter-strike', 'game link', 'gsi', 'hud', 'flashbang', 'fps', 'gaming', 'live', 'prism'],\n  surface: 'deck',\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 12,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: {\n    effects: EFFECTS_PARAM,\n    layout: { type: 'select', default: 'scene', options: ['scene', 'hud'], label: 'Layout (prism scene · all instruments)' },\n    back: { type: 'bool', default: false, label: 'Leave the bottom-right key free (a Back key)' },   // the CS2 profiles (gamelink-fix)\n  },\n  order: 10,\n  render(ctx) { return renderDeck(ctx, { hud: ctx.params.layout === 'hud', back: ctx.params.back === true }); },\n};\n",
-  "prism-deck/src/facets/gamelink/screen.js": "// gamelink-screen-match — the match on the Galleon 100 SD's screen: the score (map, side, target / match point),\n// the round (its phase, the bomb's state, why it ended), your K / A / D with MVPs, and your money with your gear.\n// On the Neo info bar: one line. The four widgets play the deck's effects (flash, damage, death, sweeps), so the\n// screen whites out with the keys. Never a bomb timer.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { textPath } from '../../scene/text.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, money, EFFECTS_PARAM, DATA_SHAPE, SLOT_HUE } from './_gl-kit.js';\nimport { fieldOf, mid, panelInstrument, overlays } from './_gl-draw.js';\n\n/** The four widget models: TL score, TR round, BL K/A/D, BR money. */\nfunction cards(view, fx) {\n  const s = view.s, m = s?.match, st = s?.stats, p = s?.player;\n  const score = slotModel('score', view, fx);\n  score.title = m?.title || 'Score'; score.meta = m?.side ? `${m.side} side` : m?.mode || null; score.pict = 'score'; score.foot = score.sub; score.footTone = score.tone === 'warn' ? 'warn' : null;\n  const round = slotModel('round', view, fx);\n  round.meta = round.sub && round.sub === m?.title ? (m?.mode ? m.mode[0].toUpperCase() + m.mode.slice(1) : null) : round.sub;   // the map is on the score widget\n  const kda = slotModel('kda', view, fx);\n  if (kda.kda) kda.value = `${kda.kda[0] ?? '—'} · ${kda.kda[1] ?? '—'} · ${kda.kda[2] ?? '—'}`;\n  kda.meta = Number.isFinite(st?.mvps) && fx.face !== 'waiting' ? `${st.mvps} MVP` : null;\n  kda.pict = 'mvp'; kda.foot = Number.isFinite(st?.score) && fx.face !== 'waiting' ? `score ${st.score}` : null;\n  const cash = slotModel('money', view, fx);\n  cash.meta = cash.sub || (Number.isFinite(p?.equip) ? `Gear ${money(p.equip)}` : null);\n  return [score, round, kda, cash];\n}\n\nexport default {\n  id: 'gamelink-screen-match',\n  title: 'CS2 Match Screen',\n  category: 'Strips & Screens',\n  description: 'The Counter-Strike 2 match on the Galleon screen: score and map, the round and why it ended, your K / A / D and MVPs, your money and gear.',\n  tags: ['cs2', 'counter-strike', 'game link', 'galleon', 'screen', 'scoreboard', 'match', 'neo'],\n  surface: 'screen',\n  screens: ['galleon', 'infobar'],\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 10,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: { effects: EFFECTS_PARAM },\n  order: 52,\n  render(ctx) {\n    const k = surface(ctx);\n    const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n    const C = cards(view, fx);\n    if (ctx.screen.kind === 'infobar') {\n      k.background({ tone: 'idle' });\n      const parts = [C[1].title && C[1].value !== '—' ? `${C[1].value}` : null, C[0].value !== '—' ? C[0].value : null, C[3].value !== '—' ? C[3].value : null].filter(Boolean);\n      const stl = k.typeStyle('label'), size = Math.min(k.h * 0.4, stl.size * 1.25);\n      k.add(textPath(parts.join('  ·  ') || 'Waiting for CS2', { x: k.w / 2, y: k.h / 2 + size * 0.36, size, weight: stl.weight, anchor: 'middle', maxWidth: k.w - k.m.text * 2, fill: k.colors.ink }));\n      const me = { x: 0, y: 0, w: k.w, h: k.h };\n      overlays(k, fx, me, fieldOf([me]), { slot: 'round' });\n      return k.svg();\n    }\n    k.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n    const G = ctx.screen.widgets;\n    const rects = [0, 1, 2, 3].map((j) => ({ x: (j % 2) * G.pitchX + G.insetX, y: (j >> 1) * G.pitchY + G.insetY, w: G.w, h: G.h }));\n    const F = fieldOf(rects, { origins: { kills: mid(rects[2]), round: mid(rects[1]), health: mid(rects[0]) }, K: 160 });\n    const slots = ['score', 'round', 'kda', 'money'];\n    C.forEach((M, j) => panelInto(k, rects[j], (p) => { panelInstrument(p, M, fx, { meta: M.meta ?? undefined }); overlays(p, fx, rects[j], F, { slot: slots[j] === 'kda' ? 'kills' : slots[j] }); }, { kind: 'screen', tag: `w${j}`, hue: SLOT_HUE[slots[j]], tone: M.tone }));\n    return k.svg();\n  },\n};\n",
-  "prism-deck/src/facets/gamelink/span.js": "// gamelink-span-prism — the deck's prism scene on a block of keys: white light strikes a glass prism and leaves as\n// the Spectrum, one pane per key, its lit span your health (grey while you spectate, a warm core while the bomb is\n// planted). Every Game Link moment plays across the block: the flashbang's whiteout dispersing into a rainbow, the\n// kill rings, the damage splash, the crack, the round sweep. For pages that also hold hotkeys or other actions.\n\nimport { renderDeck } from './deck.js';\nimport { EFFECTS_PARAM, DATA_SHAPE } from './_gl-kit.js';\n\nexport default {\n  id: 'gamelink-span-prism',\n  title: 'CS2 Prism Span',\n  category: 'Whole Deck',\n  description: 'The Game Link prism across a block of keys: a white beam dispersed into a Spectrum that is your health, with every Counter-Strike 2 moment played across it.',\n  tags: ['cs2', 'counter-strike', 'game link', 'span', 'prism', 'spectrum', 'flashbang', 'ambient'],\n  surface: 'span',\n  span: { cols: 'all', rows: 2 },\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 12,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: { effects: EFFECTS_PARAM },\n  order: 11,\n  render: (ctx) => renderDeck(ctx, { sceneOnly: true }),\n};\n",
-  "prism-deck/src/facets/gamelink/strip.js": "// Game Link on the Stream Deck + / + XL touch strip: your vitals as bars — health, armor, ammo and money (+ XL adds\n// round kills and the score) — or one of them on one dial's segment. Every segment plays the deck's effects (flash,\n// damage, death, the round sweep), so the strip whites out with the keys.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, EFFECTS_PARAM, DATA_SHAPE } from './_gl-kit.js';\nimport { fieldOf, mid, panelInstrument, overlays } from './_gl-draw.js';\n\nconst STRIP_SLOTS = ['health', 'armor', 'ammo', 'money', 'kills', 'score'];\nconst SHOW = ['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round'];\n\n/** Draw `slots` on the strip's segments (each a theme panel) with the shared effects. */\nexport function renderStrip(ctx, slots) {\n  const k = surface(ctx);\n  k.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n  const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n  const N = ctx.strip.segments, sw = ctx.w / N;\n  const rects = Array.from({ length: N }, (_, i) => ({ x: i * sw, y: 0, w: sw, h: ctx.h }));\n  const at = (slot) => { const i = slots.indexOf(slot); return i >= 0 && i < N ? mid(rects[i]) : null; };\n  const F = fieldOf(rects, { origins: { kills: at('kills'), round: at('round'), health: at('health') }, K: ctx.h });\n  const st = view.s?.stats;\n  rects.forEach((r, i) => {\n    const slot = slots[i % slots.length];\n    const M = slotModel(slot, view, fx);\n    const meta = slot === 'money' && st && Number.isFinite(st.kills) && fx.face !== 'waiting' ? `K ${st.kills} · D ${st.deaths ?? '—'}` : undefined;\n    panelInto(k, r, (p) => { panelInstrument(p, M, fx, { meta }); overlays(p, fx, r, F, { slot }); }, { kind: 'strip', tag: `s${i}`, hue: M.hue, tone: M.tone });\n  });\n  return k.svg();\n}\n\nexport default [\n  {\n    id: 'gamelink-strip-vitals',\n    title: 'CS2 Vitals Strip',\n    category: 'Strips & Screens',\n    description: 'Your Counter-Strike 2 vitals across the touch strip: health, armor, ammo and money as bars (+ XL adds kills and the score), flashing and cracking with the deck.',\n    tags: ['cs2', 'counter-strike', 'game link', 'strip', 'health', 'armor', 'ammo', 'money', 'bars'],\n    surface: 'strip',\n    segments: 'all',\n    data: ['gamelink'],\n    dataShape: DATA_SHAPE,\n    animated: true,\n    fps: 10,\n    loop: 60,\n    still: 7.5,\n    press: 'none',\n    params: { effects: EFFECTS_PARAM },\n    order: 50,\n    render: (ctx) => renderStrip(ctx, STRIP_SLOTS),\n  },\n  {\n    id: 'gamelink-dial-vital',\n    title: 'CS2 Vital Dial',\n    category: 'Strips & Screens',\n    description: 'One Counter-Strike 2 vital on a dial’s strip segment: health, armor, ammo, money, kills, the score or the round, with the deck’s effects.',\n    tags: ['cs2', 'counter-strike', 'game link', 'dial', 'segment', 'health', 'armor', 'ammo'],\n    surface: 'strip',\n    segments: 1,\n    data: ['gamelink'],\n    dataShape: DATA_SHAPE,\n    animated: true,\n    fps: 10,\n    loop: 60,\n    still: 7.5,\n    press: 'none',\n    params: { show: { type: 'select', default: 'health', options: SHOW, label: 'Shows' }, effects: EFFECTS_PARAM },\n    order: 51,\n    render: (ctx) => renderStrip(ctx, [ctx.params.show]),\n  },\n];\n",
-  "prism-deck/src/facets/gamelink/vitals.js": "// Game Link key facets — one instrument per key: health, armor (+ helmet), ammo (the clip prominent, spare magazines\n// as \"mags\"), money, round kills, the team score and the round phase. Each key also plays the deck's effects on its\n// own pixels (the whiteout, damage, death, a kill's ring, the round sweep, the planted pulse on the round key), so a\n// page of single keys reacts together: same data, same wall clock. Spatial effects across keys need the deck facet\n// (gamelink-cs2-deck) or the span (gamelink-span-prism).\n\nimport { surface } from '../../scene/index.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, EFFECTS_PARAM, DATA_SHAPE, SLOT_HUE } from './_gl-kit.js';\nimport { fieldOf, keyInstrument, overlays } from './_gl-draw.js';\n\n/** Render one instrument key with the deck's effects drawn on it. */\nexport function renderVital(ctx, slot) {\n  const k = surface(ctx);\n  const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n  const M = slotModel(slot, view, fx);\n  if (fx.face === 'waiting' && slot !== 'round') M.sub = 'Waiting';   // honest on a key of its own: listening, no game yet\n  const me = { x: 0, y: 0, w: ctx.w, h: ctx.h };\n  // the key is its own field; effects that start on another instrument arrive from below the key\n  const away = [ctx.w * 0.5, ctx.h * 2.2];\n  const c = [ctx.w / 2, ctx.h / 2];\n  const F = fieldOf([me], { origins: { kills: slot === 'kills' ? c : away, round: slot === 'round' ? c : away, health: c } });\n  keyInstrument(k, M, fx);\n  overlays(k, fx, me, F, { slot });\n  return k.svg();\n}\n\nconst vital = (slot, { title, category, description, tags, order }) => ({\n  id: `gamelink-${slot}`,\n  title,\n  category,\n  description,\n  tags: ['cs2', 'counter-strike', 'game link', 'gaming', 'live', ...tags],\n  surface: 'key',\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 10,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: { hue: { type: 'hue', default: SLOT_HUE[slot], label: 'Hue' }, effects: EFFECTS_PARAM },\n  order,\n  render: (ctx) => renderVital(ctx, slot),\n});\n\nexport default [\n  vital('health', { title: 'Health', category: 'Vitals', order: 20, tags: ['health', 'hp', 'vitals'], description: 'Your health from Counter-Strike 2 with a meter and the damage you just took; the key whites out when you are flashed and cracks when you go down.' }),\n  vital('armor', { title: 'Armor', category: 'Vitals', order: 21, tags: ['armor', 'kevlar', 'helmet', 'vitals'], description: 'Your armor from Counter-Strike 2, with a shield that shows whether you have a helmet, and the deck’s flash and damage effects.' }),\n  vital('ammo', { title: 'Ammo', category: 'Vitals', order: 22, tags: ['ammo', 'clip', 'magazine', 'reload', 'weapon'], description: 'The clip of the gun in your hand, prominent, with spare magazines shown as mags; warns when low, empty or reloading.' }),\n  vital('money', { title: 'Money', category: 'Vitals', order: 23, tags: ['money', 'economy', 'buy'], description: 'Your money from Counter-Strike 2: up front during freeze time, with every reward and purchase shown as it lands.' }),\n  vital('kills', { title: 'Round Kills', category: 'Match', order: 30, tags: ['kills', 'frags', 'headshot', 'multi-kill', 'ace'], description: 'Your kills this round: a spectral burst on every kill, a sharper one for headshots, and Double, Triple, Quad and Ace as they come.' }),\n  vital('score', { title: 'Score', category: 'Match', order: 31, tags: ['score', 'match', 'team', 'match point'], description: 'Your team’s score against theirs with your side, the target and match point; the final result at the end of the match.' }),\n  vital('round', { title: 'Round', category: 'Round & Bomb', order: 40, tags: ['round', 'bomb', 'planted', 'buy', 'freeze time'], description: 'The round and its phase: buy, live, planted (a steady pulse, no timer), won or lost and why, halftime, spectating.' }),\n];\n",
+  "prism-deck/src/facets/gamelink/deck.js": "// gamelink-cs2-deck — the flagship: Counter-Strike 2 on the whole deck. The keys carry the instruments (score,\n// round, kills, K/D …) around a prism scene whose Spectrum is your health; the Galleon's four widgets (or the\n// Stream Deck +'s strip) carry health, armor, ammo and money. The game's moments play across every surface:\n//\n//   flashbang  white light floods the deck (keys, widgets, strip) and disperses into the Spectrum as it fades,\n//              following the game's own `flashed` value (held through silence; capped peak; rise slew ≥ 80 ms)\n//   damage     refracted shards splash out from the center, as far as the damage reaches (edges only, never red fields)\n//   kill       a spectral burst on the kill counter, a ripple across the deck; headshots sharper; 2K / 3K / 4K / ACE escalate\n//   death      the glass cracks from your health, then the deck dims to SPECTATING (never the watched player's vitals)\n//   round      a sweep of light in the winner's color (a loss: a cool fade); the round key says why\n//   bomb       planted = a steady pulse at a fixed rate on the round key and a warm prism (no timer, ever);\n//              defused = a cool burst, exploded = a warm one\n//   ambient    freeze time breathes with money up front; warmup, halftime, match point, the final scoreboard\n//\n// Faces: the DEMO round while Game Link is off (the plugin tags it), \"Waiting for CS2\" while it listens, live after.\n// Effects follow ctx.motion (Calm: gentle; Still: static state only) and the `effects` param (soft by default).\n\nimport { surface, keyInto, rect } from '../../scene/index.js';\nimport { textPath } from '../../scene/text.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, layoutOf, EFFECTS_PARAM, SLOT_HUE, DATA_SHAPE } from './_gl-kit.js';\nimport { fieldOf, mid, keyInstrument, panelInstrument, sceneOf, sceneKey, overlays } from './_gl-draw.js';\n\n/** The readout surfaces of a deck in panel px: Galleon widgets (TL, TR, BL, BR), strip segments, the Neo bar. */\nexport function readoutRects(ctx) {\n  const D = ctx.deck;\n  if (!D) return [];\n  const S = D.screen;\n  if (S?.kind === 'galleon') {\n    const W = ctx.device.screen?.widgets || { w: 360, h: 180, pitchX: 360, pitchY: 192, insetX: 0, insetY: 6 };\n    return [0, 1, 2, 3].map((j) => ({ x: S.x + (j % 2) * W.pitchX + (W.insetX || 0), y: S.y + (j >> 1) * W.pitchY + (W.insetY || 0), w: W.w, h: W.h, kind: 'screen' }));\n  }\n  if (D.strip) { const w = D.strip.w / D.strip.segments; return Array.from({ length: D.strip.segments }, (_, j) => ({ x: D.strip.x + j * w, y: D.strip.y, w, h: D.strip.h, kind: 'strip' })); }\n  if (S?.kind === 'infobar') return [{ x: S.x, y: S.y, w: S.w, h: S.h, kind: 'infobar' }];\n  return [];\n}\n\n/** The Neo info bar: one line (round · score · money), with the deck's flash and dim. */\nfunction infobarLine(p, view, fx, F, place) {\n  p.background({ tone: 'idle' });\n  const r = slotModel('round', view, fx), s = slotModel('score', view, fx), m = slotModel('money', view, fx);\n  const parts = [r.value, s.value !== '—' ? s.value : null, m.value !== '—' ? m.value : null].filter(Boolean);\n  const st = p.typeStyle('label');\n  const size = Math.min(p.h * 0.42, st.size * 1.3);\n  p.add(textPath(parts.join('  ·  '), { x: p.w / 2, y: p.h / 2 + size * 0.36, size, weight: st.weight, anchor: 'middle', maxWidth: p.w - p.m.text * 2, fill: p.colors.ink }));\n  overlays(p, fx, place, F, { slot: 'round' });\n}\n\n/** Render the whole Game Link deck (shared with the span variant): instruments, scene, readouts, effects. */\nexport function renderDeck(ctx, { hud = false, sceneOnly = false, back = false } = {}) {\n  const d = surface(ctx);\n  if (ctx.kind === 'deck') d.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n  const view = gameLinkOf(ctx), tier = tierOf(ctx), fx = fxOf(view, tier);\n  const { slots, readout } = sceneOnly ? { slots: ctx.grid.cells.map(() => 'scene'), readout: [] } : layoutOf(ctx, { hud, back });\n  const cells = ctx.grid.cells;\n  const reads = ctx.kind === 'deck' ? readoutRects(ctx) : [];\n  const where = (slot) => { const i = slots.indexOf(slot); if (i >= 0) return mid(cells[i]); const j = readout.indexOf(slot); return j >= 0 && reads[j] && reads[j].kind !== 'infobar' ? mid(reads[j]) : null; };\n  const F = fieldOf([...cells, ...reads], { keys: cells, origins: { kills: where('kills'), round: where('round'), health: where('health') }, K: Math.min(ctx.grid.key.w, ctx.grid.key.h) });\n  const sceneCells = cells.filter((c, i) => slots[i] === 'scene');\n  const scene = sceneOf(sceneCells, view, fx);\n  cells.forEach((c, i) => {\n    const slot = slots[i];\n    const M = slotModel(slot, view, fx);\n    const tone = slot === 'scene' ? 'off' : M.tone;\n    keyInto(d, c, (q) => {\n      keyInstrument(q, { ...M, tone }, fx);\n      if (slot === 'scene') sceneKey(q, c, scene);\n      overlays(q, fx, c, F, { slot });\n    }, { hue: M.hue, tone, tag: `k${c.i}` });\n  });\n  reads.forEach((r, j) => {\n    if (r.kind === 'infobar') { panelInto(d, r, (p) => infobarLine(p, view, fx, F, r), { kind: 'screen', tag: 'ib', hue: SLOT_HUE.round }); return; }\n    // the match over: the readout becomes the final scoreboard (score, result, K / A / D, MVPs)\n    const final = fx.phase === 'gameover' && reads.length >= 4 ? ['score', 'round', 'kda', 'mvp', 'money', 'kills'] : null;\n    const slot = (final || readout)[j] || 'blank';\n    const M = slotModel(slot, view, fx);\n    const st = view.s?.stats;\n    const meta = slot === 'money' && st && Number.isFinite(st.kills) && fx.face !== 'waiting' ? `K ${st.kills} · A ${st.assists ?? '—'} · D ${st.deaths ?? '—'}` : undefined;\n    panelInto(d, r, (p) => { panelInstrument(p, M, fx, { meta }); overlays(p, fx, r, F, { slot }); }, { kind: r.kind, tag: `w${j}`, hue: M.hue, tone: M.tone });\n  });\n  return d.svg();\n}\n\nexport default {\n  id: 'gamelink-cs2-deck',\n  since: '0.8.0',\n  title: 'CS2 Deck',\n  category: 'Whole Deck',\n  description: 'Counter-Strike 2 on the whole deck: vitals on keys and screens, plus flashbang whiteouts that disperse into the Spectrum, kill ripples, damage, death and round sweeps.',\n  tags: ['cs2', 'counter-strike', 'game link', 'gsi', 'hud', 'flashbang', 'fps', 'gaming', 'live', 'prism'],\n  surface: 'deck',\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 12,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: {\n    effects: EFFECTS_PARAM,\n    layout: { type: 'select', default: 'scene', options: ['scene', 'hud'], label: 'Layout (prism scene · all instruments)' },\n    back: { type: 'bool', default: false, label: 'Leave the bottom-right key free (a Back key)' },   // the CS2 profiles (gamelink-fix)\n  },\n  order: 10,\n  render(ctx) { return renderDeck(ctx, { hud: ctx.params.layout === 'hud', back: ctx.params.back === true }); },\n};\n",
+  "prism-deck/src/facets/gamelink/screen.js": "// gamelink-screen-match — the match on the Galleon 100 SD's screen: the score (map, side, target / match point),\n// the round (its phase, the bomb's state, why it ended), your K / A / D with MVPs, and your money with your gear.\n// On the Neo info bar: one line. The four widgets play the deck's effects (flash, damage, death, sweeps), so the\n// screen whites out with the keys. Never a bomb timer.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { textPath } from '../../scene/text.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, money, EFFECTS_PARAM, DATA_SHAPE, SLOT_HUE } from './_gl-kit.js';\nimport { fieldOf, mid, panelInstrument, overlays } from './_gl-draw.js';\n\n/** The four widget models: TL score, TR round, BL K/A/D, BR money. */\nfunction cards(view, fx) {\n  const s = view.s, m = s?.match, st = s?.stats, p = s?.player;\n  const score = slotModel('score', view, fx);\n  score.title = m?.title || 'Score'; score.meta = m?.side ? `${m.side} side` : m?.mode || null; score.pict = 'score'; score.foot = score.sub; score.footTone = score.tone === 'warn' ? 'warn' : null;\n  const round = slotModel('round', view, fx);\n  round.meta = round.sub && round.sub === m?.title ? (m?.mode ? m.mode[0].toUpperCase() + m.mode.slice(1) : null) : round.sub;   // the map is on the score widget\n  const kda = slotModel('kda', view, fx);\n  if (kda.kda) kda.value = `${kda.kda[0] ?? '—'} · ${kda.kda[1] ?? '—'} · ${kda.kda[2] ?? '—'}`;\n  kda.meta = Number.isFinite(st?.mvps) && fx.face !== 'waiting' ? `${st.mvps} MVP` : null;\n  kda.pict = 'mvp'; kda.foot = Number.isFinite(st?.score) && fx.face !== 'waiting' ? `score ${st.score}` : null;\n  const cash = slotModel('money', view, fx);\n  cash.meta = cash.sub || (Number.isFinite(p?.equip) ? `Gear ${money(p.equip)}` : null);\n  return [score, round, kda, cash];\n}\n\nexport default {\n  id: 'gamelink-screen-match',\n  since: '0.8.0',\n  title: 'CS2 Match Screen',\n  category: 'Strips & Screens',\n  description: 'The Counter-Strike 2 match on the Galleon screen: score and map, the round and why it ended, your K / A / D and MVPs, your money and gear.',\n  tags: ['cs2', 'counter-strike', 'game link', 'galleon', 'screen', 'scoreboard', 'match', 'neo'],\n  surface: 'screen',\n  screens: ['galleon', 'infobar'],\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 10,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: { effects: EFFECTS_PARAM },\n  order: 52,\n  render(ctx) {\n    const k = surface(ctx);\n    const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n    const C = cards(view, fx);\n    if (ctx.screen.kind === 'infobar') {\n      k.background({ tone: 'idle' });\n      const parts = [C[1].title && C[1].value !== '—' ? `${C[1].value}` : null, C[0].value !== '—' ? C[0].value : null, C[3].value !== '—' ? C[3].value : null].filter(Boolean);\n      const stl = k.typeStyle('label'), size = Math.min(k.h * 0.4, stl.size * 1.25);\n      k.add(textPath(parts.join('  ·  ') || 'Waiting for CS2', { x: k.w / 2, y: k.h / 2 + size * 0.36, size, weight: stl.weight, anchor: 'middle', maxWidth: k.w - k.m.text * 2, fill: k.colors.ink }));\n      const me = { x: 0, y: 0, w: k.w, h: k.h };\n      overlays(k, fx, me, fieldOf([me]), { slot: 'round' });\n      return k.svg();\n    }\n    k.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n    const G = ctx.screen.widgets;\n    const rects = [0, 1, 2, 3].map((j) => ({ x: (j % 2) * G.pitchX + G.insetX, y: (j >> 1) * G.pitchY + G.insetY, w: G.w, h: G.h }));\n    const F = fieldOf(rects, { origins: { kills: mid(rects[2]), round: mid(rects[1]), health: mid(rects[0]) }, K: 160 });\n    const slots = ['score', 'round', 'kda', 'money'];\n    C.forEach((M, j) => panelInto(k, rects[j], (p) => { panelInstrument(p, M, fx, { meta: M.meta ?? undefined }); overlays(p, fx, rects[j], F, { slot: slots[j] === 'kda' ? 'kills' : slots[j] }); }, { kind: 'screen', tag: `w${j}`, hue: SLOT_HUE[slots[j]], tone: M.tone }));\n    return k.svg();\n  },\n};\n",
+  "prism-deck/src/facets/gamelink/span.js": "// gamelink-span-prism — the deck's prism scene on a block of keys: white light strikes a glass prism and leaves as\n// the Spectrum, one pane per key, its lit span your health (grey while you spectate, a warm core while the bomb is\n// planted). Every Game Link moment plays across the block: the flashbang's whiteout dispersing into a rainbow, the\n// kill rings, the damage splash, the crack, the round sweep. For pages that also hold hotkeys or other actions.\n\nimport { renderDeck } from './deck.js';\nimport { EFFECTS_PARAM, DATA_SHAPE } from './_gl-kit.js';\n\nexport default {\n  id: 'gamelink-span-prism',\n  since: '0.8.0',\n  title: 'CS2 Prism Span',\n  category: 'Whole Deck',\n  description: 'The Game Link prism across a block of keys: a white beam dispersed into a Spectrum that is your health, with every Counter-Strike 2 moment played across it.',\n  tags: ['cs2', 'counter-strike', 'game link', 'span', 'prism', 'spectrum', 'flashbang', 'ambient'],\n  surface: 'span',\n  span: { cols: 'all', rows: 2 },\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 12,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  params: { effects: EFFECTS_PARAM },\n  order: 11,\n  render: (ctx) => renderDeck(ctx, { sceneOnly: true }),\n};\n",
+  "prism-deck/src/facets/gamelink/strip.js": "// Game Link on the Stream Deck + / + XL touch strip: your vitals as bars — health, armor, ammo and money (+ XL adds\n// round kills and the score) — or one of them on one dial's segment. Every segment plays the deck's effects (flash,\n// damage, death, the round sweep), so the strip whites out with the keys.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { panelInto } from '../screens/_d5-kit.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, EFFECTS_PARAM, DATA_SHAPE } from './_gl-kit.js';\nimport { fieldOf, mid, panelInstrument, overlays } from './_gl-draw.js';\n\nconst STRIP_SLOTS = ['health', 'armor', 'ammo', 'money', 'kills', 'score'];\nconst SHOW = ['health', 'armor', 'ammo', 'money', 'kills', 'score', 'round'];\n\n/** Draw `slots` on the strip's segments (each a theme panel) with the shared effects. */\nexport function renderStrip(ctx, slots) {\n  const k = surface(ctx);\n  k.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n  const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n  const N = ctx.strip.segments, sw = ctx.w / N;\n  const rects = Array.from({ length: N }, (_, i) => ({ x: i * sw, y: 0, w: sw, h: ctx.h }));\n  const at = (slot) => { const i = slots.indexOf(slot); return i >= 0 && i < N ? mid(rects[i]) : null; };\n  const F = fieldOf(rects, { origins: { kills: at('kills'), round: at('round'), health: at('health') }, K: ctx.h });\n  const st = view.s?.stats;\n  rects.forEach((r, i) => {\n    const slot = slots[i % slots.length];\n    const M = slotModel(slot, view, fx);\n    const meta = slot === 'money' && st && Number.isFinite(st.kills) && fx.face !== 'waiting' ? `K ${st.kills} · D ${st.deaths ?? '—'}` : undefined;\n    panelInto(k, r, (p) => { panelInstrument(p, M, fx, { meta }); overlays(p, fx, r, F, { slot }); }, { kind: 'strip', tag: `s${i}`, hue: M.hue, tone: M.tone });\n  });\n  return k.svg();\n}\n\nexport default [\n  {\n    id: 'gamelink-strip-vitals',\n    since: '0.8.0',\n    title: 'CS2 Vitals Strip',\n    category: 'Strips & Screens',\n    description: 'Your Counter-Strike 2 vitals across the touch strip: health, armor, ammo and money as bars (+ XL adds kills and the score), flashing and cracking with the deck.',\n    tags: ['cs2', 'counter-strike', 'game link', 'strip', 'health', 'armor', 'ammo', 'money', 'bars'],\n    surface: 'strip',\n    segments: 'all',\n    data: ['gamelink'],\n    dataShape: DATA_SHAPE,\n    animated: true,\n    fps: 10,\n    loop: 60,\n    still: 7.5,\n    press: 'none',\n    params: { effects: EFFECTS_PARAM },\n    order: 50,\n    render: (ctx) => renderStrip(ctx, STRIP_SLOTS),\n  },\n  {\n    id: 'gamelink-dial-vital',\n    since: '0.8.0',\n    title: 'CS2 Vital Dial',\n    category: 'Strips & Screens',\n    description: 'One Counter-Strike 2 vital on a dial’s strip segment: health, armor, ammo, money, kills, the score or the round, with the deck’s effects.',\n    tags: ['cs2', 'counter-strike', 'game link', 'dial', 'segment', 'health', 'armor', 'ammo'],\n    surface: 'strip',\n    segments: 1,\n    data: ['gamelink'],\n    dataShape: DATA_SHAPE,\n    animated: true,\n    fps: 10,\n    loop: 60,\n    still: 7.5,\n    press: 'none',\n    params: { show: { type: 'select', default: 'health', options: SHOW, label: 'Shows' }, effects: EFFECTS_PARAM },\n    order: 51,\n    render: (ctx) => renderStrip(ctx, [ctx.params.show]),\n  },\n];\n",
+  "prism-deck/src/facets/gamelink/vitals.js": "// Game Link key facets — one instrument per key: health, armor (+ helmet), ammo (the clip prominent, spare magazines\n// as \"mags\"), money, round kills, the team score and the round phase. Each key also plays the deck's effects on its\n// own pixels (the whiteout, damage, death, a kill's ring, the round sweep, the planted pulse on the round key), so a\n// page of single keys reacts together: same data, same wall clock. Spatial effects across keys need the deck facet\n// (gamelink-cs2-deck) or the span (gamelink-span-prism).\n\nimport { surface } from '../../scene/index.js';\nimport { gameLinkOf, tierOf, fxOf, slotModel, EFFECTS_PARAM, DATA_SHAPE, SLOT_HUE } from './_gl-kit.js';\nimport { fieldOf, keyInstrument, overlays } from './_gl-draw.js';\n\n/** Render one instrument key with the deck's effects drawn on it. */\nexport function renderVital(ctx, slot) {\n  const k = surface(ctx);\n  const view = gameLinkOf(ctx), fx = fxOf(view, tierOf(ctx));\n  const M = slotModel(slot, view, fx);\n  if (fx.face === 'waiting' && slot !== 'round') M.sub = 'Waiting';   // honest on a key of its own: listening, no game yet\n  const me = { x: 0, y: 0, w: ctx.w, h: ctx.h };\n  // the key is its own field; effects that start on another instrument arrive from below the key\n  const away = [ctx.w * 0.5, ctx.h * 2.2];\n  const c = [ctx.w / 2, ctx.h / 2];\n  const F = fieldOf([me], { origins: { kills: slot === 'kills' ? c : away, round: slot === 'round' ? c : away, health: c } });\n  keyInstrument(k, M, fx);\n  overlays(k, fx, me, F, { slot });\n  return k.svg();\n}\n\nconst vital = (slot, { title, category, description, tags, order }) => ({\n  id: `gamelink-${slot}`,\n  title,\n  category,\n  description,\n  tags: ['cs2', 'counter-strike', 'game link', 'gaming', 'live', ...tags],\n  surface: 'key',\n  data: ['gamelink'],\n  dataShape: DATA_SHAPE,\n  animated: true,\n  fps: 10,\n  loop: 60,\n  still: 7.5,\n  press: 'none',\n  since: '0.8.0',\n  params: { hue: { type: 'hue', default: SLOT_HUE[slot], label: 'Hue' }, effects: EFFECTS_PARAM },\n  order,\n  render: (ctx) => renderVital(ctx, slot),\n});\n\nexport default [\n  vital('health', { title: 'Health', category: 'Vitals', order: 20, tags: ['health', 'hp', 'vitals'], description: 'Your health from Counter-Strike 2 with a meter and the damage you just took; the key whites out when you are flashed and cracks when you go down.' }),\n  vital('armor', { title: 'Armor', category: 'Vitals', order: 21, tags: ['armor', 'kevlar', 'helmet', 'vitals'], description: 'Your armor from Counter-Strike 2, with a shield that shows whether you have a helmet, and the deck’s flash and damage effects.' }),\n  vital('ammo', { title: 'Ammo', category: 'Vitals', order: 22, tags: ['ammo', 'clip', 'magazine', 'reload', 'weapon'], description: 'The clip of the gun in your hand, prominent, with spare magazines shown as mags; warns when low, empty or reloading.' }),\n  vital('money', { title: 'Money', category: 'Vitals', order: 23, tags: ['money', 'economy', 'buy'], description: 'Your money from Counter-Strike 2: up front during freeze time, with every reward and purchase shown as it lands.' }),\n  vital('kills', { title: 'Round Kills', category: 'Match', order: 30, tags: ['kills', 'frags', 'headshot', 'multi-kill', 'ace'], description: 'Your kills this round: a spectral burst on every kill, a sharper one for headshots, and Double, Triple, Quad and Ace as they come.' }),\n  vital('score', { title: 'Score', category: 'Match', order: 31, tags: ['score', 'match', 'team', 'match point'], description: 'Your team’s score against theirs with your side, the target and match point; the final result at the end of the match.' }),\n  vital('round', { title: 'Round', category: 'Round & Bomb', order: 40, tags: ['round', 'bomb', 'planted', 'buy', 'freeze time'], description: 'The round and its phase: buy, live, planted (a steady pulse, no timer), won or lost and why, halftime, spectating.' }),\n];\n",
   "prism-deck/src/facets/games/_d8-kit.js": "// D8 games kit — shared pieces for the games gallery (not a facet: files starting with `_` aren't registered).\n//\n//   cellsOf(ctx)            the facet's keys as { rect, i, col, row, k } (span and deck surfaces alike)\n//   ageOf(ctx)              seconds since the last game event (Infinity for stills / reduced motion)\n//   spread(n)               n hues evenly across the Spectrum (rose → violet, long → short wavelength)\n//   beam(q, x, o)           the Refraction beam: a slanted hairline of white light with a spectral fringe\n//   sweepX(age, …)          where a sweeping beam crosses one key of a grid\n//   burst(q, u, o)          a dispersion burst: spectral rays fanning out of a point (u: 0 → 1)\n//   converge(q, draw, …)    a pictogram arriving by converging chromatic copies (Refraction's arrival)\n//   readout(d, ctx, cards)  deck surfaces: a scoreboard on the Galleon screen (four 2:1 widgets), the\n//                           + / + XL touch strip (one card per dial segment) or the Neo info bar → true;\n//                           false when the device has none (games then show status on keys)\n//   statusKey(q, o)         a key that shows a number (no-readout devices)\n//   middleCell(cols, rows)  the cell nearest the middle (score keys, labels)\n//\n// Everything is pure and draws through the theme (backgrounds, roles, text roles), so neon games glow\n// and paper games print. Ids are stable per key (keyInto prefixes), so unchanged keys stay byte-identical.\n\nimport { keyInto, rect, path, P, n, attrs, linearGradient, url } from '../../scene/index.js';\nimport { PanelSurface } from '../../scene/surface.js';\nimport { childContext } from '../../scene/compose.js';\nimport { gameGrid } from '../../scene/context.js';\nimport { Pen } from '../../glyphs/_glyph.js';\nimport { clamp, lerp, outExpo } from '../../scene/easing.js';\n\n/** The design tokens' 12 Spectrum stops (OKLCH hue). */\nexport const HUE = { rose: 8, coral: 34.2, amber: 60.4, citrine: 86.5, lime: 112.7, jade: 138.9, mint: 165.1, cyan: 191.3, cerulean: 217.5, azure: 243.6, periwinkle: 269.8, violet: 296 };\nexport const SPECTRUM = Object.values(HUE);\n\n/** n hues evenly across the Spectrum, long wavelength (rose) first. */\nexport function spread(count, from = HUE.rose, to = HUE.violet) {\n  if (count <= 1) return [lerp(from, to, 0.5)];\n  return Array.from({ length: count }, (_, i) => +(from + ((to - from) * i) / (count - 1)).toFixed(1));\n}\n\n/** Seconds since the last game event, Infinity when there is none (stills) or under reduced motion. */\nexport const ageOf = (ctx) => (ctx.reduced || !ctx.gameEvent ? Infinity : ctx.gameEvent.age);\n\n/** The facet's keys: { rect (canvas px), i (device key), col, row (0-based in the facet), k (cell index) }. */\nexport function cellsOf(ctx) {\n  const G = gameGrid(ctx);\n  return ctx.grid.cells.map((rect, k) => ({ rect, i: rect.i, col: G.cells[k].col, row: G.cells[k].row, k }));\n}\n\n/** The cell nearest the middle of a cols × rows grid (the score key when the count is odd). */\nexport function middleCell(cols, rows) {\n  let best = 0, bd = Infinity;\n  for (let i = 0; i < cols * rows; i++) { const d = Math.abs((i % cols) - (cols - 1) / 2) + Math.abs(Math.floor(i / cols) - (rows - 1) / 2); if (d < bd - 1e-9) { bd = d; best = i; } }\n  return best;\n}\n\n/** The beam color: white light at Night, the theme's beam (or ink) by Day. */\nexport const beamColor = (q) => q.colors.beam || (q.dark ? '#ffffff' : q.colors.ink);\n\nconst FRINGE = [HUE.rose, HUE.amber, HUE.jade, HUE.azure, HUE.violet];\n\n/**\n * A slanted beam of light at x (key px, center height) with a spectral fringe trailing it.\n * o: { alpha, slant (x per y), dir (+1: travelling right, the fringe trails left), width, fringe }\n */\nexport function beam(q, x, { alpha = 1, slant = 0.2, dir = 1, width, fringe = true, glow = true, axis = 'x' } = {}) {\n  if (alpha <= 0.01) return;\n  const u = q.m.u;\n  // axis 'x': a near-vertical beam at x travelling sideways; 'y': a near-horizontal beam at y (x is then a y) travelling up / down\n  const band = axis === 'y'\n    ? (cy, wd) => { const s = slant * q.w / 2; return P().M(0, cy - wd / 2 + s).L(0, cy + wd / 2 + s).L(q.w, cy + wd / 2 - s).L(q.w, cy - wd / 2 - s).Z().d; }\n    : (cx, wd) => { const s = slant * q.h / 2; return P().M(cx - wd / 2 + s, 0).L(cx + wd / 2 + s, 0).L(cx + wd / 2 - s, q.h).L(cx - wd / 2 - s, q.h).Z().d; };\n  const c = beamColor(q);\n  if (glow) {\n    const id = q.id('beamglow');\n    q.def(linearGradient(id, [[0, c, 0], [0.5, c, q.dark ? 0.34 : 0.22], [1, c, 0]], axis === 'y' ? { x1: 0, y1: 0, x2: 0, y2: 1 } : { x1: 0, y1: 0, x2: 1, y2: 0 }));\n    q.add(path(band(x, 16 * u), { fill: url(id), fillOpacity: alpha < 1 ? n(alpha, 3) : null }));\n  }\n  if (fringe) FRINGE.forEach((hue, j) => {\n    q.add(path(band(x - dir * (2.2 + j * 1.7) * u, 1.25 * u), { fill: q.theme.spectral(hue), fillOpacity: n(alpha * (0.75 - j * 0.11), 3) }));\n  });\n  q.add(path(band(x, width ?? Math.max(1.2, 1.4 * u)), { fill: c, fillOpacity: alpha < 1 ? n(alpha, 3) : null }));\n}\n\n/**\n * A beam sweeping a grid left → right (dir 1) or right → left: its x in one key's px at `age`.\n * pos: the key's column (or any 1-D position in key units); span: how many keys the sweep crosses.\n */\nexport function sweepX(age, { t0 = 0, dur = 0.7, pos = 0, span = 1, w, dir = 1 } = {}) {\n  const u = clamp((age - t0) / dur, 0, 1);\n  const g = lerp(-0.4, span + 0.4, outExpo(u) * 0.35 + u * 0.65);   // fast in, steady across\n  const local = dir > 0 ? g - pos : span - g - pos;\n  return { x: local * w, on: u > 0 && u < 1 && local > -0.45 && local < 1.45, u };\n}\n\n/** Spectral rays fanning out of (cx, cy) as u runs 0 → 1. o: { cx, cy, r0, r1, rays, width, alpha, rot, hues } */\nexport function burst(q, u, { cx = q.w / 2, cy = q.h / 2, r0, r1, rays = 12, width, alpha = 1, rot = 15, hues = SPECTRUM } = {}) {\n  if (!(u > 0 && u < 1)) return;\n  const R0 = r0 ?? Math.min(q.w, q.h) * 0.16, R1 = r1 ?? Math.min(q.w, q.h) * 0.5;\n  const e = outExpo(u), op = alpha * Math.pow(1 - u, 1.4);\n  const a = R0 + (R1 - R0) * e * 0.5, b = R0 + (R1 - R0) * e;\n  for (let i = 0; i < rays; i++) {\n    const ang = ((rot + (i * 360) / rays) * Math.PI) / 180, sx = Math.sin(ang), sy = -Math.cos(ang);\n    q.add(path(P().M(cx + sx * a, cy + sy * a).L(cx + sx * b, cy + sy * b).d, { fill: 'none', stroke: q.theme.spectral(hues[i % hues.length]), strokeWidth: n(width ?? Math.max(1.5, 1.9 * q.m.u)), strokeOpacity: n(op, 3), strokeLinecap: 'round' }));\n  }\n}\n\n/** An expanding ring of light (win / hit echo). */\nexport function ringWave(q, u, { cx = q.w / 2, cy = q.h / 2, r0, r1, color, width, alpha = 1 } = {}) {\n  if (!(u > 0 && u < 1)) return;\n  const R = lerp(r0 ?? Math.min(q.w, q.h) * 0.2, r1 ?? Math.min(q.w, q.h) * 0.62, outExpo(u));\n  q.add(path(P().M(cx + R, cy).A(R, R, 0, 0, 1, cx - R, cy).A(R, R, 0, 0, 1, cx + R, cy).Z().d, { fill: 'none', stroke: color || beamColor(q), strokeWidth: n(width ?? Math.max(1.2, 1.5 * q.m.u)), strokeOpacity: n(alpha * (1 - u), 3) }));\n}\n\n/** Paint a pen's primitives flat in one color (chromatic ghosts) — markup in grid units. */\nfunction ghostMarkup(pen, color, opacity, sw) {\n  let out = '';\n  for (const p of pen.flat()) {\n    const op = n(opacity * (p.opacity ?? 1), 3);\n    const a = p.fill ? { d: p.d, fill: color, fillOpacity: op } : { d: p.d, fill: 'none', stroke: color, strokeWidth: n(sw * (p.weight ?? 1)), strokeOpacity: op, strokeLinecap: 'round', strokeLinejoin: 'round' };\n    const el = `<path${attrs(a)}/>`;\n    out += p.transforms?.length ? `<g transform=\"${p.transforms.join(' ')}\">${el}</g>` : el;\n  }\n  return out;\n}\n\n/**\n * A pictogram arriving by converging (u: 0 → 1): two chromatic copies (rose, violet) slide in from\n * either side and resolve into the real piece, painted by the theme. u ≥ 1 draws the piece only.\n * o: { box, tone, labeled, spread (grid units), hues, opacity }\n */\nexport function converge(q, draw, u, { box, tone = 'active', labeled = false, spread: d = 7, hues = [HUE.rose, HUE.violet], opacity = 1 } = {}) {\n  const B = box || q.theme.glyphBox(q, { labeled });\n  if (u < 1) {\n    const pen = new Pen();\n    draw(pen);\n    const s = B.size / 48, e = outExpo(clamp(u)), off = d * (1 - e), op = (1 - e) * 0.85 * opacity;\n    if (op > 0.01) hues.forEach((h, j) => {\n      const dx = (j ? 1 : -1) * off;\n      q.add(`<g transform=\"translate(${n(B.x)} ${n(B.y)}) scale(${n(s, 4)}) translate(${n(dx)} 0)\">${ghostMarkup(pen, q.theme.spectral(h), op, 2.6)}</g>`);\n    });\n    const a = clamp(e * 1.15) * opacity;\n    if (a > 0.01) q.paintPen(pen, { box: B, tone, opacity: a < 0.999 ? +a.toFixed(3) : undefined });\n    return B;\n  }\n  q.pictogram(draw, { box: B, tone, opacity: opacity < 1 ? opacity : undefined });\n  return B;\n}\n\n/** The same chromatic split for a text string (answers, numbers): copies converge into the theme's text. */\nexport function convergeText(q, role, str, u, o = {}) {\n  if (u >= 1) { q.text(role, str, o); return; }\n  if (u <= 0) return;   // not arrived yet\n  const e = outExpo(clamp(u)), off = 3.5 * q.m.u * (1 - e);   // a small split: digits must not read twice\n  if (1 - e > 0.02) [HUE.rose, HUE.violet].forEach((h, j) => q.text(role, str, { ...o, x: (o.x ?? q.w / 2) + (j ? 1 : -1) * off, color: q.theme.spectral(h), opacity: +((1 - e) * 0.6).toFixed(3) }));\n  const a = clamp(e * 1.2);   // never draw at ~0 opacity: some themes add copies (chrome's cast shadow) that ignore it\n  if (a > 0.01) q.text(role, str, { ...o, opacity: a < 0.999 ? +a.toFixed(3) : undefined });\n}\n\n// ---------- readouts (deck surfaces) ----------\n\n/** compose() for a panel with the clip on the outer group in the parent's space (culling bounds it exactly). */\nfunction panelInto(parent, r, draw, { kind = 'screen', tag = 'p', ...rest } = {}) {\n  const k = new PanelSurface(childContext(parent.ctx, r, { kind, tag, ...rest }));\n  draw(k);\n  if (k.defs) parent.def(k.defs);\n  const id = parent.id(`clip${tag}`);\n  parent.def(`<clipPath id=\"${id}\"><rect x=\"${n(r.x + 0.02)}\" y=\"${n(r.y + 0.02)}\" width=\"${n(r.w - 0.04)}\" height=\"${n(r.h - 0.04)}\"/></clipPath>`);\n  parent.add(`<g clip-path=\"url(#${id})\"><g transform=\"translate(${n(r.x)} ${n(r.y)})\">${k.body}</g></g>`);\n}\n\n/** A progress beam: track hairline, lit portion in the hue, a white head. */\nexport function progressBeam(p, { x, y, w, value, color, h }) {\n  const H = h ?? Math.max(2, p.m.u * 1.4), v = clamp(value);\n  p.add(rect({ x, y, width: w, height: H, rx: H / 2, fill: p.colors.line || p.colors.dim, fillOpacity: 0.55 }));\n  if (v > 0.002) {\n    p.add(rect({ x, y, width: Math.max(H, w * v), height: H, rx: H / 2, fill: color || p.ctx.tint }));\n    if (v < 0.998) p.add(rect({ x: x + w * v - H * 0.5, y: y - H * 0.6, width: H, height: H * 2.2, rx: H / 2, fill: beamColor(p) }));\n  }\n}\n\n/**\n * One scoreboard card on a panel. card: { title, value, sub, hue, tone, bar (0–1), barColor, draw(p, F) }\n * — draw replaces the value (pictograms, dots); F = { x0, x1, w, top, cy, foot, pad }.\n */\nfunction card(p, c) {\n  p.background({ tone: c.tone || 'idle' });\n  const pad = Math.round(Math.max(p.m.text, p.h * 0.12));\n  const F = { x0: pad, x1: p.w - pad, w: p.w - pad * 2, top: pad, cy: p.h * 0.54, foot: p.h - pad * 0.9, pad };\n  if (c.title) {\n    const eb = p.typeStyle('eyebrow');\n    const s = Math.round(eb.size * 0.62);\n    p.add(rect({ x: F.x0, y: F.top + eb.size * 0.36 - s / 2, width: s, height: s, rx: Math.max(1, s * 0.22), fill: p.ctx.tint }));\n    p.eyebrow(c.title, { x: F.x0 + s * 1.7, y: F.top + eb.size * 0.72, maxWidth: F.w - s * 1.7 });\n  }\n  if (c.meta) p.caption(c.meta, { align: 'right', x: F.x1, y: F.top + p.typeStyle('eyebrow').size * 0.72, color: 'dim', maxWidth: F.w * 0.45 });\n  if (c.draw) c.draw(p, F);\n  else if (c.value !== undefined && c.value !== null) p.text(c.role || 'hero', String(c.value), { align: 'left', x: F.x0, cy: c.sub || c.bar !== undefined ? p.h * 0.5 : p.h * 0.56, maxWidth: F.w, color: c.color });\n  if (c.sub) p.caption(c.sub, { align: 'left', x: F.x0, y: c.bar !== undefined ? F.foot - p.m.u * 5 : F.foot, maxWidth: F.w, color: c.subColor || 'muted' });\n  if (c.bar !== undefined && c.bar !== null) progressBeam(p, { x: F.x0, y: F.foot - p.m.u * 1.4, w: F.w, value: c.bar, color: c.barColor });\n}\n\nexport { card as readoutCard };\n\n/**\n * A screen facet's scoreboard (screen-galleon-game): four readout cards in the Galleon's 2:1 widget windows\n * (top-left, top-right, bottom-left, bottom-right). Cards are plain data here (they travel on the link bus).\n */\nexport function screenCards(scr, ctx, cards) {\n  const W = ctx.screen?.widgets || { w: 360, h: 180, pitchX: 360, pitchY: 192, insetX: 0, insetY: 6 };\n  scr.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n  for (let j = 0; j < 4; j++) {\n    const c = cards[j] || { tone: 'idle' }, dial = j % 2, layer = j >> 1;\n    panelInto(scr, { x: dial * W.pitchX + (W.insetX || 0), y: layer * W.pitchY + (W.insetY || 0), w: W.w, h: W.h }, (p) => card(p, c), { kind: 'screen', tag: 'w' + j, hue: c.hue ?? ctx.hue });\n  }\n  return scr.svg();\n}\n\n/** The deck's readout, if it has one: Galleon screen widgets, + strip segments, Neo info bar. → drawn? */\nexport function readout(d, ctx, cards) {\n  const D = ctx.deck;\n  if (!D || !cards?.length) return false;\n  const S = D.screen;\n  if (S?.kind === 'galleon') {\n    const W = ctx.device.screen?.widgets || { w: 360, h: 180, pitchX: 360, pitchY: 192, insetX: 0, insetY: 6 };\n    d.add(rect({ x: S.x, y: S.y, width: S.w, height: S.h, fill: '#000000' }));\n    // widget order: top-left, top-right, bottom-left, bottom-right (dial 0 / 1 × layer 0 / 1)\n    for (let j = 0; j < 4; j++) {\n      const c = cards[j];\n      if (!c) continue;\n      const dial = j % 2, layer = j >> 1;\n      panelInto(d, { x: S.x + dial * W.pitchX + (W.insetX || 0), y: S.y + layer * W.pitchY + (W.insetY || 0), w: W.w, h: W.h }, (p) => card(p, c), { kind: 'screen', tag: `w${j}`, hue: c.hue ?? ctx.hue });\n    }\n    return true;\n  }\n  if (S?.kind === 'infobar') {\n    const line = cards.filter((c) => c.title && c.value !== undefined && c.value !== null).slice(0, 3);\n    panelInto(d, S, (p) => {\n      p.background({ tone: 'idle' });\n      const parts = line.map((c) => `${c.short || c.title} ${c.value}`);\n      p.label(parts.join(' · '), { cy: p.h / 2, y: p.h / 2 + p.typeStyle('label').size * 0.36, maxWidth: p.w - p.m.text * 2 });\n    }, { kind: 'screen', tag: 'ib', hue: cards[0].hue ?? ctx.hue });\n    return true;\n  }\n  if (D.strip) {\n    const w = D.strip.w / D.strip.segments;\n    for (let j = 0; j < D.strip.segments; j++) {\n      const c = cards[j] || { tone: 'idle' };\n      panelInto(d, { x: D.strip.x + j * w, y: D.strip.y, w, h: D.strip.h }, (p) => card(p, c), { kind: 'strip', tag: `s${j}`, hue: c.hue ?? ctx.hue });\n    }\n    return true;\n  }\n  return false;\n}\n\n/** Does this deck have a readout (screen / strip / info bar)? */\nexport const hasReadout = (ctx) => !!(ctx.deck && (ctx.deck.screen || ctx.deck.strip));\n\n/** A key showing one number (no-readout devices): eyebrow title, value, optional caption. */\nexport function statusKey(q, { title, value, sub, tone = 'idle', color } = {}) {\n  q.background({ tone });\n  if (title) q.eyebrow(title, { align: 'center', x: q.w / 2 });\n  if (value !== undefined && value !== null) q.value(String(value), { cy: q.h * 0.5, color });\n  if (sub) q.label(sub, { color: 'muted' });\n}\n\n/** keyInto with a hue + tone (the key's own Spectrum position). */\nexport const cellKey = (d, c, draw, { hue, tone } = {}) => keyInto(d, c.rect, draw, { hue, tone, tag: `k${c.i}` });\n\n/** The whole deck canvas behind the keys (deck surfaces: black panel; spans draw nothing). */\nexport function panelBase(d, ctx) {\n  if (ctx.kind === 'deck') d.add(rect({ width: ctx.w, height: ctx.h, fill: '#000000' }));\n}\n",
   "prism-deck/src/facets/games/_d8-pieces.js": "// D8 game pieces — pictograms on the 48-unit glyph grid (safe area 6–42), drawn with glyph roles so\n// every theme paints them like its icons (k.pictogram / converge). Silhouettes are distinct by shape,\n// not just color, so the games read in monochrome themes and for color-blind players.\n//\n//   PIECES[i](pen, { role })   19 symbols for memory pairs and slot reels\n//   PADS[i](pen, o)            6 simple shapes that tell Echo's pads apart\n//   arrow(pen, dir)            a solid direction arrow ('left' | 'right' | 'up' | 'down')\n//   mark(pen, 'x' | 'o', u)    tic-tac-toe marks, drawn in as u runs 0 → 1\n\nimport { polar } from '../../scene/shapes.js';\n\nconst ACC = { role: 'accent', fill: true };\nconst star = (cx, cy, R, r, k = 5, rot = 0) => Array.from({ length: k * 2 }, (_, i) => { const p = polar(cx, cy, i % 2 ? r : R, rot + (i * 180) / k); return [p.x ?? p[0], p.y ?? p[1]]; });\nconst ngon = (cx, cy, R, k, rot = 0) => Array.from({ length: k }, (_, i) => { const p = polar(cx, cy, R, rot + (i * 360) / k); return [p.x ?? p[0], p.y ?? p[1]]; });\n\nexport const PIECE_NAMES = ['prism', 'ring', 'diamond', 'star', 'hex', 'moon', 'bolt', 'wave', 'drop', 'leaf', 'cross', 'orbit', 'heart', 'eye', 'sun', 'flag', 'crown', 'cube', 'spark'];\n\nexport const PIECES = [\n  // prism: a solid triangle with a lit edge\n  (p) => { p.polygon([[24, 8], [41, 38], [7, 38]], ACC); p.line(24, 15, 15.5, 31, { role: 'spark', weight: 0.6, opacity: 0.8 }); },\n  (p) => { p.circle(24, 24, 14, { role: 'accent', weight: 1.7 }); p.dot(24, 24, 4.5); },\n  (p) => { p.polygon([[24, 6.5], [40.5, 24], [24, 41.5], [7.5, 24]], ACC); },\n  (p) => { p.polygon(star(24, 25.5, 18, 7.6), ACC); },\n  (p) => { p.polygon(ngon(24, 24, 17, 6, 30), ACC); p.polygon(ngon(24, 24, 7, 6, 30), { role: 'spark' }); },\n  (p) => { p.path('M28.5 8.4 A16 16 0 1 0 40.6 31 A12.5 12.5 0 1 1 28.5 8.4 Z', ACC); },\n  (p) => { p.polygon([[29, 6], [12, 28], [23, 28], [19, 42], [37, 19], [26, 19]], ACC); },\n  (p) => { p.path('M7 21 C11 12 16 12 19.5 21 C23 30 28 30 31.5 21 C35 12 39 12 41 17', { role: 'accent', weight: 1.5 }); p.path('M7 32 C11 23 16 23 19.5 32 C23 41 28 41 31.5 32 C35 23 39 23 41 28', { role: 'accent', weight: 1.5, opacity: 0.55 }); },\n  (p) => { p.path('M24 6.5 C30 15 36.5 21.5 36.5 29 A12.5 12.5 0 0 1 11.5 29 C11.5 21.5 18 15 24 6.5 Z', ACC); p.dot(19, 29, 2.4); },\n  (p) => { p.path('M9 39 C9 20 21 9 40 9 C40 28 28 39 9 39 Z', ACC); p.line(13, 35, 30, 18, { role: 'spark', weight: 0.6, opacity: 0.85 }); },\n  (p) => { p.polygon([[18.5, 7], [29.5, 7], [29.5, 18.5], [41, 18.5], [41, 29.5], [29.5, 29.5], [29.5, 41], [18.5, 41], [18.5, 29.5], [7, 29.5], [7, 18.5], [18.5, 18.5]], ACC); },\n  (p) => { p.group({ rotate: -28 }, (g) => g.ellipse(24, 24, 18, 7.5, { role: 'accent', weight: 1.3 })); p.circle(24, 24, 6, ACC); },\n  (p) => { p.path('M24 40.5 C10 31 6.5 23 6.5 17.5 A9 9 0 0 1 24 13.5 A9 9 0 0 1 41.5 17.5 C41.5 23 38 31 24 40.5 Z', ACC); },\n  (p) => { p.path('M6 24 C13 12.5 35 12.5 42 24 C35 35.5 13 35.5 6 24 Z', { role: 'accent', weight: 1.3 }); p.circle(24, 24, 6.5, ACC); p.dot(26.5, 21.5, 1.8); },\n  (p) => { p.circle(24, 24, 8.5, ACC); for (let i = 0; i < 8; i++) { const a = polar(24, 24, 12.5, i * 45), b = polar(24, 24, 17.5, i * 45); p.line(a.x ?? a[0], a.y ?? a[1], b.x ?? b[0], b.y ?? b[1], { role: 'accent', weight: 1.1 }); } },\n  (p) => { p.line(13, 7, 13, 42, { role: 'accent', weight: 1.2 }); p.polygon([[13, 8], [39, 15.5], [13, 26]], ACC); },\n  (p) => { p.polygon([[7, 37], [7, 14], [16, 24], [24, 9], [32, 24], [41, 14], [41, 37]], ACC); },\n  (p) => { p.polygon(ngon(24, 24, 17.5, 6, 0), { role: 'accent', weight: 1.2 }); p.polyline([[24, 24], [24, 41.5]], { role: 'accent', weight: 1.1 }); p.polyline([[8.8, 15.2], [24, 24], [39.2, 15.2]], { role: 'accent', weight: 1.1 }); p.polygon([[24, 6.5], [39.2, 15.2], [24, 24], [8.8, 15.2]], { role: 'accent', fill: true, opacity: 0.6 }); },\n  (p) => { p.path('M24 6 C25.5 17 31 22.5 42 24 C31 25.5 25.5 31 24 42 C22.5 31 17 25.5 6 24 C17 22.5 22.5 17 24 6 Z', ACC); },\n];\n\n/** Echo's pad shapes (one per pad, so pads differ by shape as well as by hue). */\nexport const PADS = [\n  (p, o = {}) => p.circle(24, 24, 13, { role: 'accent', fill: !!o.fill, weight: 1.2 }),\n  (p, o = {}) => p.polygon([[24, 9.5], [38.5, 36], [9.5, 36]], { role: 'accent', fill: !!o.fill, weight: 1.2, join: 'round' }),\n  (p, o = {}) => p.rect(11.5, 11.5, 25, 25, { role: 'accent', fill: !!o.fill, weight: 1.2, r: 3 }),\n  (p, o = {}) => p.polygon([[24, 8], [40, 24], [24, 40], [8, 24]], { role: 'accent', fill: !!o.fill, weight: 1.2, join: 'round' }),\n  (p, o = {}) => p.polygon(ngon(24, 24, 15, 6, 30), { role: 'accent', fill: !!o.fill, weight: 1.2, join: 'round' }),\n  (p, o = {}) => p.polygon(star(24, 25, 16, 7, 5), { role: 'accent', fill: !!o.fill, weight: 1.1, join: 'round' }),\n];\n\nconst ARROWS = { up: [[24, 11], [38, 33], [10, 33]], down: [[24, 37], [38, 15], [10, 15]], left: [[11, 24], [33, 10], [33, 38]], right: [[37, 24], [15, 10], [15, 38]] };\n/** A solid direction arrow. */\nexport function arrow(p, dir, o = {}) { p.polygon(ARROWS[dir], { role: o.role || 'line', fill: true, join: 'round', opacity: o.opacity }); }\n\n/** Tic-tac-toe marks drawn in (u 0 → 1): X as two crossing beams, O as a ring that closes. */\nexport function mark(p, kind, u = 1) {\n  if (kind === 'x') {\n    const a = Math.min(1, u * 2), b = Math.max(0, u * 2 - 1);\n    if (a > 0) p.line(12, 12, 12 + 24 * a, 12 + 24 * a, { role: 'accent', weight: 1.55 });\n    if (b > 0) p.line(36, 12, 36 - 24 * b, 12 + 24 * b, { role: 'accent', weight: 1.55 });\n  } else if (u >= 0.999) p.circle(24, 24, 12.5, { role: 'accent', weight: 1.55 });\n  else if (u > 0.01) p.arc(24, 24, 12.5, 0, Math.max(1, 359.9 * u), { role: 'accent', weight: 1.55 });\n}\n",
   "prism-deck/src/facets/games/catch.js": "// game-catch — sparks of light land on random keys; press them before their ring closes. A round lasts\n// 20–45 s and speeds up as it goes (more sparks at once, shorter lives); a rare prism is worth three;\n// four catches in a row start a combo. The clock ticks at 4 Hz only while a round runs. The screen or\n// strip shows score, time (a beam), best and combo; without one, a beam along the top row is the clock.\n//\n// State (plain JSON): { cols, rows, phase ('ready' | 'run' | 'over'), tk, dur (ticks), lights: [[cell, born, life, bonus]],\n//   score, hits, miss, gone, combo, top, best, overAt, rng }.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { rngSeed, rngNext, rngInt } from '../../scene/game.js';\nimport { clamp, lerp, outExpo } from '../../scene/easing.js';\nimport { cellsOf, ageOf, spread, beam, sweepX, burst, ringWave, readout, hasReadout, statusKey, cellKey, panelBase, HUE, middleCell } from './_d8-kit.js';\nimport { PIECES } from './_d8-pieces.js';\n\nconst TICK = 4;   // Hz\nconst LIGHT_HUES = spread(9, HUE.rose, HUE.violet);\n\n/** One clock tick of a running round: lights expire, new ones land. */\nfunction step(s, t) {\n  const tk = s.tk + 1;\n  if (tk >= s.dur) return { ...s, tk, phase: 'over', lights: [], best: Math.max(s.best, s.score), overAt: t };\n  let { rng, gone, combo } = s;\n  const lights = s.lights.filter((L) => { if (L[1] + L[2] > tk) return true; gone++; combo = 0; return false; });\n  const N = s.cols * s.rows, f = tk / s.dur;\n  const cap = Math.max(1, Math.min(N >= 8 ? (f < 0.3 ? 1 : f < 0.7 ? 2 : 3) : f < 0.5 ? 1 : 2, Math.floor(N / 3)));\n  let x;\n  [x, rng] = rngNext(rng);\n  if (lights.length < cap && (lights.length === 0 || x < 0.55)) {\n    const free = [];\n    for (let c = 0; c < N; c++) if (!lights.some((L) => L[0] === c) && !(s.lights.some((L) => L[0] === c && L[1] + L[2] <= tk))) free.push(c);\n    if (free.length) {\n      let k, b;\n      [k, rng] = rngInt(rng, free.length);\n      [b, rng] = rngNext(rng);\n      const bonus = b < 0.08 ? 1 : 0;\n      const life = Math.max(3, Math.round(lerp(7, 3, f) * (bonus ? 0.75 : 1)));\n      lights.push([free[k], tk, life, bonus]);\n    }\n  }\n  return { ...s, tk, lights, gone, combo, rng };\n}\n\nexport default {\n  id: 'game-catch',\n  title: 'Catch the Light',\n  category: 'Reflex',\n  description: 'Sparks of light land on random keys: press each before its ring closes. Rounds speed up as they go; a rare prism is worth three and streaks build a combo.',\n  tags: ['game', 'reflex', 'whack', 'reaction', 'speed', 'arcade', 'interactive'],\n  surface: 'deck',\n  animated: false,\n  fps: 12,\n  loop: 4,\n  params: {\n    seconds: { type: 'select', default: '30', options: ['20', '30', '45'], label: 'Round length (s)' },\n  },\n  game: {\n    tickHz: TICK,\n    ticking: (s) => s.phase === 'run',\n    animate: 1.2,\n    init({ seed, grid, params }) {\n      return { cols: grid.cols, rows: grid.rows, phase: 'ready', tk: 0, dur: (+params.seconds || 30) * TICK, lights: [], score: 0, hits: 0, miss: 0, gone: 0, combo: 0, top: 0, best: 0, overAt: 0, rng: rngSeed(seed) };\n    },\n    reduce(s, ev) {\n      if (ev.type === 'tick') return s.phase === 'run' ? step(s, ev.t) : s;\n      if (ev.type !== 'press') return s;\n      const c = ev.cell, keyed = Number.isInteger(c) && c >= 0 && c < s.cols * s.rows;\n      if (!keyed && !Number.isInteger(ev.dial)) return s;\n      if (s.phase !== 'run') {\n        if (s.phase === 'over' && ev.t - s.overAt < 1) return s;   // a late swat right after the buzzer doesn't restart\n        return step({ ...s, phase: 'run', tk: -1, lights: [], score: 0, hits: 0, miss: 0, gone: 0, combo: 0, top: 0 }, ev.t);\n      }\n      if (!keyed) return s;\n      const L = s.lights.find((x) => x[0] === c);\n      if (!L) return { ...s, miss: s.miss + 1, combo: 0 };\n      const combo = s.combo + 1;\n      return { ...s, lights: s.lights.filter((x) => x !== L), score: s.score + (L[3] ? 3 : 1) + (combo >= 4 ? 1 : 0), hits: s.hits + 1, combo, top: Math.max(s.top, combo) };\n    },\n  },\n  order: 40,\n  render(ctx) {\n    const d = surface(ctx);\n    panelBase(d, ctx);\n    const s = ctx.game, prev = ctx.gamePrev, ev = ctx.gameEvent;\n    const age = ageOf(ctx);\n    const quiet = !hasReadout(ctx), mid = middleCell(s.cols, s.rows);\n    const sub = ev?.type === 'tick' && Number.isFinite(age) ? clamp(age * TICK, 0, 1) : 0;\n    const now = s.tk + sub;\n    const evCell = ev?.type === 'press' && Number.isInteger(ev.cell) ? ev.cell : -1;\n    const hit = evCell >= 0 && prev?.lights?.find((x) => x[0] === evCell) && !s.lights.find((x) => x[0] === evCell);\n    const ended = s.phase === 'over' && prev?.phase === 'run';\n    const remain = s.phase === 'run' ? clamp(1 - now / s.dur) : s.phase === 'over' ? 0 : 1;\n    for (const c of cellsOf(ctx)) {\n      const L = s.lights.find((x) => x[0] === c.k);\n      const gone = !L && prev?.lights?.find((x) => x[0] === c.k) && ev?.type === 'tick' && s.phase === 'run';\n      const hue = L ? (L[3] ? HUE.amber : LIGHT_HUES[(c.k * 5 + L[1]) % LIGHT_HUES.length]) : HUE.coral;\n      if (quiet && c.k === mid && s.phase !== 'run' && !L) {\n        cellKey(d, c, (q) => statusKey(q, s.phase === 'ready' ? { title: 'Catch', value: s.best || '—', sub: 'press' } : { title: 'Score', value: s.score, sub: s.score >= s.best && s.score ? 'new best' : `best ${s.best}`, tone: 'ok' }), { hue: HUE.coral, tone: s.phase === 'over' ? 'ok' : 'idle' });\n        continue;\n      }\n      const isHit = hit && c.k === evCell, isMiss = evCell === c.k && !hit && s.phase === 'run' && prev?.phase === 'run' && age < 0.35;\n      const tone = L ? 'active' : isHit && age < 0.5 ? 'ok' : isMiss ? 'neg' : 'idle';\n      cellKey(d, c, (q) => {\n        q.background({ tone });\n        const box = q.theme.glyphBox(q, { labeled: false });\n        if (L) {\n          const born = clamp((now - L[1]) / 0.8), rem = clamp((L[1] + L[2] - now) / L[2]);\n          const a = outExpo(born);\n          if (L[3]) q.pictogram((g) => g.group({ scale: 0.4 + 0.6 * a, rotate: (1 - a) * -90 }, (h) => PIECES[0](h)), { box, tone: 'active' });\n          else q.pictogram((g) => g.group({ scale: 0.3 + 0.7 * a }, (h) => { h.circle(24, 24, 9.5, { role: 'accent', fill: true }); h.dot(24, 24, 3.6); }), { box, tone: 'active' });\n          // the closing ring: catch it before it shuts\n          q.pictogram((g) => { if (rem > 0.02) g.arc(24, 24, 17, 0, Math.max(2, 359.9 * rem), { role: 'accent', weight: 1.2, opacity: 0.35 + 0.65 * a }); }, { box, tone: rem < 0.34 ? 'warn' : 'active' });\n        } else {\n          q.pictogram((g) => g.circle(24, 24, 3.2, { role: 'dim', fill: false, opacity: s.phase === 'run' ? 0.7 : 0.45 }), { box, tone: 'idle' });\n          if (gone) q.pictogram((g) => g.circle(24, 24, 6.5 + 6 * clamp(age / 0.3), { role: 'dim', opacity: 1 - clamp(age / 0.3) }), { box, tone: 'idle' });\n        }\n        if (isHit) { burst(q, clamp(age / 0.55), { rays: 12 }); ringWave(q, clamp(age / 0.45)); }\n        if (ended) {\n          const b = sweepX(age, { t0: 0.1, dur: 0.8, pos: c.col, span: s.cols, w: q.w });\n          if (b.on) beam(q, b.x);\n        }\n        if (quiet && c.row === 0 && s.phase !== 'ready') {   // the clock: a beam along the top row, shrinking to the left\n          const f = clamp(remain * s.cols - c.col), y = q.m.bleed + q.m.u * 1.5, h = Math.max(1.5, q.m.u * 1.3);\n          const x0 = q.m.safe, w = q.w - q.m.safe * 2;\n          if (f > 0) q.add(rect({ x: x0, y, width: Math.max(h, w * f), height: h, rx: h / 2, fill: remain < 0.2 ? q.colors.warn : q.ctx.tint }));\n        }\n      }, { hue, tone });\n    }\n    const secs = Math.ceil(remain * s.dur / TICK);\n    readout(d, ctx, [\n      { title: 'Score', value: s.score, sub: s.phase === 'ready' ? 'press any key' : s.phase === 'over' ? (s.score >= s.best && s.score ? 'new best' : 'final') : `${s.hits} caught`, hue: HUE.coral, tone: s.phase === 'over' ? 'ok' : 'idle', short: 'Score' },\n      { title: 'Time', value: `0:${String(secs).padStart(2, '0')}`, bar: remain, barColor: remain < 0.2 ? undefined : undefined, hue: remain < 0.2 && s.phase === 'run' ? HUE.rose : HUE.amber, short: 'Time' },\n      { title: 'Best', value: s.best || '—', sub: 'highest score', hue: HUE.citrine },\n      { title: 'Combo', value: `×${s.combo}`, sub: `${s.gone} got away · top ×${s.top}`, hue: HUE.lime, tone: s.combo >= 4 ? 'active' : 'idle' },\n    ]);\n    return d.svg();\n  },\n};\n",
@@ -49582,8 +49582,8 @@
   "prism-deck/src/facets/games/slots.js": "// game-slots — a three-reel slot machine across three keys. Press any reel to spin (one coin): the reels\n// blur, slow down and stop left to right with a little bounce; three of a kind pays (three prisms are the\n// jackpot), a pair on the first two reels pays three. Outcomes come from the rng carried in the state, so a\n// seed replays the same spins; the reels' motion is drawn from the spin's age. Out of coins? Press to\n// refill the purse.\n//\n// State (plain JSON): { coins, reels: [a, b, c] (symbol indices), spins, won (last payout), best, jackpots, rng }.\n\nimport { surface, P } from '../../scene/index.js';\nimport { rngSeed, rngNext } from '../../scene/game.js';\nimport { clamp } from '../../scene/easing.js';\nimport { hash } from '../../scene/noise.js';\nimport { cellsOf, ageOf, beam, sweepX, burst, ringWave, cellKey, HUE, beamColor } from './_d8-kit.js';\nimport { PIECES } from './_d8-pieces.js';\n\n/** Reel symbols: piece, hue, weight (how often it lands), payout for three. */\nexport const SYMBOLS = [\n  { piece: 0, hue: HUE.violet, weight: 1, pay: 60, name: 'prism' },\n  { piece: 3, hue: HUE.citrine, weight: 2, pay: 25, name: 'star' },\n  { piece: 6, hue: HUE.amber, weight: 3, pay: 15, name: 'bolt' },\n  { piece: 12, hue: HUE.rose, weight: 3, pay: 12, name: 'heart' },\n  { piece: 5, hue: HUE.periwinkle, weight: 4, pay: 10, name: 'moon' },\n  { piece: 2, hue: HUE.cyan, weight: 4, pay: 8, name: 'diamond' },\n  { piece: 8, hue: HUE.azure, weight: 5, pay: 6, name: 'drop' },\n];\nconst TOTAL = SYMBOLS.reduce((a, s) => a + s.weight, 0);\nconst PURSE = 20;\nconst STOP = [0.8, 1.2, 1.6];   // seconds: each reel stops\nconst TRAVEL = [9, 12, 15];      // symbols each reel scrolls through\n\nfunction draw(rng) {\n  let x;\n  [x, rng] = rngNext(rng);\n  let k = x * TOTAL, i = 0;\n  while (k >= SYMBOLS[i].weight && i < SYMBOLS.length - 1) { k -= SYMBOLS[i].weight; i++; }\n  return [i, rng];\n}\nexport function payout([a, b, c]) {\n  if (a === b && b === c) return SYMBOLS[a].pay;\n  if (a === b) return 3;\n  return 0;\n}\n\nexport default {\n  id: 'game-slots',\n  title: 'Slots',\n  category: 'Chance',\n  description: 'A three-reel slot machine across three keys: press to spin, the reels stop one by one; three of a kind pays and three prisms are the jackpot. Seeded, never real money.',\n  tags: ['game', 'slots', 'slot machine', 'reels', 'chance', 'toy', 'interactive'],\n  surface: 'span',\n  span: { cols: 3, rows: 1 },\n  animated: false,\n  fps: 12,\n  loop: 4,\n  game: {\n    readout(s) {\n      const names = s.reels.map((i) => SYMBOLS[i]?.name || '?');\n      return { title: 'Slots', cards: [\n        s.spins ? { title: s.won ? (s.won === SYMBOLS[0].pay ? 'Jackpot' : 'Win') : 'Spin', value: s.won ? '+' + s.won : 'No win', role: 'value', sub: names.join(' · '), hue: s.won ? HUE.citrine : HUE.violet, tone: s.won ? 'ok' : 'idle' } : { title: 'Slots', value: 'Ready', role: 'value', sub: 'press a reel: one coin', hue: HUE.violet },\n        { title: 'Coins', value: s.coins, bar: Math.min(1, s.coins / Math.max(1, s.best)), sub: s.coins < 1 ? 'press to refill' : undefined, hue: HUE.amber, tone: s.coins < 1 ? 'warn' : 'idle' },\n        { title: 'Spins', value: s.spins, sub: s.jackpots + (s.jackpots === 1 ? ' jackpot' : ' jackpots'), hue: HUE.cyan },\n        { title: 'Best', value: s.best, sub: 'most coins held', hue: HUE.lime },\n      ] };\n    },\n    animate: 2.5,\n    init({ seed }) {\n      let rng = rngSeed(seed);\n      const reels = [];\n      for (let k = 0; k < 3; k++) { let i; [i, rng] = draw(rng); reels.push(i); }\n      if (payout(reels)) reels[2] = (reels[1] + 2) % SYMBOLS.length;   // don't open on a win\n      return { coins: PURSE, reels, spins: 0, won: 0, best: PURSE, jackpots: 0, rng };\n    },\n    reduce(s, ev) {\n      if (ev.type !== 'press' || !Number.isInteger(ev.cell) || ev.cell < 0 || ev.cell > 2) return s;\n      if (s.coins < 1) return { ...s, coins: PURSE, won: 0 };\n      let rng = s.rng;\n      const reels = [];\n      for (let k = 0; k < 3; k++) { let i; [i, rng] = draw(rng); reels.push(i); }\n      const won = payout(reels), coins = s.coins - 1 + won;\n      return { ...s, coins, reels, spins: s.spins + 1, won, best: Math.max(s.best, coins), jackpots: s.jackpots + (won === SYMBOLS[0].pay ? 1 : 0), rng };\n    },\n  },\n  order: 20,\n  render(ctx) {\n    const d = surface(ctx);\n    const s = ctx.game, prev = ctx.gamePrev, ev = ctx.gameEvent;\n    const age = ageOf(ctx);\n    const spun = prev && s.spins === prev.spins + 1;\n    const settled = !spun || age >= STOP[2] + 0.15;\n    const jackpot = spun && s.won === SYMBOLS[0].pay;\n    const three = s.reels[0] === s.reels[1] && s.reels[1] === s.reels[2];\n    const match = (k) => s.won > 0 && (three || k < 2);\n    for (const c of cellsOf(ctx)) {\n      const k = c.k, sym = SYMBOLS[s.reels[k]];\n      const stopped = !spun || age >= STOP[k];\n      const winning = spun && settled && match(k) && s.won > 0;\n      const tone = s.coins < 1 && settled ? 'off' : winning ? 'ok' : stopped && spun && age < STOP[k] + 0.35 ? 'active' : 'idle';\n      cellKey(d, c, (q) => {\n        q.background({ tone: tone === 'off' ? 'idle' : tone });\n        const box = q.theme.glyphBox(q, { labeled: true });\n        if (!stopped) {   // spinning: symbols scroll down through the window, blurred while fast\n          const T = STOP[k], D = TRAVEL[k], x = clamp(age / T);\n          const pos = D * (1 - Math.pow(1 - x, 3));\n          const i0 = Math.floor(pos), frac = pos - i0, speed = 3 * D * Math.pow(1 - x, 2) / T;\n          const symAt = (i) => (i <= 0 ? SYMBOLS[prev.reels[k]] : i >= D ? sym : SYMBOLS[Math.floor(hash(ev.seed | 0, k, i) * SYMBOLS.length)]);\n          for (const [i, dy] of [[i0, frac], [i0 + 1, frac - 1]]) {\n            const S = symAt(i), y = box.y + dy * box.size * 1.25;\n            const blur = clamp((speed - 6) / 20);\n            if (blur > 0.05) for (let j = 1; j <= 2; j++) q.pictogram(PIECES[S.piece], { box: { x: box.x, y: y - j * box.size * 0.16 * blur, size: box.size }, tone: 'idle', opacity: +(0.28 * blur / j).toFixed(3) });\n            q.pictogram(PIECES[S.piece], { box: { ...box, y }, tone: 'idle', opacity: +(1 - blur * 0.45).toFixed(3) });\n          }\n        } else {\n          const bounce = spun && age < STOP[k] + 0.3 ? Math.sin(clamp((age - STOP[k]) / 0.3) * Math.PI) * box.size * 0.07 : 0;\n          const B = { ...box, y: box.y + bounce };\n          q.pictogram(PIECES[sym.piece], { box: B, tone: s.coins < 1 ? 'idle' : 'active', opacity: s.coins < 1 ? 0.45 : !winning && spun && settled && s.won ? 0.6 : undefined });\n        }\n        // the payline: small notches in from the outer edges, at the symbols' center\n        const cy = box.y + box.size / 2, nh = Math.max(3, q.m.u * 3.2), nw = Math.max(2.5, q.m.u * 2.6);\n        const notch = k === 0 ? P().M(q.m.bleed, cy - nh).L(q.m.bleed + nw, cy).L(q.m.bleed, cy + nh).Z().d : k === 2 ? P().M(q.w - q.m.bleed, cy - nh).L(q.w - q.m.bleed - nw, cy).L(q.w - q.m.bleed, cy + nh).Z().d : null;\n        if (notch) q.add(`<path d=\"${notch}\" fill=\"${winning ? beamColor(q) : q.colors.muted}\"/>`);\n        if (k === 0) q.label(s.coins < 1 ? 'Empty' : 'Spin', { color: 'muted' });\n        if (k === 1) q.label(s.coins < 1 ? 'Refill' : `${settled ? s.coins : prev?.coins - 1} coins`, { color: settled && s.won ? 'ink' : 'muted' });\n        if (k === 2 && settled && s.won) q.label(jackpot ? 'Jackpot' : `+${s.won}`, { color: 'ink' });\n        if (spun && s.won) {\n          const t0 = STOP[2] + 0.12;\n          const b = sweepX(age, { t0, dur: 0.55, pos: k, span: 3, w: q.w });\n          if (b.on) beam(q, b.x);\n          if (match(k)) burst(q, clamp((age - t0 - 0.2 - k * 0.06) / 0.7), { cy: cy, rays: jackpot ? 16 : 10 });\n          if (jackpot) ringWave(q, clamp((age - t0 - 0.35) / 0.6), { cy });\n        }\n      }, { hue: sym.hue, tone: tone === 'off' ? 'idle' : tone });\n    }\n    return d.svg();\n  },\n};\n",
   "prism-deck/src/facets/games/spectrum.js": "// game-spectrum — put the light back in order. Every key holds a color from the Spectrum, shuffled; swap\n// two keys at a time (press one, then the other) until the colors run rose → violet in reading order.\n// Pinned keys (a ring) never move and show the way. Each key reads its wavelength (λ), so the puzzle is\n// solvable without telling colors apart — and in monochrome themes. Solve it and a beam runs through the\n// sorted spectrum.\n//\n// State (plain JSON): { cols, rows, order: [tile per cell], pins: '1001…', sel (cell or −1), moves, solved, best,\n//   level, deals, swap: [a, b] (the last swap), rng }.\n\nimport { surface, rect } from '../../scene/index.js';\nimport { rngSeed, rngShuffle } from '../../scene/game.js';\nimport { clamp, outExpo } from '../../scene/easing.js';\nimport { cellsOf, ageOf, spread, beam, sweepX, burst, cellKey, HUE, beamColor, middleCell, readout, panelBase } from './_d8-kit.js';\n\n/** Which cells stay put: easy every other key, normal the corners (and the middle on big decks), hard the two ends. */\nexport function pinsFor(cols, rows, level) {\n  const N = cols * rows, p = Array(N).fill('0');\n  if (N <= 3) { p[0] = '1'; return p.join(''); }\n  if (level === 'easy') for (let i = 0; i < N; i += 2) p[i] = '1';\n  else if (level === 'hard') { p[0] = '1'; if (N >= 12) p[N - 1] = '1'; }\n  else if (N < 12) { p[0] = '1'; p[N - 1] = '1'; }\n  else { for (const i of [0, cols - 1, N - cols, N - 1]) p[i] = '1'; p[middleCell(cols, rows)] = '1'; }\n  return p.join('');\n}\n\nfunction deal(s, rng) {\n  const N = s.cols * s.rows, free = [];\n  for (let i = 0; i < N; i++) if (s.pins[i] === '0') free.push(i);\n  let order, perm;\n  for (let tries = 0; ; tries++) {\n    [perm, rng] = rngShuffle(rng, free);\n    order = Array.from({ length: N }, (_, i) => i);\n    free.forEach((cell, k) => { order[cell] = perm[k]; });\n    const wrong = order.filter((t, i) => t !== i).length;\n    if (wrong >= Math.min(free.length, Math.max(2, Math.ceil(free.length * 0.6))) || tries > 6) break;\n  }\n  return { ...s, order, sel: -1, moves: 0, solved: false, swap: [], rng };\n}\n\nexport default {\n  id: 'game-spectrum',\n  title: 'Spectrum',\n  category: 'Puzzles',\n  description: 'Every key holds a color from the Spectrum, shuffled; swap keys two at a time until the light runs rose to violet. Each key reads its λ, so it plays in any theme.',\n  tags: ['game', 'puzzle', 'color', 'hue', 'sort', 'spectrum', 'wavelength', 'interactive'],\n  surface: 'deck',\n  animated: false,\n  fps: 12,\n  loop: 4,\n  params: {\n    level: { type: 'select', default: 'normal', options: ['easy', 'normal', 'hard'], label: 'Pinned keys' },\n  },\n  game: {\n    animate: 1.3,\n    init({ seed, grid, params }) {\n      const base = { cols: grid.cols, rows: grid.rows, pins: pinsFor(grid.cols, grid.rows, params.level), level: params.level, best: 0, deals: 1 };\n      return deal(base, rngSeed(seed));\n    },\n    reduce(s, ev) {\n      if (ev.type !== 'press' || !Number.isInteger(ev.cell) || ev.cell < 0 || ev.cell >= s.order.length) return s;\n      const c = ev.cell;\n      if (s.solved) return { ...deal(s, s.rng), deals: s.deals + 1 };\n      if (s.pins[c] === '1') return s;\n      if (s.sel < 0) return { ...s, sel: c, swap: [] };\n      if (s.sel === c) return { ...s, sel: -1, swap: [] };\n      const order = s.order.slice();\n      [order[s.sel], order[c]] = [order[c], order[s.sel]];\n      const moves = s.moves + 1, solved = order.every((t, i) => t === i);\n      return { ...s, order, sel: -1, moves, solved, swap: [s.sel, c], best: solved ? (s.best ? Math.min(s.best, moves) : moves) : s.best };\n    },\n  },\n  order: 30,\n  render(ctx) {\n    const d = surface(ctx);\n    panelBase(d, ctx);\n    const s = ctx.game, prev = ctx.gamePrev;\n    const age = ageOf(ctx);\n    const N = s.order.length, hues = spread(N);\n    const dealt = prev && prev.deals !== s.deals;\n    const won = s.solved && prev && !prev.solved;\n    const mid = middleCell(s.cols, s.rows);\n    for (const c of cellsOf(ctx)) {\n      const i = c.k, t = s.order[i], hue = hues[t];\n      const pinned = s.pins[i] === '1', selected = s.sel === i;\n      let u = 1;\n      if (dealt) u = clamp((age - ((c.col + c.row * 0.5) * 0.05)) / 0.4);\n      else if (s.swap.includes(i) && prev && prev.order[i] !== t) u = clamp(age / 0.36);\n      const tone = s.solved || selected ? 'active' : 'idle';\n      cellKey(d, c, (q) => {\n        q.background({ tone });\n        const box = q.theme.glyphBox(q, { labeled: true });\n        const lift = selected ? 1.08 : 1;\n        // the swatch is the content: painted in the theme's own Spectrum (theme.spectral), not its role style,\n        // so a gradient or outline theme still shows the true color; it arrives by converging chromatic copies\n        const sc = box.size / 48, side = 34 * sc * lift, x0 = box.x + box.size / 2 - side / 2, y0 = box.y + box.size / 2 - side / 2, r = 7 * sc * lift;\n        const e = outExpo(u), off = 5 * sc * (1 - e);\n        if (u < 1) [HUE.rose, HUE.violet].forEach((h, j) => q.add(rect({ x: x0 + (j ? off : -off), y: y0, width: side, height: side, rx: r, fill: q.theme.spectral(h), fillOpacity: +((1 - e) * 0.6).toFixed(3) })));\n        if (e > 0.01) q.add(rect({ x: x0, y: y0, width: side, height: side, rx: r, fill: q.theme.spectral(hue), fillOpacity: e < 0.999 ? +e.toFixed(3) : null }));\n        if (pinned) q.pictogram((g) => g.circle(24, 24, 4.6, { role: 'line', weight: 0.85 }), { box, tone: 'active' });\n        if (selected) q.add(rect({ x: q.m.bleed * 1.5, y: q.m.bleed * 1.5, width: q.w - q.m.bleed * 3, height: q.h - q.m.bleed * 3, rx: q.m.radius * 0.8, fill: 'none', stroke: beamColor(q), strokeWidth: Math.max(1.5, q.m.u * 1.6) }));\n        if (s.solved && i === mid) q.label(`${s.moves} moves`, { color: 'ink' });\n        else q.label(`λ${q.theme.lambda(hue)}`, { color: s.solved ? 'ink' : 'muted' });\n        if (won) {\n          const b = sweepX(age, { t0: 0.3, dur: 0.9, pos: c.col, span: s.cols, w: q.w });\n          if (b.on) beam(q, b.x);\n          burst(q, clamp((age - 0.55 - c.col * 0.07) / 0.65), { cy: box.y + box.size / 2, rays: 10, hues: [hue, HUE.rose, hue, HUE.violet] });\n        }\n      }, { hue, tone });\n    }\n    // the screen / strip: the light as it is now, and as it should run\n    const bar = (list) => (p, F) => {\n      const y = p.h * 0.42, h = Math.max(6, p.h * 0.26), w = F.w / list.length;\n      list.forEach((t, j) => p.add(rect({ x: F.x0 + j * w, y, width: w + 0.4, height: h, fill: p.theme.spectral(hues[t]) })));\n      if (s.sel >= 0 && list === s.order) p.add(rect({ x: F.x0 + s.sel * w, y: y - p.m.u * 2, width: w, height: h + p.m.u * 4, fill: 'none', stroke: beamColor(p), strokeWidth: Math.max(1.2, p.m.u * 0.9) }));\n    };\n    readout(d, ctx, [\n      { title: s.solved ? 'Solved' : 'Swaps', value: s.moves, sub: s.solved ? 'press for a new spectrum' : s.sel >= 0 ? 'now press its partner' : 'press two keys to swap', hue: HUE.coral, tone: s.solved ? 'ok' : 'idle', short: 'Swaps' },\n      { title: 'Best', value: s.best || '—', sub: 'fewest swaps', hue: HUE.amber, short: 'Best' },\n      { title: 'Now', hue: HUE.cyan, draw: bar(s.order) },\n      { title: 'Goal', meta: 'rose → violet', hue: HUE.violet, draw: bar(s.order.map((_, i) => i)) },\n    ]);\n    return d.svg();\n  },\n};\n",
   "prism-deck/src/facets/games/tictactoe.js": "// game-tictactoe — noughts and crosses on any 3 × 3 block of keys against Prism, a small deterministic\n// opponent (easy: wins when it can, blocks half the time; normal: wins, blocks, takes the center and\n// corners, but can be forked; hard: perfect play). You are the cool crosses, Prism the warm rings; the\n// starter alternates. A win runs a beam down the line and bursts it into the Spectrum; the bottom row\n// shows the score between games. Needs three rows of keys (Galleon, MK.2, XL, + XL).\n//\n// State (plain JSON): { b: '.........' (x / o / .), start ('x' | 'o'), win (null | 'x' | 'o' | 'draw'), line, level,\n//   score: { x, o, d }, games, ai (the cell Prism took on the last press, or −1), rng }.\n\nimport { surface } from '../../scene/index.js';\nimport { rngSeed, rngNext, rngInt } from '../../scene/game.js';\nimport { clamp } from '../../scene/easing.js';\nimport { cellsOf, ageOf, beam, sweepX, burst, ringWave, cellKey, HUE } from './_d8-kit.js';\nimport { mark } from './_d8-pieces.js';\n\nconst LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];\nconst YOU = HUE.azure, PRISM = HUE.coral;\nconst SQUARE = ['top left', 'top middle', 'top right', 'middle left', 'center', 'middle right', 'bottom left', 'bottom middle', 'bottom right'];\n\nexport function winner(b) {\n  for (const L of LINES) if (b[L[0]] !== '.' && b[L[0]] === b[L[1]] && b[L[1]] === b[L[2]]) return { who: b[L[0]], line: L };\n  return b.includes('.') ? null : { who: 'draw', line: null };\n}\nconst put = (b, i, m) => b.slice(0, i) + m + b.slice(i + 1);\nconst free = (b) => [...b].map((v, i) => (v === '.' ? i : -1)).filter((i) => i >= 0);\nconst finishing = (b, m) => free(b).find((i) => winner(put(b, i, m))?.who === m);\n\n/** Perfect play: minimax score of board b with `m` to move (o maximizes). */\nfunction minimax(b, m, depth = 0) {\n  const w = winner(b);\n  if (w) return w.who === 'o' ? 10 - depth : w.who === 'x' ? depth - 10 : 0;\n  const scores = free(b).map((i) => minimax(put(b, i, m), m === 'o' ? 'x' : 'o', depth + 1));\n  return m === 'o' ? Math.max(...scores) : Math.min(...scores);\n}\n\n/** Prism's move. → [cell, rng] */\nexport function aiMove(b, level, rng) {\n  const open = free(b);\n  let x;\n  const win = finishing(b, 'o');\n  if (win !== undefined) return [win, rng];\n  const block = finishing(b, 'x');\n  if (level === 'hard') {\n    let best = open[0], bs = -Infinity;\n    for (const i of [4, 0, 2, 6, 8, 1, 3, 5, 7]) if (b[i] === '.') { const v = minimax(put(b, i, 'o'), 'x', 1); if (v > bs) { bs = v; best = i; } }\n    return [best, rng];\n  }\n  [x, rng] = rngNext(rng);\n  if (block !== undefined && (level === 'normal' || x < 0.5)) return [block, rng];\n  [x, rng] = rngNext(rng);\n  if (level === 'easy' || x < 0.2) { let k; [k, rng] = rngInt(rng, open.length); return [open[k], rng]; }\n  if (b[4] === '.') return [4, rng];\n  const corners = [0, 2, 6, 8].filter((i) => b[i] === '.');\n  const opposite = corners.find((i) => b[8 - i] === 'x');\n  if (opposite !== undefined) return [opposite, rng];\n  if (corners.length) { let k; [k, rng] = rngInt(rng, corners.length); return [corners[k], rng]; }\n  return [open[0], rng];\n}\n\nfunction settle(s, b, ai) {\n  const w = winner(b);\n  if (!w) return { ...s, b, ai };\n  const score = { ...s.score };\n  if (w.who === 'x') score.x++; else if (w.who === 'o') score.o++; else score.d++;\n  return { ...s, b, ai, win: w.who, line: w.line, score };\n}\nfunction newGame(s) {\n  const start = s.start === 'x' ? 'o' : 'x';\n  let g = { ...s, b: '.........', start, win: null, line: null, games: s.games + 1, ai: -1 };\n  if (start === 'o') { const [i, rng] = aiMove(g.b, g.level, g.rng); g = { ...g, b: put(g.b, i, 'o'), ai: i, rng }; }\n  return g;\n}\n\nexport default {\n  id: 'game-tictactoe',\n  title: 'Tic-Tac-Toe',\n  category: 'Board',\n  description: 'Noughts and crosses on any 3 × 3 block of keys against Prism, a small opponent with three levels. A win beams down the line; the Galleon screen keeps score.',\n  tags: ['game', 'board', 'tic-tac-toe', 'noughts and crosses', 'versus', 'ai', 'interactive'],\n  surface: 'span',\n  span: { cols: 3, rows: 3 },\n  devices: ['mk2', 'xl', 'galleon', 'plusxl'],\n  animated: false,\n  fps: 12,\n  loop: 4,\n  params: {\n    level: { type: 'select', default: 'normal', options: ['easy', 'normal', 'hard'], label: 'Prism plays' },\n  },\n  game: {\n    animate: 1.4,\n    /** The scoreboard for a screen beside the board (screen-galleon-game, via the link bus). */\n    readout(s) {\n      const res = s.win === 'x' ? 'You win' : s.win === 'o' ? 'Prism wins' : s.win === 'draw' ? 'Draw' : 'Your move';\n      const played = s.games - (s.win ? 0 : 1);\n      return { title: 'Tic-Tac-Toe', cards: [\n        { title: 'You', value: s.score.x, sub: 'crosses', hue: YOU, tone: s.win === 'x' ? 'ok' : 'idle' },\n        { title: 'Prism', value: s.score.o, sub: 'rings · ' + s.level, hue: PRISM, tone: s.win === 'o' ? 'warn' : 'idle' },\n        { title: s.win ? 'Result' : 'Game ' + s.games, value: res, role: 'value', sub: s.win ? 'press a key: next game' : 'press a free key', hue: HUE.violet, tone: s.win ? (s.win === 'x' ? 'ok' : s.win === 'o' ? 'warn' : 'idle') : 'active' },\n        { title: 'Draws', value: s.score.d, sub: played + ' played', hue: HUE.citrine },\n      ] };\n    },\n    /** Non-visual play (web runtime): what is on each square, and what just happened. */\n    cell(s, k) { const c = s.b[k]; return { label: `${SQUARE[k]}, ${c === 'x' ? 'your cross' : c === 'o' ? \"Prism's ring\" : 'empty'}` }; },\n    announce(s, prev) {\n      if (prev && s.games !== prev.games) return `Game ${s.games}. ${s.ai >= 0 ? `Prism played ${SQUARE[s.ai]}. ` : ''}Your move.`;\n      const out = [];\n      if (s.ai >= 0 && (!prev || prev.b[s.ai] !== 'o')) out.push(`Prism played ${SQUARE[s.ai]}.`);\n      if (s.win) out.push(`${s.win === 'x' ? 'You win!' : s.win === 'o' ? 'Prism wins.' : 'Draw.'} You ${s.score.x}, Prism ${s.score.o}. Press a key for the next game.`);\n      else out.push('Your move.');\n      return out.join(' ');\n    },\n    init({ seed, params }) {\n      return { b: '.........', start: 'x', win: null, line: null, level: params.level, score: { x: 0, o: 0, d: 0 }, games: 1, ai: -1, rng: rngSeed(seed) };\n    },\n    reduce(s, ev) {\n      if (ev.type !== 'press' || !Number.isInteger(ev.cell) || ev.cell < 0 || ev.cell > 8) return s;\n      if (s.win) return newGame(s);\n      if (s.b[ev.cell] !== '.') return s;\n      const b = put(s.b, ev.cell, 'x');\n      if (winner(b)) return settle(s, b, -1);\n      const [i, rng] = aiMove(b, s.level, s.rng);\n      return settle({ ...s, rng }, put(b, i, 'o'), i);\n    },\n  },\n  order: 10,\n  render(ctx) {\n    const d = surface(ctx);\n    const s = ctx.game, prev = ctx.gamePrev, ev = ctx.gameEvent;\n    const age = ageOf(ctx);\n    const fresh = prev && prev.games !== s.games;\n    const evCell = ev?.type === 'press' && Number.isInteger(ev.cell) ? ev.cell : -1;\n    const ended = s.win && prev && !prev.win;\n    const t0 = s.ai >= 0 ? 0.78 : 0.3;   // the line lights once the last mark has landed\n    const L = s.line, orient = L ? (L[1] - L[0] === 1 ? 'row' : L[1] - L[0] === 3 ? 'col' : L[0] === 0 ? 'diag' : 'anti') : null;\n    for (const c of cellsOf(ctx)) {\n      const i = c.k, m = s.b[i];\n      const inLine = L?.includes(i);\n      // when each mark draws in: yours at once, Prism's a beat later (it \"thinks\")\n      let u = 1;\n      if (fresh) u = m === '.' ? 1 : clamp((age - 0.45) / 0.3);\n      else if (i === evCell && m === 'x' && prev?.b[i] === '.') u = clamp(age / 0.28);\n      else if (i === s.ai && prev?.b[i] === '.') u = clamp((age - 0.42) / 0.32);\n      const showScore = s.win && c.row === 2;\n      const lit = m !== '.' && (!s.win || inLine);\n      const tone = s.win ? (inLine ? (s.win === 'x' ? 'ok' : 'warn') : 'idle') : lit ? 'active' : 'idle';\n      const hue = m === 'x' ? YOU : m === 'o' ? PRISM : HUE.violet;\n      cellKey(d, c, (q) => {\n        q.background({ tone });\n        if (m !== '.') q.pictogram((g) => mark(g, m, u), { tone: s.win && !inLine ? 'idle' : 'active', labeled: showScore, opacity: s.win && !inLine ? 0.5 : undefined });\n        else if (!s.win) q.pictogram((g) => g.circle(24, 24, 2.2, { role: 'dim', fill: true, opacity: 0.55 }), { tone: 'idle' });\n        if (showScore) {\n          const [who, n] = c.col === 0 ? ['You', s.score.x] : c.col === 1 ? ['Draw', s.score.d] : ['Prism', s.score.o];\n          q.label(`${who} ${n}`, { color: (c.col === 0 && s.win === 'x') || (c.col === 2 && s.win === 'o') || (c.col === 1 && s.win === 'draw') ? 'ink' : 'muted' });\n        }\n        if (ended && inLine) {\n          const k = L.indexOf(i);\n          const axis = orient === 'col' ? 'y' : 'x', slant = orient === 'diag' ? -0.9 : orient === 'anti' ? 0.9 : 0.12;\n          const b = sweepX(age, { t0, dur: 0.6, pos: k, span: 3, w: axis === 'y' ? q.h : q.w });\n          if (b.on) beam(q, b.x, { axis, slant });\n          burst(q, clamp((age - t0 - 0.25 - k * 0.07) / 0.7), { rays: 12 });\n        }\n        if (ended && s.win === 'draw') ringWave(q, clamp((age - t0 - (c.col + c.row) * 0.06) / 0.6));\n      }, { hue, tone });\n    }\n    return d.svg();\n  },\n};\n",
-  "prism-deck/src/facets/icons/_icon.js": "// Icons gallery helper: one facet per glyph. A glyph module + one line here gives a\n// catalog entry that renders in any theme, every state, every key size:\n//\n//   // src/facets/icons/mic.js\n//   import { iconFacet } from './_icon.js';\n//   export default iconFacet('mic');\n//\n// States come from the glyph (press toggles / cycles them); params: label, showLabel, level.\n\nimport { getGlyph } from '../../glyphs/_registry.js';\nimport { GLYPH_CATEGORIES } from '../galleries.js';\nimport { surface } from '../../scene/surface.js';\n\nexport function iconFacet(glyphId, extra = {}) {\n  const g = getGlyph(glyphId);\n  if (!g) throw new Error(`iconFacet: unknown glyph \"${glyphId}\" (add src/glyphs/<category>/${glyphId}.js and run npm run facets:manifest)`);\n  const states = g.stateNames.length > 1 ? g.stateNames : [];\n  return {\n    id: `icon-${g.id}`,\n    title: g.title,\n    category: GLYPH_CATEGORIES[g.category] || 'Status',\n    description: extra.description || `The ${g.title.toLowerCase()} glyph${states.length ? ` (${states.join(' / ')})` : ''}: 48-unit geometry, painted by whichever deck theme is active.`.slice(0, 180),\n    tags: [...new Set(['icon', ...g.tags])],\n    surface: 'key',\n    glyph: g.id,\n    animated: true,\n    fps: g.loop ? 12 : 10,\n    loop: g.loop || 2,\n    states,\n    tones: states.length ? Object.fromEntries(states.map((s) => [s, g.states[s]])) : undefined,\n    press: states.length === 2 ? 'toggle' : states.length ? 'cycle' : 'momentary',\n    params: {\n      label: { type: 'text', default: extra.label || g.title, label: 'Label', maxLength: 14 },\n      showLabel: { type: 'bool', default: true, label: 'Show label' },\n      level: { type: 'number', default: 0.7, min: 0, max: 1, step: 0.05, label: 'Level' },\n      hue: { type: 'hue', default: g.hue ?? 269.8, min: 0, max: 360, step: 1, label: 'Hue' },\n    },\n    order: extra.order ?? 50,\n    render(ctx) {\n      const k = surface(ctx);\n      const state = ctx.stateName || g.defaultState;\n      const tone = g.states[state];\n      const labeled = !!(ctx.params.showLabel && ctx.params.label);\n      k.background({ tone });\n      k.glyph(g.id, { state, labeled, level: ctx.params.level });\n      if (labeled) k.label(ctx.params.label, { color: tone === 'off' ? 'dim' : undefined });\n      return k.svg();\n    },\n  };\n}\n",
-  "prism-deck/src/facets/icons/_more.js": "// Icons for the glyph families added in the Prism Play glyph pass (build · edit · window · game).\n// Same as iconFacet; a glyph whose category has no Icons gallery category yet (galleries.js\n// GLYPH_CATEGORIES) is filed under the nearest existing one until the gallery grows its own. They sort\n// after the original set within each category (order 60), so showcases and pickers lead with the originals.\n//\n//   // src/facets/icons/loop.js\n//   import { moreIcon } from './_more.js';\n//   export default moreIcon('loop');\nimport { iconFacet } from './_icon.js';\nimport { getGlyph } from '../../glyphs/_registry.js';\nimport { GLYPH_CATEGORIES } from '../galleries.js';\n\nconst NEAREST = { build: 'Productivity', edit: 'Productivity', window: 'System', game: 'Navigation' };\n\nexport function moreIcon(glyphId, extra = {}) {\n  const f = iconFacet(glyphId, { order: 60, ...extra });\n  const cat = getGlyph(glyphId).category;\n  return GLYPH_CATEGORIES[cat] || !NEAREST[cat] ? f : { ...f, category: NEAREST[cat] };\n}\n",
+  "prism-deck/src/facets/icons/_icon.js": "// Icons gallery helper: one facet per glyph. A glyph module + one line here gives a\n// catalog entry that renders in any theme, every state, every key size:\n//\n//   // src/facets/icons/mic.js\n//   import { iconFacet } from './_icon.js';\n//   export default iconFacet('mic');\n//\n// States come from the glyph (press toggles / cycles them); params: label, showLabel, level.\n\nimport { getGlyph } from '../../glyphs/_registry.js';\nimport { GLYPH_CATEGORIES } from '../galleries.js';\nimport { surface } from '../../scene/surface.js';\n\nexport function iconFacet(glyphId, extra = {}) {\n  const g = getGlyph(glyphId);\n  if (!g) throw new Error(`iconFacet: unknown glyph \"${glyphId}\" (add src/glyphs/<category>/${glyphId}.js and run npm run facets:manifest)`);\n  const states = g.stateNames.length > 1 ? g.stateNames : [];\n  return {\n    id: `icon-${g.id}`,\n    title: g.title,\n    category: GLYPH_CATEGORIES[g.category] || 'Status',\n    description: extra.description || `The ${g.title.toLowerCase()} glyph${states.length ? ` (${states.join(' / ')})` : ''}: 48-unit geometry, painted by whichever deck theme is active.`.slice(0, 180),\n    tags: [...new Set(['icon', ...g.tags])],\n    surface: 'key',\n    glyph: g.id,\n    animated: true,\n    fps: g.loop ? 12 : 10,\n    loop: g.loop || 2,\n    states,\n    tones: states.length ? Object.fromEntries(states.map((s) => [s, g.states[s]])) : undefined,\n    press: states.length === 2 ? 'toggle' : states.length ? 'cycle' : 'momentary',\n    params: {\n      label: { type: 'text', default: extra.label || g.title, label: 'Label', maxLength: 14 },\n      showLabel: { type: 'bool', default: true, label: 'Show label' },\n      level: { type: 'number', default: 0.7, min: 0, max: 1, step: 0.05, label: 'Level' },\n      hue: { type: 'hue', default: g.hue ?? 269.8, min: 0, max: 360, step: 1, label: 'Hue' },\n    },\n    order: extra.order ?? 50,\n    ...(extra.since ? { since: extra.since } : {}),\n    render(ctx) {\n      const k = surface(ctx);\n      const state = ctx.stateName || g.defaultState;\n      const tone = g.states[state];\n      const labeled = !!(ctx.params.showLabel && ctx.params.label);\n      k.background({ tone });\n      k.glyph(g.id, { state, labeled, level: ctx.params.level });\n      if (labeled) k.label(ctx.params.label, { color: tone === 'off' ? 'dim' : undefined });\n      return k.svg();\n    },\n  };\n}\n",
+  "prism-deck/src/facets/icons/_more.js": "// Icons for the glyph families added in the Prism Play glyph pass (build · edit · window · game).\n// Same as iconFacet; a glyph whose category has no Icons gallery category yet (galleries.js\n// GLYPH_CATEGORIES) is filed under the nearest existing one until the gallery grows its own. They sort\n// after the original set within each category (order 60), so showcases and pickers lead with the originals.\n//\n//   // src/facets/icons/loop.js\n//   import { moreIcon } from './_more.js';\n//   export default moreIcon('loop');\nimport { iconFacet } from './_icon.js';\nimport { getGlyph } from '../../glyphs/_registry.js';\nimport { GLYPH_CATEGORIES } from '../galleries.js';\n\nconst NEAREST = { build: 'Productivity', edit: 'Productivity', window: 'System', game: 'Navigation' };\n\nexport function moreIcon(glyphId, extra = {}) {\n  const f = iconFacet(glyphId, { order: 60, since: '0.8.0', ...extra });\n  const cat = getGlyph(glyphId).category;\n  return GLYPH_CATEGORIES[cat] || !NEAREST[cat] ? f : { ...f, category: NEAREST[cat] };\n}\n",
   "prism-deck/src/facets/icons/address-bar.js": "import { moreIcon } from './_more.js';\nexport default moreIcon('address-bar', { label: 'Address' });\n",
   "prism-deck/src/facets/icons/alarm.js": "import { iconFacet } from './_icon.js';\n\nexport default iconFacet('alarm', { label: 'Alarm' });\n",
   "prism-deck/src/facets/icons/alert.js": "import { iconFacet } from './_icon.js';\n\nexport default iconFacet('alert');\n",

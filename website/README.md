@@ -12,14 +12,14 @@ The source for [prism.k33bz.com](https://prism.k33bz.com). Everything on the sit
 | `deck/index.html`, `deck/deck.css`, `deck/deck.js` | `/deck/` | the Stream Deck catalog: virtual devices (Galleon 100 SD, Stream Deck +, MK.2, XL, + XL, Neo, Mini) playing every deck facet live through prism-deck's browser runtime, a detail view, and the plugin / icon-pack / profile downloads |
 | `deck/game-link.html`, `deck/game-link.js`, `deck/game-link.css`, `deck/game-link/cs2-match.json` | `/deck/game-link.html` | the Game Link demo: a fictional CS2 match (Game State Integration posts) replayed through prism-deck's real normalizer onto a virtual Galleon 100 SD and Stream Deck + (or MK.2 / XL / Mini), with a photosensitivity gate, chapters and the live "what CS2 sent" panel |
 | `assets/site.css`, `assets/site.js` | | chrome shared by every page: Inter, the glass top bar with the Web · Terminal · Stream Deck switcher, Night/Day with the relight sweep, First Light, copy and toast |
-| `assets/rf/`, `assets/fonts/`, `assets/brand/`, favicons | | the Refraction design language, vendored from upstream's `design/` by `scripts/sync-refraction.mjs` (this repository has no `design/` folder yet, so these copies are the source here) |
+| `assets/rf/`, `assets/fonts/`, `assets/brand/`, favicons | | the Refraction design language, vendored from upstream's `design/` by `scripts/sync-refraction.mjs` (these copies are the source here: see Design language below) |
 | `assets/deck/` | | the deck adapter (`adapter.js`) plus a sketch runtime it falls back to if prism-deck can't load |
 | `../prism-term/src/site/tty.js` | `/tty`, `/t/…`, `/f/…` | the terminal site: ANSI pages for `curl`, each with `.txt` and `.24` variants |
 | `../prism-term/` | `/dl/prism-term.tgz` | the packed engine the live player runs through `npx` |
 
 ## Design language
 
-The site wears Refraction, Prism's design language from upstream's `feat/prism-design-language` branch (its `design/tokens.json`). Design files are vendored, never edited here; with a `design/` folder beside `website/`, this refreshes them:
+The site wears Refraction, Prism's design language from upstream's `feat/prism-design-language` branch (its `design/tokens.json`). Design files are vendored, never edited here. [`design/`](../design) is upstream's source for them, but **do not run the sync in this fork yet**: its icon set has no `aws` or `tables` icon for the fork's own galleries, so it stops with `unknown icon(s)`. Upstream uses it like this:
 
 ```sh
 node website/scripts/sync-refraction.mjs           # copy prism.css, the mark, First Light, Inter, icons, λ labels

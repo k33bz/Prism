@@ -11,7 +11,9 @@
   },
   "scripts": {
     "start": "node cli.js start",
-    "test": "node --test \"test/*.test.js\""
+    "test": "node --test \"test/*.test.js\"",
+    "sync:refraction": "node scripts/sync-refraction.mjs",
+    "sync:refraction:check": "node scripts/sync-refraction.mjs --check"
   },
   "engines": {
     "node": ">=18"

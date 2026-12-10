@@ -81,6 +81,10 @@ The Messages API accepts local MCP servers via the `mcp_servers` parameter (stdi
 
 ---
 
+## Paste-ready options
+
+Four options from upstream, all off by default: `get_effect { theme, snippet: true }` returns the facet with the tokens it reads resolved for one theme; `compose`, `compose_with_template` and `export_collection` take `wrapper: true` to add the `.prism-snippet` stage and border-box reset; `get_theme_palette { theme: "prism-dark", includeRefraction: true }` also returns the `--rf-*` layer on its own.
+
 ## Choosing and applying components
 
 The `initialize` response carries the same guide as server instructions (with the live counts), so an agent that reads nothing else still knows the path.
@@ -122,7 +126,7 @@ A theme is a `:root` token swap over identical HTML and CSS. `get_theme_palette 
 
 ---
 
-## Tools (54)
+## Tools (78)
 
 ### Discovery & search (12)
 | Tool | Purpose |
@@ -232,6 +236,54 @@ Prism's terminal facets: everything [`prism-term`](../prism-term) draws in a ter
 
 **Record shape (schema 2).** Module code lives once, in the catalog's top-level `sources` map (`{ "prism-term/src/facets/…/x.js": "<ES module source>" }`), together with the `"_"` gallery helpers those modules import; a facet record points at its code through `module`, and several facets can share one module (for example the spinners in `loaders/originals.js`). The server resolves each facet's `source` as `sources[module]`, falling back to the per-facet `source` of a schema-1 catalog so older islands still load, and keeps the strings shared rather than copied per facet. `get_terminal_facet` returns that `source` plus `helpers`: each `"_"` helper in the facet's `imports` (resolved relative to `module`) that is present in `sources`, followed by any helpers those re-export. List and search results never carry code.
 
+### Prism Deck — catalog (7)
+Prism Deck facets for **every** Stream Deck model and the Corsair Galleon 100 SD: keys, spans of keys (the physical gaps included, so art reads continuously behind the bezel), dial segments and touch-strip panoramas, the Galleon 720×384 screen and the Neo info bar, and whole-deck looks — glyphs × deck themes, each with named states, a press rule and tunable params.
+| Tool | Purpose |
+|------|---------|
+| `deck_list_galleries` | Galleries (themes, icons, motion, spans, dials, screens, apps) with categories and live counts, catalog totals (facets, themes, glyphs, devices by surface) and where it was loaded from. Start here. |
+| `deck_list_facets` | Filter by `gallery`, `category`, `surface` (key · span · strip · screen · deck), `tag`/`tags`, `device` fit (prism-deck id or DESIGN name like `galleon-100-sd`), `animated`, live `data` input, `press` rule + pagination. |
+| `deck_search_facets` | Ranked text search (*"volume dial"*, *"galleon dashboard"*, *"press ripple"*) with the same filters. |
+| `deck_get_facet` | Full record: params (type, default, min/max/step, options), states with tones, press rule, data inputs, render targets, the devices it fits, usage; `includePreview` / `includeSource` add the static preview SVG / module source. |
+| `deck_list_themes` | The deck themes (Prism, Mono, Phosphor, Neon, Ember, Aurora, Chrome, Paper, Porcelain, Pixel, Blueprint …) with Night/Day modes; `includePalette` adds each mode's palette from the engine. |
+| `deck_list_glyphs` | The 56 glyphs (icon id, category, tags, states, `icon-<id>` facet), searchable. |
+| `deck_list_devices` | Every model (30 renderable, 31 with the hidden April-Fools "+ Lever"): SDK DeviceType, profile model, grid, native key px, dials (count, press, touch, rotate, Galleon layers), strip and screen geometry, aliases incl. DESIGN names. |
+
+### Prism Deck — render, layouts, export (9)
+| Tool | Purpose |
+|------|---------|
+| `deck_render` | Render with the prism-deck engine → **PNG as an MCP `image` block** (default) and/or SVG. One facet for a device + theme + state + params + time + press/value (sliced per key / segment / widget with `slices`), or a **layout page composited onto the device panel** (keys, spans, strip segments, Galleon screen widgets, Neo info bar) — or one key / dial of it. |
+| `deck_layout_create` | New stored layout (`prism-deck-layout/0.1`) for a device: `blank`, `sample` (Prism's layouts for Galleon 100 SD, Stream Deck +, MK.2, XL, Mini, Neo) or an imported document. Returns `layoutId`, revision, validation. |
+| `deck_layout_get` / `deck_layout_list` / `deck_layout_delete` | Read (optionally one page), list, delete stored layouts. |
+| `deck_layout_update` | Batch of 1–200 ops, all or nothing, revisioned (`baseRevision` → `revision_conflict`): `set_key` / `clear_key` / `move_key`, `place_span` (multi-key art), **`set_dial` with `feedback` (what the knob shows), `press` (what a push / strip tap does) and `rotate {step, value}`**, `place_screen` (Galleon screen on all 4 widgets, strip panorama, Neo info bar), pages, theme, name, `retarget {device}`. Invalid results are not saved (unless `allowInvalid`). |
+| `deck_layout_validate` | The checks the plugin applies live, offline: grid, dial count, Galleon layers 0–1, the MCP Deck has no dials, facets/glyphs/themes exist and fit their slot, params, titles, images, 200×100 dial layouts, behavior safety; spans/screens complete. `live: true` also rejects export-only behaviors. Returns `errors`, `warnings`, `review`, `stats`. |
+| `deck_export_profile` | `.streamDeckProfile` (FormatVersion 1, via `prism-deck/src/export/profile.js`) for the layout's device — Prism Facet actions (`com.k33bz.prism`) with facet, theme, params, state, value and span group — written **only to the absolute `outPath` the caller gives**. What a profile can't carry (title/image looks, Prism page/toggle behaviors, native actions) is listed in `skipped` / `review`. |
+| `deck_export_iconpack` | `.streamDeckIconPack` for one deck theme (via `prism-deck/src/export/iconpack.js`): glyphs × states × Night/Day at 144×144, GIF idle loops + PNG twins, preview sheets — written only to `outPath`. |
+
+**Behaviors (what a press does).** `none` · `prism.toggle` · `prism.page {page}` · `prism.app {app: clock | timer | stopwatch | counter | sysmon | spectrum | waveform}` are safe and can go live. `native {uuid, settings}` (hotkeys, apps, URLs, other plugins' actions) is **export-only**: never sent live, always listed for the user's review. `streamdeck://` links are refused everywhere. On a dial, **rotate** changes the facet's value by its `step` param per tick (×5 while pressed), **press** (and a tap on the + touch strip) runs the behavior and advances the facet state, a long touch resets the value; holding a Galleon dial ~3 s switches its layer.
+
+**Exports never install.** The server writes files only where it is told (absolute paths; never into the Stream Deck app's folders or a `.sdPlugin` folder; existing files only with `overwrite: true`) and never imports, installs or restarts anything: the user double-clicks the file.
+
+### Prism Deck — live (8)
+Change what **Prism's own** keys, dials and screens show on the user's physical devices, through the Prism Deck plugin's local control channel (API v1; `prism-deck/src/plugin/control.js`, spec `aaa-prism-ds/elgato-mcp/DESIGN.md` §6.3).
+| Tool | Purpose |
+|------|---------|
+| `deck_live_status` | Reachable? AI editing on? Paired? Pending prompt? Connected devices (id, SDK type, model, grid, dials, layers, virtual, where Prism keys/dials are) and limits. Never errors: `reachable: false` with the reason when the channel is off. |
+| `deck_live_pair` | Start pairing (the deck shows **ALLOW AI?** and a 4-digit code on a Prism key) or poll it (`pending` · `approved` · `denied` · `expired`). |
+| `deck_live_set_key` / `deck_live_set_dial` | One key (look: facet or glyph + params, state, title, theme, accent, image; safe behavior) / one knob (feedback, press, rotate; Galleon layer 0–1). `clear`, `dryRun`. |
+| `deck_live_batch` | Up to 64 key/dial changes atomically. |
+| `deck_live_apply_layout` | Replace a device's live Prism surface with one page of a stored or inline layout (DESIGN device names and prism-deck ids both work); `dryRun` returns the diff first. Destructive (annotated). |
+| `deck_live_snapshot` | What Prism shows now on a device (`render` adds each key's SVG). |
+| `deck_live_undo` | Undo the last N live changes (history 50). |
+
+**Consent and safety (enforced by the plugin; the server only follows them).**
+1. **Off by default.** The channel exists only while the user has switched **Allow AI editing** on in the plugin (Stream Deck app → a Prism Facet key → property inspector → Plugin settings). Only then does the plugin write the per-user discovery file `control.json` — `%APPDATA%\Prism\deck\control.json` (Windows), `~/Library/Application Support/Prism/deck/control.json` (macOS), `$XDG_STATE_HOME/prism/deck/control.json` (Linux), or `$PRISM_DECK_CONTROL` / `--deck-control`. **No file ⇒ the tools report `unreachable`** and point the AI at the export path; the server never tries to switch anything on.
+2. **Loopback + token.** The client re-reads `control.json` on every call (port and 256-bit token rotate on each plugin start), connects to `127.0.0.1` only, sends the exact `Host` the plugin expects, never an `Origin`, JSON bodies ≤ 2 MB. The token is never logged, echoed or returned.
+3. **A physical key press pairs.** The approval key lights on a physical deck; the MCP Deck, Virtual Stream Deck and Mobile can't approve (`no_physical_key`, HTTP 409). Pairing requests are rate limited (`rate_limited`, 429). Nothing over the API can approve a pairing.
+4. **Limits.** 10 updates/s per key, 30/s per device, one full apply/s per device, 50 requests/s; `rate_limited` carries `retryAfterMs`. Prism facets animate on the device — never animate by calling tools in a loop.
+5. **Undo and audit.** Every live write is undoable (50 steps) and audited by the plugin (`audit.jsonl` next to `control.json`, without tokens or images). Switching AI editing off removes every live edit.
+
+Errors are structured (`isError: true`, `{ error, code, data: { hint } }`): `unreachable`, `ai_editing_off`, `not_paired`, `no_physical_key`, `rate_limited`, `unauthorized`, `requires_export`, `forbidden_behavior`, `invalid_ops`, `invalid_layout`, `device_mismatch`, `unknown_device`, `nothing_to_undo`.
+
 ### Prism Control Smart Deck — preferences (9)
 Tell **Prism Control's Smart Deck** (the one profile whose Smart Keys and Smart Dials Prism draws from what is on screen) what the user likes, in plain terms: "big icons", "camera on the left dial", "never show titles on stream", "keep Undo on that key in VS Code". Through Prism Control's `smart` named pipe (API v1; `prism-control/src/PrismControl.Smart/Control/`, client `utils/smart-pipe-client.js`).
 | Tool | Purpose |
@@ -256,6 +308,33 @@ Tell **Prism Control's Smart Deck** (the one profile whose Smart Keys and Smart 
 Errors: `unreachable`, `ai_off`, `not_paired`, `no_physical_key`, `rate_limited`, `unknown_pack`, `unknown_item`, `unknown_context`, `not_in_context`, `unknown_device`, `invalid_slot`, `nothing_pinned`, `not_allowed`, `invalid_chord`, `invalid_override`, `safe_mode`, `changed_since`, `nothing_to_undo`.
 
 Full parameter schemas are returned by `tools/list` (the smart tools also carry MCP `annotations`: read-only, destructive, idempotent). Per-tool example calls live in [`examples/`](./examples).
+
+---
+
+## Coexisting with Elgato's Stream Deck MCP
+
+Stream Deck 7.4+ ships an "MCP Deck" and Elgato publishes [`@elgato/mcp-server`](https://github.com/elgatosf/elgato-mcp-server) (tools named `streamdeck__*`, plus `bridge_status`). The two servers do different jobs and never collide (Prism uses `deck_*` / `deck_live_*`):
+
+| User says | Use |
+|---|---|
+| "Make my Galleon look like Prism Night with a spectrum on dial 1" | `deck_layout_*` → `deck_render` → `deck_live_apply_layout` (or `deck_export_profile`) |
+| "Design an icon pack / a profile I can share" | `deck_export_iconpack` / `deck_export_profile` |
+| "Start my stream" / "mute Discord" (an action the user already has) | Elgato: `streamdeck__get_executable_actions` → **confirm with the user** → `streamdeck__execute_action` |
+| "Add a key that opens OBS" | a `native` behavior in a layout → `deck_export_profile` → the user reviews and imports. Never live. |
+| "What can you control?" | `deck_live_status` + `bridge_status` + `streamdeck__get_executable_actions` |
+
+The server's `instructions` tell the AI the same: Elgato's MCP only presses the actions the user curated on its **MCP Actions** profile, so use it for those and **always ask first** when an action looks like keystrokes, launching apps, messages, streaming or purchases; never imitate those actions with Prism tools. Prism never connects to the Stream Deck app, its WebSocket ports or Elgato's named pipe, and never proxies Elgato's tools.
+
+Host config with both servers, versions pinned:
+
+```json
+{ "mcpServers": {
+  "prism":  { "command": "node", "args": ["C:/path/to/Prism/prism-mcp-server/cli.js", "start", "--catalog", "C:/path/to/Prism/Prism.html"] },
+  "elgato": { "command": "npx",  "args": ["-y", "@elgato/mcp-server@0.1.8"] }
+} }
+```
+
+> **Security note (Elgato's server).** Prefer Elgato's server in **stdio** mode, as above. Its **`--http` mode listens on all network interfaces with no authentication** (its CORS check only stops browsers — curl, scripts and other machines on the LAN can call it), and **`--ngrok` publishes that unauthenticated endpoint to the internet**. If you need HTTP (e.g. NVIDIA G-Assist), use it only on a trusted network with the firewall blocking inbound `node.exe`. Pin a version (`@0.1.8`) instead of `@latest`, and keep the MCP Actions profile limited to actions you would let a stranger press — any process running as you can drive Elgato's pipe. Prism's own control channel is loopback-only, token-protected, paired by a physical key press and has no tunnel option.
 
 ---
 
@@ -311,7 +390,7 @@ prism-mcp-server/
 node --test          # or: npm test
 ```
 
-253 tests cover every tool (incl. the 9 Smart Deck tools over a fake Prism Control pipe, the advanced-search & variant-matrix tools, the 5 terminal-catalog tools, `recommend_effects` and intent reading, the `themeSensitive` facet, the closed vocabularies, `compose` with fixed, Auto and custom palettes, standalone documents and the backdrop template, the `apply` guide, the 6 Collections tools + `export_collection` formats, the 3 AWS icon tools against a fixture sprite and the real one, the AWS diagram tools against the real kit and gallery specs (the security and IPv6 families, tables, flows, IPv6 packets, two-line notes, the gallery index), and the 2 theme tools against the real engine, top bar pairs included), the CSS/compose/validate utilities, the canonical theme token maps, the `CollectionStore`, the `TerminalCatalogStore` (island vs. JSON fallback, malformed or missing sources, hot reload, schema 1 per-facet source vs. schema 2 shared `sources` with helper resolution), the JSON-RPC protocol layer and the server instructions, and loading the real `Prism.html` islands and the real `prism-term` catalog (run commands for this site). The PNG export test skips when no Chrome or Edge can draw.
+286 tests cover every tool (incl. the 24 Prism Deck tools against a fixture catalog and a fake plugin channel, the 9 Smart Deck tools over a fake Prism Control pipe, the advanced-search & variant-matrix tools, the 5 terminal-catalog tools, `recommend_effects` and intent reading, the `themeSensitive` facet, the closed vocabularies, `compose` with fixed, Auto and custom palettes, standalone documents and the backdrop template, the `apply` guide, the 6 Collections tools + `export_collection` formats, the 3 AWS icon tools against a fixture sprite and the real one, the AWS diagram tools against the real kit and gallery specs (the security and IPv6 families, tables, flows, IPv6 packets, two-line notes, the gallery index), and the 2 theme tools against the real engine, top bar pairs included), the CSS/compose/validate utilities, the canonical theme token maps, the `CollectionStore`, the `TerminalCatalogStore` (island vs. JSON fallback, malformed or missing sources, hot reload, schema 1 per-facet source vs. schema 2 shared `sources` with helper resolution), the JSON-RPC protocol layer and the server instructions, and loading the real `Prism.html` islands and the real `prism-term` catalog (run commands for this site). The PNG export test skips when no Chrome or Edge can draw.
 
 ---
 

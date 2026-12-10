@@ -9,13 +9,16 @@ import { lightEffect } from '../utils/catalog.js';
 import { loadKit, buildDiagram, lintDiagram, diagramSpecs, findDiagramSpec, suggestDiagrams } from '../utils/diagrams.js';
 import { compose, composeWithTemplate, availableTemplates } from '../utils/compose.js';
 import { validateFacet, validateComposition } from '../utils/validate.js';
-import { THEMES, THEME_IDS, TOKEN_META, BASE_TOKENS, SHELL_CHROME, TOKEN_DOCS, getTheme, baseTokensFor, usesTokens, themeRootCss, isThemeSensitive, themeIdList, themesSummary, designSystems, themePair } from '../utils/themes.js';
+import { DEFAULT_THEME_ID, REFRACTION_VERSION, refractionTokens, THEMES, THEME_IDS, TOKEN_META, BASE_TOKENS, SHELL_CHROME, TOKEN_DOCS, getTheme, baseTokensFor, usesTokens, themeRootCss, isThemeSensitive, themeIdList, themesSummary, designSystems, themePair } from '../utils/themes.js';
 import { ApplyError, resolvePalette, themeCss, tokenBlockCss, rootAttributes, autoModeScript, buildDocument, applySteps, effectGuide } from '../utils/apply.js';
 import { readIntent } from '../utils/recommend.js';
 import { loadEngine } from '../utils/theme-engine.js';
 import { CollectionError, toExportSchema } from '../utils/collections.js';
 import { ICON_KINDS, RESOLVE_FROM, RESOLVE_PREFER, searchIcons, suggestIcons, resolveIcon, colorwayPair, iconSvg, iconSymbol, iconResolver } from '../utils/icons.js';
 import { terminalTools } from './terminal.js';
+import { deckTools } from './deck.js';
+import { deckLiveTools } from './deck-live.js';
+import { snippetize, helperRules, SNIPPET_CLASS, SNIPPET_WRAPPER_CSS } from '../utils/snippet.js';
 import { smartTools } from './smart.js';
 
 export class ToolError extends Error {
@@ -106,6 +109,22 @@ const strArr = { type: 'array', items: { type: 'string' } };
 function nonNegInt(x, fallback = 0) {
   const n = Math.trunc(Number(x));
   return Number.isFinite(n) && n > 0 ? n : fallback;
+}
+
+/** `wrapper: true` on the compose tools: upstream's .prism-snippet stage and border-box reset. */
+function wrapBundle(res) {
+  res.html = `<div class="${SNIPPET_CLASS}">\n${String(res.html).trim()}\n</div>`;
+  res.css = [SNIPPET_WRAPPER_CSS, res.css].filter(Boolean).join('\n');
+  return res;
+}
+
+/** get_effect { theme, snippet }: the tokens the facet reads, resolved for one theme, ready to paste. */
+function pasteReady(effect, store, themeId) {
+  const helpers = store.tokens() ? helperRules(store.tokens().css, effect.html) : '';
+  return snippetize({
+    html: effect.html, css: [helpers, effect.css].filter(Boolean).join('\n'), theme: themeId,
+    galleryTokens: store.galleryTokens(effect.gallery), name: effect.name || effect.id,
+  });
 }
 
 function paginate(items, limit, offset) {
@@ -363,6 +382,7 @@ function bundleOut(res, palette, { document: doc = false, title = 'Prism' } = {}
 // Shared compose schema fragments: the theme a bundle carries and the standalone page.
 const THEME_ARG = { type: 'string', description: `Token block to prepend: a theme id (${THEME_IDS.slice(0, 4).join(', ')}..., one mode), a design system id (${designSystems().map((d) => d.ds).join(', ')}: Auto, dark with light under prefers-color-scheme, as a first visit to the app), or "none". Default "cloudscape" (Auto).` };
 const TOKENS_ARG = { type: 'object', description: 'A custom palette instead of a shipped one: the { dark, light } pair derive_theme returns (Auto when both are given), or a flat { "--accent": "#..." } map layered over the tokens of the theme for its mode (inferred from --bg).' };
+const WRAPPER_ARG = { type: 'boolean', default: false, description: 'Also wrap the markup in .prism-snippet (font, ink color, stage layout, border-box reset), as upstream Prism copies it.' };
 const DOCUMENT_ARG = { type: 'boolean', default: false, description: 'Also return document: a complete standalone HTML page (token block, root attributes, markup, initializer scripts) ready to save or screenshot.' };
 
 /** Count how many effects carry each value of a facet dimension. */
@@ -669,6 +689,8 @@ export function buildTools() {
           id: { type: 'string', description: 'The effect id (e.g. "charts-big-metric-count-up")' },
           includeCss: { type: 'boolean', default: true },
           includeHtml: { type: 'boolean', default: true },
+          theme: { type: 'string', enum: THEME_IDS, description: 'Also return tokensCss and wrapperCss resolved for this theme' },
+          snippet: { type: 'boolean', default: false, description: 'Also return the paste-ready snippet string (<style> + wrapped markup) for `theme`' },
         },
         required: ['id'],
         additionalProperties: false,
@@ -676,6 +698,14 @@ export function buildTools() {
       handler: (a, { store }) => {
         const e = effectOr404(store, a.id);
         const out = { ...e, apply: effectGuide(e, store) };
+        if (a.theme !== undefined || a.snippet === true) {
+          const theme = a.theme || DEFAULT_THEME_ID;
+          if (!getTheme(theme)) throw new ToolError(`No theme "${theme}"`, { code: 'not_found', data: { themes: THEME_IDS } });
+          const res = pasteReady(e, store, theme);
+          Object.assign(out, { theme, tokensCss: res.tokens.block, wrapperCss: SNIPPET_WRAPPER_CSS });
+          if (res.tokens.unresolved.length) out.unresolvedVars = res.tokens.unresolved;
+          if (a.snippet === true) out.snippet = res.snippet;
+        }
         if (a.includeCss === false) delete out.css;
         if (a.includeHtml === false) delete out.html;
         return out;
@@ -709,6 +739,7 @@ export function buildTools() {
         type: 'object',
         properties: {
           theme: { type: 'string', enum: THEME_IDS, description: 'A theme id. Omit to return all themes.' },
+          includeRefraction: { type: 'boolean', default: false, description: 'Prism themes: also return the --rf-* Refraction layer on its own as `refraction` (`tokens` and `css` already carry it).' },
         },
         additionalProperties: false,
       },
@@ -717,6 +748,11 @@ export function buildTools() {
           id: t.id, ds: t.ds, name: t.name, mode: t.mode, builtin: t.builtin,
           tokens: t.tokens, overrides: t.overrides,
           overrideCount: Object.keys(t.overrides).length,
+          ...(Object.keys(refractionTokens(t.id)).length ? {
+            refractionVersion: REFRACTION_VERSION,
+            refractionTokenCount: Object.keys(refractionTokens(t.id)).length,
+            ...(a.includeRefraction === true ? { refraction: refractionTokens(t.id) } : {}),
+          } : {}),
           css: themeRootCss(t.id),
         });
         if (a.theme) {
@@ -1137,6 +1173,7 @@ export function buildTools() {
           theme: THEME_ARG,
           tokens: TOKENS_ARG,
           includeTokens: { type: 'boolean', default: true, description: 'Prepend the theme token block and the .c-* classes (false: the page supplies its own tokens).' },
+          wrapper: WRAPPER_ARG,
           document: DOCUMENT_ARG,
           title: { type: 'string', description: 'Title of the standalone document.' },
           wrap: {
@@ -1157,6 +1194,7 @@ export function buildTools() {
         const palette = paletteOf(a);
         const res = compose(a.ids, store, { includeTokens: a.includeTokens, palette, wrap: a.wrap, separator: a.separator });
         if (!res.ok) throw new ToolError('Composition failed', { code: 'compose_failed', data: { errors: res.errors, missing: res.missing } });
+        if (a.wrapper === true) wrapBundle(res);
         return bundleOut(res, a.includeTokens === false ? null : palette, { document: a.document === true, title: a.title });
       },
     },
@@ -1171,6 +1209,7 @@ export function buildTools() {
           theme: THEME_ARG,
           tokens: TOKENS_ARG,
           includeTokens: { type: 'boolean', default: true },
+          wrapper: WRAPPER_ARG,
           document: DOCUMENT_ARG,
           title: { type: 'string', description: 'Title of the standalone document.' },
         },
@@ -1182,6 +1221,7 @@ export function buildTools() {
         const palette = paletteOf(a);
         const res = composeWithTemplate(a.ids, store, a.template || 'stack', { includeTokens: a.includeTokens, palette });
         if (!res.ok) throw new ToolError('Composition failed', { code: 'compose_failed', data: { errors: res.errors, missing: res.missing } });
+        if (a.wrapper === true) wrapBundle(res);
         return bundleOut(res, a.includeTokens === false ? null : palette, { document: a.document === true, title: a.title });
       },
     },
@@ -1323,6 +1363,7 @@ export function buildTools() {
           theme: THEME_ARG,
           tokens: TOKENS_ARG,
           includeTokens: { type: 'boolean', default: true },
+          wrapper: WRAPPER_ARG,
         },
         additionalProperties: false,
       },
@@ -1347,6 +1388,7 @@ export function buildTools() {
           if (!sourceCollection) throw new ToolError('format="schema" requires a saved collectionId', { code: 'invalid_argument' });
           // totalSize = byte length of the composed CSS+HTML, a useful UI hint.
           const composed = compose(ids, store, { includeTokens: a.includeTokens, palette: a.includeTokens === false ? null : paletteOf(a) });
+          if (composed.ok && a.wrapper === true) wrapBundle(composed);
           const totalSize = composed.ok ? Buffer.byteLength((composed.css || '') + (composed.html || '')) : null;
           return toExportSchema(sourceCollection, { totalSize });
         }
@@ -1355,6 +1397,7 @@ export function buildTools() {
         const palette = a.includeTokens === false ? null : paletteOf(a);
         const res = compose(ids, store, { includeTokens: a.includeTokens, palette });
         if (!res.ok) throw new ToolError('Export failed', { code: 'export_failed', data: { errors: res.errors, missing: res.missing } });
+        if (a.wrapper === true) wrapBundle(res);
         const bundle = {
           title, effects: res.effects, css: res.css, html: res.html, initializers: res.initializers, scripts: res.scripts, metrics: res.metrics,
           theme: palette ? { id: palette.id, ds: palette.ds, name: palette.name, mode: palette.mode } : null, rootAttributes: rootAttributes(palette),
@@ -1779,6 +1822,12 @@ export function buildTools() {
 
     // ============================== TERMINAL CATALOG (5) ==============================
     ...terminalTools({ ToolError, paginate }),
+
+    // ============================== PRISM DECK: catalog, render, layouts, export (16) ==============================
+    ...deckTools({ ToolError, paginate }),
+
+    // ============================== PRISM DECK: live editing via the plugin (8) ==============================
+    ...deckLiveTools({ ToolError }),
 
     // ============================== PRISM CONTROL SMART DECK: preferences via the "smart" pipe (9) ==============================
     ...smartTools({ ToolError }),

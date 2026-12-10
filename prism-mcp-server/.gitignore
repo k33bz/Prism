@@ -4,3 +4,7 @@ collections.json.tmp
 
 # Node
 node_modules/
+
+# Stored Prism Deck layout documents
+deck-layouts.json
+deck-layouts.json.tmp

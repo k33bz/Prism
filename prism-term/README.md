@@ -4,7 +4,7 @@
 
 **Prism, in the terminal.** The terminal catalog — hundreds of animated facets you can browse with `curl` and play live — and the zero-dependency engine that draws them.
 
-![Terminal facets](https://img.shields.io/badge/terminal%20facets-435-ff5fa2) ![Galleries](https://img.shields.io/badge/galleries-17-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Node](https://img.shields.io/badge/node-%E2%89%A518-3fb950) ![Themes](https://img.shields.io/badge/Prism%20themes-24-c879ff)
+![Terminal facets](https://img.shields.io/badge/terminal%20facets-691-ff5fa2) ![Galleries](https://img.shields.io/badge/galleries-17-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Node](https://img.shields.io/badge/node-%E2%89%A518-3fb950) ![Themes](https://img.shields.io/badge/Prism%20themes-24-c879ff)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 prism-term is the terminal surface of [Prism](../README.md), next to the web catalog and the Stream Deck. It is two things in one package:
 
-- **The terminal catalog.** **435 facets** in **17 galleries** — spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects — sorted into galleries and categories exactly like [`Prism.html`](../Prism.html)'s web catalog. Every facet is a small ES module in [`src/facets/`](./src/facets), reads at 80×24, and adapts to the terminal it lands in: truecolor down to mono, braille and blocks down to 7-bit ASCII.
+- **The terminal catalog.** **691 facets** in **17 galleries** — spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects — sorted into galleries and categories exactly like [`Prism.html`](../Prism.html)'s web catalog. Every facet is a small ES module in [`src/facets/`](./src/facets), reads at 80×24, and adapts to the terminal it lands in: truecolor down to mono, braille and blocks down to 7-bit ASCII.
 - **The engine.** A sub-cell pixel canvas (braille, sextant, quadrant, half-block or ASCII), a flicker-free diff renderer, dashboard widgets, inline CLI feedback (spinners, progress bars, task lists), bitmap-font banners, Prism's 24 themes (Refraction's Prism Night / Prism Day by default, picked to match your terminal's background), and HTML export. Zero dependencies, Node.js 18+, and the same code runs the facets in the browser.
 
 There are four ways to see the catalog: with `curl` on the **terminal site**, live in your terminal with the **live player**, in the browser on the **terminal catalog** page, or as data in the **terminal JSON island**.
