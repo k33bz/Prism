@@ -84,6 +84,8 @@ The build is deterministic and stops on any of these:
 - `prism-deck/catalog/deck-catalog.json` or the `#prism-deck-catalog` island in `Prism.html` is stale (run `npm run catalog` in `prism-deck/`, then `node scripts/embed-island.mjs --html ../Prism.html`)
 - any built page, stylesheet or script would load something from another origin: a script, stylesheet, font, image or frame, a CSS `url()`, or a `fetch` / `sendBeacon` / `import()` / WebSocket aimed off the site. The site has no monitoring or analytics and makes no third-party requests; this check is not relaxable
 
+Every push to a branch other than `main` runs this build without publishing it (`.github/workflows/site-check.yml`), on Forgejo's runner and, through the mirror, on GitHub's x64 runner, which is the one Pages deploys from. Check both before merging: a merge to `main` publishes.
+
 For local work, `--allow-stale` turns the two staleness checks into warnings, and `--allow-incomplete` does the same for a missing terminal page and broken links. `--no-pack` skips the tarball.
 
 ## Preview locally
