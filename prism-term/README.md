@@ -176,7 +176,7 @@ prism-term spinners                                    # preview every built-in 
 prism-term dashboard                                   # PROTEUS-style live metrics + AI triage demo (needs 100×34)
 prism-term demo                                        # inline helpers tour
 prism-term caps                                        # what prism-term detected, plus glyph test patterns
-prism-term themes                                      # Prism's 24 themes
+prism-term themes                                      # Prism's 32 themes
 prism-term palettes                                    # gradient palettes
 prism-term theme                                       # Prism Night / Day schemes for 11 terminal emulators
 prism-term theme kitty -o prism-night.conf             # one scheme, written to a file (--day for Prism Day)
@@ -389,7 +389,7 @@ KPI tiles, a p50/p95/p99 chart, an animated service map, a latency histogram, sa
 
 ## Themes and palettes
 
-Themes come from Prism's theme registry — `npm run sync-themes` regenerates [`src/themes.js`](./src/themes.js) from [`prism-mcp-server/utils/themes.js`](../prism-mcp-server/utils/themes.js) and the terminal section of the Refraction design tokens (`../design/tokens.json`), so the terminal stays in step with `Prism.html`. `prism-term themes` lists all 24: **Prism Night** (`prism-dark`, the default) and **Prism Day** (`prism-light`), then Cloudscape, Primer, Material 3, Polaris, ….
+Themes come from Prism's theme registry — `npm run sync-themes` regenerates [`src/themes.js`](./src/themes.js) from [`prism-mcp-server/utils/themes.js`](../prism-mcp-server/utils/themes.js) and the terminal section of the Refraction design tokens (`../design/tokens.json`), so the terminal stays in step with `Prism.html`. `prism-term themes` lists all 24: **Prism Night** (`prism-dark`, the default) and **Prism Day** (`prism-light`), then Cloudscape, Primer, Material 3, Polaris, …. In this fork the registry defaults to Cloudscape; the terminal keeps its own default, **Prism Night** (the Prism themes are the only ones with a designed terminal scheme), lists the Prism themes first, and leaves out Liquid Glass, whose translucent panels a terminal cell cannot draw. Those three choices are set at the top of `scripts/sync-themes.mjs`.
 
 **Day or Night, automatically.** Without `--theme`, prism-term uses Prism Day on a light-background terminal: `PRISM_TERM_THEME` (a theme id, or `day` / `night` / `auto`) wins, then `COLORFGBG`, then — in interactive runs — an OSC 11 background query bounded by a 100 ms timeout (`PRISM_TERM_QUERY_MS`; `PRISM_TERM_NO_QUERY=1` turns it off). Pipes, files and CI are never probed, so output there is deterministic. A family name follows the detected mode (`--theme primer` → `primer-light` on a light terminal). See [`src/theme-detect.js`](./src/theme-detect.js).
 
