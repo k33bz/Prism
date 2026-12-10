@@ -244,9 +244,10 @@ test('ingress.json shape checks: malformed, wrong API, bad pipe name or token â†
   assert.match((await status()).reason, /unsupported shape/);
   fs.writeFileSync(file, JSON.stringify({ v: 1, pipe: `prism-control-smart-${'0'.repeat(32)}`, token: 'short' }));
   assert.match((await status()).reason, /unsupported shape/);
+  // A well-formed but stale file: nobody listens on that pipe. Written on every platform, so the shape check at the
+  // end reads a valid file off Windows too (it used to read the `token: 'short'` one there and throw).
+  fs.writeFileSync(file, JSON.stringify({ v: 1, pipe: `prism-control-smart-${crypto.randomBytes(16).toString('hex')}`, token }));
   if (IS_WIN) {
-    // A stale file: nobody listens on that pipe.
-    fs.writeFileSync(file, JSON.stringify({ v: 1, pipe: `prism-control-smart-${crypto.randomBytes(16).toString('hex')}`, token }));
     const stale = await status();
     assert.equal(stale.reachable, false);
     assert.equal(stale.code, 'unreachable');
