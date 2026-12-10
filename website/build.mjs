@@ -81,11 +81,35 @@ await writeTracked(path.join(site, 'assets', 'showcase.json'), JSON.stringify(sh
 await writeTracked(path.join(site, 'assets', 'galleries.json'), JSON.stringify(catalog.galleries, null, 2) + '\n');
 
 // ── terminal catalog (the second island) ────────────────────────────────────
-const terminal = buildCatalog();
+const builtTerminal = buildCatalog();
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// A facet's `preview.text` is ASCII art rendered here with Math.sin, pow and friends, and their last digit can
+// differ between CPU architectures and Node builds: a chaotic facet (a strange attractor) then draws a slightly
+// different picture on the x64 Pages runner than on the arm64 machine that committed the catalog. Everything else
+// in the catalog is metadata and module source, and any code change shows up in `sources`. So a catalog that
+// differs from a fresh build ONLY in preview text is current: the build names those facets and ships the
+// committed catalog, which is also what Prism.html's island holds.
+const sansPreviewText = (c) => c && { ...c, facets: (c.facets || []).map((f) => (f.preview ? { ...f, preview: { ...f.preview, text: null } } : f)) };
+const catalogDiff = (a, b) => {
+  if (!a || !b) return 'no committed catalog';
+  const out = Object.keys({ ...a, ...b }).filter((k) => k !== 'facets' && !same(a[k], b[k]));
+  const old = new Map((a.facets || []).map((f) => [f.id, f]));
+  for (const f of b.facets || []) {
+    const g = old.get(f.id);
+    if (!g) out.push(`${f.id}: not in the committed catalog`);
+    else if (!same(f, g)) out.push(`${f.id}: ${Object.keys({ ...f, ...g }).filter((k) => !same(f[k], g[k])).join(', ')}`);
+    old.delete(f.id);
+  }
+  for (const id of old.keys()) out.push(`${id}: only in the committed catalog`);
+  return `${out.length} difference(s): ${out.slice(0, 8).join('; ')}${out.length > 8 ? '; …' : ''}`;
+};
 const committedFile = path.join(term, 'catalog', 'terminal-catalog.json');
 const committed = existsSync(committedFile) ? JSON.parse(await readFile(committedFile, 'utf8')) : null;
-if (!same(committed, terminal)) fail('prism-term/catalog/terminal-catalog.json is stale — run `npm run catalog` in prism-term/', flag('--allow-stale'));
+const previewDrift = committed && !same(committed, builtTerminal) && same(sansPreviewText(committed), sansPreviewText(builtTerminal))
+  ? builtTerminal.facets.filter((f, i) => !same(f.preview, committed.facets[i].preview)).map((f) => f.id) : [];
+if (previewDrift.length) console.warn(`note: ${previewDrift.length} terminal preview(s) render differently on this machine (${process.platform} ${process.arch}, Node ${process.versions.node}) than in the committed catalog: ${previewDrift.join(', ')}. Nothing else differs, so the committed catalog is used.`);
+const terminal = previewDrift.length ? committed : builtTerminal;
+if (!same(committed, terminal)) fail(`prism-term/catalog/terminal-catalog.json is stale — run \`npm run catalog\` in prism-term/ (${catalogDiff(committed, builtTerminal)})`, flag('--allow-stale'));
 const prismHtml = await readFile(path.join(repo, 'Prism.html'), 'utf8');
 if (!same(extractIsland(prismHtml), terminal)) fail(`Prism.html's #${ISLAND_ID} island is missing or stale — run \`npm run island\` in prism-term/ (parts workflow: \`node tools/term-island-sync.mjs --write\` in aaa-prism-ds, then join)`, flag('--allow-stale'));
 
