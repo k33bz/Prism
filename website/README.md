@@ -74,7 +74,7 @@ Along the way it:
 
 The build is deterministic and stops on any of these:
 
-- `prism-term/catalog/terminal-catalog.json` is stale — run `npm run catalog` in `prism-term/`
+- `prism-term/catalog/terminal-catalog.json` is stale — run `npm run catalog` in `prism-term/`. One exception: a facet's ASCII `preview.text` is drawn with floating-point math whose last digit can differ between CPU architectures (the catalog is committed from an arm64 Mac, the Pages runner is x64). If preview text is the only difference, the build names those facets, uses the committed catalog and carries on; any other difference stops it and is listed
 - the `#prism-terminal-catalog` island in `Prism.html` is missing or stale — run `npm run island` in `prism-term/`
 - `terminal/index.html` is missing, or has no island placeholder
 - a relative link on the landing or terminal pages doesn't resolve to a built file
