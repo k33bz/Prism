@@ -103,7 +103,7 @@ test('deck_list_galleries: galleries with live counts, totals, catalog source', 
   assert.equal(r.galleries.find((g) => g.id === 'icons').liveCount, 3);
   assert.equal(r.totals.facets, DECK_FIXTURE.facets.length);
   assert.equal(r.totals.bySurface.strip, 2);
-  assert.equal(r.plugin, 'com.jeremyfhall.prism');
+  assert.equal(r.plugin, 'com.k33bz.prism');
 });
 
 test('deck_list_facets: surface / gallery / device / tag / data filters + pagination; light records', async () => {

@@ -19,7 +19,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 export const CONTROL_API = 1;
-export const PLUGIN_ID = 'com.jeremyfhall.prism';
+export const PLUGIN_ID = 'com.k33bz.prism';
 export const MAX_BODY = 2 * 1024 * 1024;
 
 export class ChannelError extends Error {

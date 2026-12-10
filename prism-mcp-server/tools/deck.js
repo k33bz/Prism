@@ -17,7 +17,7 @@ import { RenderError, renderFacet, renderLayout, svgToPng } from '../utils/deck-
 export const MCP_CONTENT = Symbol.for('prism-mcp-server.content');
 export function withContent(summary, blocks) { Object.defineProperty(summary, MCP_CONTENT, { value: blocks, enumerable: false }); return summary; }
 
-const PLUGIN_ID = 'com.jeremyfhall.prism';
+const PLUGIN_ID = 'com.k33bz.prism';
 const PALETTE_KEYS = ['bg', 'surface', 'surface2', 'line', 'ink', 'muted', 'dim', 'accent', 'accent2', 'pos', 'info', 'warn', 'neg', 'crit'];
 
 // ---------------------------------------------------------------- shared schema fragments
@@ -433,7 +433,7 @@ export function deckTools({ ToolError, paginate }) {
     // ============================== export (2) ==============================
     {
       name: 'deck_export_profile',
-      description: 'Export a Prism Deck layout as a .streamDeckProfile (Stream Deck "FormatVersion 1" ZIP, built by prism-deck/src/export/profile.js) for its device, written ONLY to outPath (an absolute directory or *.streamDeckProfile file you were given; never into the Stream Deck app or a plugin folder). Every key/dial with a facet becomes a Prism Facet action (com.jeremyfhall.prism) with its facet, theme, params, state, value and span group. Title-only/image looks, prism.page/prism.toggle behaviors and native actions are not written: they are listed in `skipped` / `review` — show those to the user. The server never installs or imports anything: tell the user to double-click the file (the Prism Deck plugin must be installed).',
+      description: 'Export a Prism Deck layout as a .streamDeckProfile (Stream Deck "FormatVersion 1" ZIP, built by prism-deck/src/export/profile.js) for its device, written ONLY to outPath (an absolute directory or *.streamDeckProfile file you were given; never into the Stream Deck app or a plugin folder). Every key/dial with a facet becomes a Prism Facet action (com.k33bz.prism) with its facet, theme, params, state, value and span group. Title-only/image looks, prism.page/prism.toggle behaviors and native actions are not written: they are listed in `skipped` / `review` — show those to the user. The server never installs or imports anything: tell the user to double-click the file (the Prism Deck plugin must be installed).',
       inputSchema: { type: 'object', properties: { layoutId: { type: 'string' }, layout: LAYOUT_DOC, outPath: { type: 'string', description: 'Absolute directory or *.streamDeckProfile path' }, name: { type: 'string', maxLength: 60, description: 'Profile name shown in the Stream Deck app (default: the layout name)' }, pages: { type: 'array', items: { type: 'string' }, description: 'Only these page ids' }, overwrite: { type: 'boolean', default: false } }, required: ['outPath'], additionalProperties: false },
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false },
       handler: guard(async (a, ctx) => {
@@ -456,7 +456,7 @@ export function deckTools({ ToolError, paginate }) {
           format: 'streamDeckProfile', ...w, layoutId, device: model.id, deviceModel: built.package.DeviceModel, profileName: name, pages: pages.map((p) => p.name),
           actions: pages.reduce((s, p) => s + p.keys.length + p.dials.length + (p.infobar ? 1 : 0), 0),
           requiredPlugins: built.package.RequiredPlugins, dropped: built.dropped, skipped, review: validation.review, problems,
-          install: 'Ask the user to double-click the file (or Stream Deck → Preferences → Profiles → Import). It needs the Prism Deck plugin (com.jeremyfhall.prism); the app offers to install it when missing.',
+          install: 'Ask the user to double-click the file (or Stream Deck → Preferences → Profiles → Import). It needs the Prism Deck plugin (com.k33bz.prism); the app offers to install it when missing.',
         };
       }),
     },

@@ -38,10 +38,10 @@ export const DECK_FIXTURE = {
   "version": "0.2.0",
   "api": "1.0",
   "repo": "https://github.com/crazy54/Prism/tree/main/prism-deck",
-  "web": "https://prism.jeremyfhall.com/deck/",
+  "web": "https://prism.k33bz.com/deck/",
   "plugin": {
-   "uuid": "com.jeremyfhall.prism",
-   "action": "com.jeremyfhall.prism.facet"
+   "uuid": "com.k33bz.prism",
+   "action": "com.k33bz.prism.facet"
   },
   "entry": {
    "render": "prism-deck/src/render.js",
@@ -657,7 +657,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Prism",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('theme-prism'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', facet: 'theme-prism', resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#theme-prism"
+    "page": "https://prism.k33bz.com/deck/#theme-prism"
    },
    "preview": {
     "device": "mini",
@@ -787,7 +787,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Microphone",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('icon-mic'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', keys: ['icon-mic'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#icon-mic"
+    "page": "https://prism.k33bz.com/deck/#icon-mic"
    },
    "preview": {
     "size": 72,
@@ -916,7 +916,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Play / Pause",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('icon-play-pause'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', keys: ['icon-play-pause'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#icon-play-pause"
+    "page": "https://prism.k33bz.com/deck/#icon-play-pause"
    },
    "preview": {
     "size": 72,
@@ -1038,7 +1038,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Clock",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('icon-clock'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', keys: ['icon-clock'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#icon-clock"
+    "page": "https://prism.k33bz.com/deck/#icon-clock"
    },
    "preview": {
     "size": 72,
@@ -1150,7 +1150,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Spectral Ripple",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('press-ripple'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', keys: ['press-ripple'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#press-ripple"
+    "page": "https://prism.k33bz.com/deck/#press-ripple"
    },
    "preview": {
     "size": 72,
@@ -1242,7 +1242,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Waveform",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('span-waveform'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', facet: 'span-waveform', resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#span-waveform"
+    "page": "https://prism.k33bz.com/deck/#span-waveform"
    },
    "preview": {
     "device": "mini",
@@ -1333,7 +1333,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Volume Dial (on a dial)",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('dial-volume'), { device: 'plus', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'plus', dials: ['dial-volume'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#dial-volume"
+    "page": "https://prism.k33bz.com/deck/#dial-volume"
    },
    "preview": {
     "device": "plus",
@@ -1401,7 +1401,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Refraction Waves (on a dial)",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('strip-refraction'), { device: 'plus', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'plus', strip: 'strip-refraction', resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#strip-refraction"
+    "page": "https://prism.k33bz.com/deck/#strip-refraction"
    },
    "preview": {
     "device": "plus",
@@ -1503,7 +1503,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Galleon Dashboard (Galleon dial widget / Neo info bar)",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('screen-galleon-dashboard'), { device: 'galleon', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'galleon', screen: 'screen-galleon-dashboard', resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#screen-galleon-dashboard"
+    "page": "https://prism.k33bz.com/deck/#screen-galleon-dashboard"
    },
    "preview": {
     "screen": "galleon",
@@ -1583,7 +1583,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → Neo Info-Bar Clock (Galleon dial widget / Neo info bar)",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('screen-neo-clock'), { device: 'neo', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'neo', screen: 'screen-neo-clock', resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#screen-neo-clock"
+    "page": "https://prism.k33bz.com/deck/#screen-neo-clock"
    },
    "preview": {
     "screen": "infobar",
@@ -1707,7 +1707,7 @@ export const DECK_FIXTURE = {
     "plugin": "Stream Deck app → Prism Deck → \"Prism Facet\" → CPU Ring",
     "code": "import { render, findFacet } from 'prism-deck';\nconst frame = render(findFacet('app-cpu-ring'), { device: 'mk2', theme: 'prism', t: 1.5 }); // { svg, keys?, segments?, … }",
     "web": "import { mountDevice } from 'prism-deck/web';\nmountDevice(el, { model: 'mk2', keys: ['app-cpu-ring'], resolve: findFacet });",
-    "page": "https://prism.jeremyfhall.com/deck/#app-cpu-ring"
+    "page": "https://prism.k33bz.com/deck/#app-cpu-ring"
    },
    "preview": {
     "size": 72,

@@ -29,6 +29,7 @@ This is [k33bz/Prism](https://github.com/k33bz/Prism), a fork of [crazy54/Prism]
 - **From upstream's `feat/prism-design-language` branch:** [prism-term](./prism-term) (the terminal engine and its catalog), [Prism Deck](./prism-deck) (the Stream Deck engine, catalog and plugin), the Terminal and Stream Deck pages in `Prism.html`, the five terminal tools in the MCP server and the redesigned [website](./website), all by Jeremy Hall. The fork points them at [prism.k33bz.com](https://prism.k33bz.com), keeps the site free of monitoring and third-party requests, and adds an **AI console** to Prism Deck: keys, spans, whole-deck moments and two profiles after the owner's own Stream Deck console for coding agents ([`prism-deck/docs/ai-console.md`](./prism-deck/docs/ai-console.md)).
 - **From upstream's `main` (October 2026):** [Prism Control](./prism-control), its Game Link for Counter-Strike 2 and 136 new glyphs in Prism Deck, the Game Link demo page, and the nine Smart Deck preference tools in the MCP server, all by Jeremy Hall. The deck plugin id stays `com.k33bz.prism` here.
 - **From upstream's `main` (November 2026):** 256 more terminal facets (435 to 691, in the same 17 galleries) and the **New** filter on the Terminal and Stream Deck pages, by Jeremy Hall.
+- **From upstream's `main` (December 2026):** the 24 Prism Deck MCP tools, the `theme` / `snippet` / `wrapper` / `includeRefraction` options on five existing tools (all off by default), the Cloudflare terminal color themes, [`design/`](./design) and [`CHANGELOG.md`](./CHANGELOG.md), by Jeremy Hall.
 
 Every facet records who introduced it (`author`: `crazy54` upstream, `k33bz` fork), so attribution travels with the catalog rather than living in this paragraph.
 
@@ -69,7 +70,7 @@ The third catalog lives on hardware: **372 Stream Deck facets** in 9 galleries (
 - **The AI console** (Apps › AI Console, plus three whole-deck moments in Spans): the thinking orb, one key per agent session, the permission prompt with Deny, Screen and hold-to-Allow keys, prompt routing, agent and job status tiles, a page key, an agent's question flowed across a row with its answers below, a work stream, confetti, an attention ripple and an outrun screensaver ([`prism-deck/docs/ai-console.md`](./prism-deck/docs/ai-console.md)).
 - **Game Link** (the Game Link gallery, plus CS2 profiles for seven devices): Counter-Strike 2 on the whole deck through Valve's Game State Integration, health on the keys, a whiteout when flashed, light for every kill. A fictional match replays in the browser at [prism.k33bz.com/deck/game-link.html](https://prism.k33bz.com/deck/game-link.html); the sources, including the bridge that reads Prism Control's data API, are described in [`prism-deck/src/apps/sources/README.md`](./prism-deck/src/apps/sources/README.md).
 
-Upstream's MCP server also has deck tools (design, layouts, exports, live edits); they are not in this fork's server yet. Its nine Smart Deck preference tools for Prism Control (`smart_*`) are.
+The MCP server has upstream's 24 deck tools (`deck_*`: browse, render, stored layouts, profile and icon-pack export, and consent-gated live edits) and its nine Smart Deck preference tools for Prism Control (`smart_*`).
 
 ---
 
@@ -85,7 +86,7 @@ Upstream's MCP server also has deck tools (design, layouts, exports, live edits)
 
 ## Install the MCP server
 
-The [Model Context Protocol](https://modelcontextprotocol.io) lets an AI agent call tools over a well-defined resource. The bundled server exposes Prism's catalogs as **54 tools** (discovery and intent-based recommendations, themed composition, facet creation, saved collections, AWS icons and diagrams, theme derivation, the terminal catalog, and Prism Control's Smart Deck preferences), so an agent can go from *"give me a pulsing KPI card with a wind background"* to **discovered, composed, deduplicated, validated HTML/CSS** in one turn.
+The [Model Context Protocol](https://modelcontextprotocol.io) lets an AI agent call tools over a well-defined resource. The bundled server exposes Prism's catalogs as **78 tools** (discovery and intent-based recommendations, themed composition, facet creation, saved collections, AWS icons and diagrams, theme derivation, the terminal catalog, and Prism Control's Smart Deck preferences), so an agent can go from *"give me a pulsing KPI card with a wind background"* to **discovered, composed, deduplicated, validated HTML/CSS** in one turn.
 
 It has **zero runtime dependencies** (pure Node.js ≥ 18) and speaks MCP JSON-RPC 2.0 over **stdio** — the transport Claude Desktop, Claude Code, and the Anthropic API use to launch a local MCP server as a subprocess.
 
@@ -106,7 +107,7 @@ There is **nothing to `npm install`** — the server has no dependencies. It run
 # Print catalog stats and exit (no server) — confirms it can read Prism.html
 node cli.js info --catalog ../Prism.html
 
-# List the 54 tools it exposes
+# List the 78 tools it exposes
 node cli.js tools
 
 # Run the server over stdio (Ctrl-C to stop). This is what a client launches.
@@ -135,7 +136,7 @@ Use **absolute paths** everywhere below — clients launch the server from their
 claude mcp add prism -- node /ABS/PATH/prism/prism-mcp-server/cli.js start --catalog /ABS/PATH/prism/Prism.html
 ```
 
-Then `claude mcp list` should show `prism`, and the 54 tools become available in your session. Remove it with `claude mcp remove prism`.
+Then `claude mcp list` should show `prism`, and the 78 tools become available in your session. Remove it with `claude mcp remove prism`.
 </details>
 
 <details>
@@ -214,7 +215,7 @@ Options:
 
 Logs go to **stderr** (stdout is reserved for the JSON-RPC channel), so they never corrupt the MCP protocol stream. Verbosity is also settable via `PRISM_MCP_LOG_LEVEL`. A `--port` flag is accepted but ignored — this build is stdio-only; add an HTTP/SSE transport by implementing one against `PrismMCPServer`.
 
-### The 54 tools
+### The 78 tools
 
 | Group | Tools |
 |---|---|
@@ -225,6 +226,9 @@ Logs go to **stderr** (stdout is reserved for the JSON-RPC channel), so they nev
 | **Content creation (3)** | `create_facet` · `update_facet` · `validate_facet` |
 | **Catalog management (3)** | `get_catalog_metadata` · `export_collection` (`bundle`/`document`/`schema`) · `get_token_reference` |
 | **AWS icons (3)** | `search_aws_icons` · `get_aws_icon` (the official AWS Architecture Icons, as standalone SVG or sprite symbols) · `resolve_aws_icon` (draw.io, Mermaid, PlantUML, Python diagrams, CloudFormation or Terraform names to an icon id) |
+| **Prism Deck: catalog (7)** | `deck_list_galleries` · `deck_list_facets` · `deck_search_facets` · `deck_get_facet` · `deck_list_themes` · `deck_list_glyphs` · `deck_list_devices` |
+| **Prism Deck: render, layouts, export (9)** | `deck_render` (PNG) · `deck_layout_create` · `deck_layout_get` · `deck_layout_list` · `deck_layout_update` · `deck_layout_validate` · `deck_layout_delete` · `deck_export_profile` · `deck_export_iconpack` |
+| **Prism Deck: live (8)** | `deck_live_status` · `deck_live_pair` · `deck_live_snapshot` · `deck_live_apply_layout` · `deck_live_set_key` · `deck_live_set_dial` · `deck_live_batch` · `deck_live_undo` (the plugin's *Allow AI editing* switch must be on) |
 | **Smart Deck (9)** | `smart_status` · `smart_pair` · `smart_get_prefs` · `smart_set_pref` · `smart_pin` · `smart_explain_slot` · `smart_list` · `smart_override` · `smart_undo` (Prism Control's Smart Deck preferences over its per-user pipe: Windows, with the plugin running and "Allow AI preferences" switched on; `reachable: false` otherwise) |
 | **Collections & favorites (6)** | `list_collections` · `get_collection` · `create_collection` · `add_to_collection` · `remove_from_collection` · `delete_collection` |
 | **Terminal catalog (5)** | `list_terminal_galleries` · `list_terminal_facets` · `search_terminal_facets` (filter by what the target terminal can draw: `maxGlyphs`, `maxColor`, a size budget) · `get_terminal_facet` (params, run commands, module source and helpers, a plain-text preview) · `get_terminal_catalog_stats`. They read the `#prism-terminal-catalog` island, else `prism-term/catalog/terminal-catalog.json`, and report `unavailable` when neither exists |
@@ -295,7 +299,7 @@ cd prism-mcp-server
 # Drive search -> get -> compose end to end against the real catalog
 node examples/quickstart.mjs ../Prism.html
 
-# Run the bundled Node-native test suite (253 tests, zero deps)
+# Run the bundled Node-native test suite (286 tests, zero deps)
 node --test test/*.test.js
 ```
 
@@ -423,14 +427,15 @@ The MCP server's `compose` / `compose_with_template` tools do all of this for yo
 ├── prism-deck/             ← the Stream Deck engine, its 372-facet catalog, plugin and profile builders, Linux driver
 ├── prism-control/          ← upstream's native Windows plugin for the Stream Deck app (C#/.NET): Smart Deck, Sight, Game Link, data API; docs/
 ├── website/                ← prism.k33bz.com: landing page, /terminal/, /deck/; `node website/build.mjs site-dist`
-├── prism-mcp-server/       ← the MCP server (zero-dependency Node, 54 tools)
+├── prism-mcp-server/       ← the MCP server (zero-dependency Node, 78 tools)
 │   ├── cli.js                 prism-mcp CLI (start / info / tools / help)
 │   ├── index.js               PrismMCPServer (JSON-RPC dispatch) + StdioTransport
-│   ├── tools/index.js         the tool definitions (tools/terminal.js: the 5 terminal tools; tools/smart.js: the 9 Smart Deck tools)
+│   ├── tools/index.js         the tool definitions (tools/terminal.js: the 5 terminal tools; tools/deck.js and deck-live.js: the 24 deck tools; tools/smart.js: the 9 Smart Deck tools)
 │   ├── utils/                 catalog store, collections, themes mirror, theme application, intent reading, AWS icons and diagrams, css/compose/validate, logger
 │   ├── examples/              per-tool example calls + Claude Desktop / Anthropic API configs
-│   ├── test/                  Node-native test suite (253 tests)
+│   ├── test/                  Node-native test suite (286 tests)
 │   └── README.md              server internals & architecture
+├── design/                 ← upstream's Refraction design language: tokens, brand, icons, fonts, generators
 ├── catalog/                ← the catalog + the maintenance pipeline
 │   ├── manifest.json          full catalog (mirror of the island)
 │   ├── index.json             slim discovery index (no html/css)

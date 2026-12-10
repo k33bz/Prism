@@ -1,5 +1,7 @@
 # Changelog
 
+> Upstream's changelog ([crazy54/Prism](https://github.com/crazy54/Prism)). This fork's own additions are listed in the README under *About this fork*; it publishes to prism.k33bz.com.
+
 All notable changes to Prism. Package versions and the design-token version are listed with each release. Token-level changes to the design language are logged separately in [`design/CHANGELOG.md`](./design/CHANGELOG.md).
 
 ## Refraction — 2026-10-15

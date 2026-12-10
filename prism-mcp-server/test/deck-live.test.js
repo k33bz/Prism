@@ -13,7 +13,7 @@ import { EventEmitter } from 'node:events';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { DeckControlClient, defaultControlPath, readControl } from '../utils/deck-control-client.js';
 import { classifyBehavior } from '../tools/deck-live.js';
-import { PrismMCPServer, INSTRUCTIONS } from '../index.js';
+import { PrismMCPServer, serverInstructions } from '../index.js';
 import { DeckCatalogStore, DECK_ISLAND_OPEN } from '../utils/deck-catalog.js';
 import { spawn } from 'node:child_process';
 import { FIXTURE } from './fixture.js';
@@ -102,13 +102,13 @@ test('control.json shape checks: malformed, wrong API, wrong plugin, stale port 
   fs.writeFileSync(file, JSON.stringify({ v: 1, port: 1234, token: 'short' }));
   assert.match((await status()).reason, /unsupported shape/);
   fs.writeFileSync(file, JSON.stringify({ v: 1, port: 1234, token: TOKEN, plugin: 'com.example.other' }));
-  assert.match((await status()).reason, /not com\.jeremyfhall\.prism/);
+  assert.match((await status()).reason, /not com\.k33bz\.prism/);
   // a port nobody listens on (a stale file from a crashed plugin)
   const srv = http.createServer();
   await new Promise((r) => srv.listen(0, '127.0.0.1', r));
   const port = srv.address().port;
   await new Promise((r) => srv.close(r));
-  fs.writeFileSync(file, JSON.stringify({ v: 1, port, token: TOKEN, plugin: 'com.jeremyfhall.prism' }));
+  fs.writeFileSync(file, JSON.stringify({ v: 1, port, token: TOKEN, plugin: 'com.k33bz.prism' }));
   const stale = await status();
   assert.equal(stale.reachable, false);
   assert.equal(stale.code, 'unreachable');
@@ -140,7 +140,7 @@ test('the client speaks the channel rules: 127.0.0.1, exact Host, Bearer token, 
   await new Promise((r) => srv.listen(0, '127.0.0.1', r));
   t.after(async () => { srv.closeAllConnections?.(); await new Promise((r) => srv.close(r)); s.cleanup(); });
   const port = srv.address().port;
-  fs.writeFileSync(s.file('control.json'), JSON.stringify({ v: 1, port, token: TOKEN, plugin: 'com.jeremyfhall.prism', version: '0.3.0' }));
+  fs.writeFileSync(s.file('control.json'), JSON.stringify({ v: 1, port, token: TOKEN, plugin: 'com.k33bz.prism', version: '0.3.0' }));
   const client = new DeckControlClient({ controlPath: s.file('control.json'), timeoutMs: 300 });
   await client.ops('dev-1', [{ op: 'clear_key', col: 0, row: 0 }], true);
   await client.snapshot('dev 1', true);
@@ -171,7 +171,7 @@ test('live flow: status → pairing by a physical key press (pairing rate limit)
   assert.ok(fs.existsSync(h.controlPath), 'the plugin wrote the discovery file');
   let st = await c.call('deck_live_status');
   assert.equal(st.reachable, true);
-  assert.equal(st.plugin, 'com.jeremyfhall.prism');
+  assert.equal(st.plugin, 'com.k33bz.prism');
   assert.equal(st.aiEditing, true);
   assert.equal(st.paired, false);
   assert.deepEqual(st.devices.map((d) => [d.id, d.type, d.model]), [['dev-galleon', 12, 'galleon'], ['dev-plus', 7, 'plus'], ['dev-mcp', 14, 'mcp']]);
@@ -336,11 +336,11 @@ test('classifyBehavior mirrors the plugin: safe kinds live, native export-only, 
 // ---------------------------------------------------------------- server level
 
 test('server: instructions carry the Elgato coexistence rules; clientInfo names the pairing prompt', async (t) => {
-  assert.match(INSTRUCTIONS, /streamdeck__get_executable_actions/);
-  assert.match(INSTRUCTIONS, /streamdeck__execute_action/);
-  assert.match(INSTRUCTIONS, /ALWAYS ask the user first/);
-  assert.match(INSTRUCTIONS, /never try to enable it/);
-  assert.match(INSTRUCTIONS, /never animate by calling tools in a loop/);
+  assert.match(serverInstructions(), /streamdeck__get_executable_actions/);
+  assert.match(serverInstructions(), /streamdeck__execute_action/);
+  assert.match(serverInstructions(), /ALWAYS ask the user first/);
+  assert.match(serverInstructions(), /never try to enable it/);
+  assert.match(serverInstructions(), /never animate by calling tools in a loop/);
   const h = await harness(t);
   if (!h) return;
   await h.on();
@@ -408,13 +408,13 @@ test('end to end over stdio: cli.js start → render a PNG → create a layout �
   const h = await harness(t);
   if (!h) return;
   const html = h.s.file('Prism.html');
-  fs.writeFileSync(html, `<!doctype html><html><head><script type="application/json" id="prism-catalog">${JSON.stringify(FIXTURE)}</script>\n${DECK_ISLAND_OPEN}${JSON.stringify(DECK_FIXTURE)}</script></head><body></body></html>`);
+  fs.writeFileSync(html, `<!doctype html><html><head><script type="application/json" id="prism-catalog">${JSON.stringify(FIXTURE).replace(/<\/script/gi, '<\\/script')}</script>\n${DECK_ISLAND_OPEN}${JSON.stringify(DECK_FIXTURE)}</script></head><body></body></html>`);
   const srv = spawnServer(['--catalog', html, '--no-watch', '--log-level', 'silent', '--deck-control', h.controlPath, '--deck-layouts', h.s.file('layouts.json')]);
   t.after(() => srv.close());
   const init = await srv.rpc('initialize', { protocolVersion: '2024-11-05', capabilities: {}, clientInfo: { name: 'e2e', version: '1' } });
   assert.match(init.result.instructions, /streamdeck__execute_action/);
   const list = await srv.rpc('tools/list', {});
-  assert.equal(list.result.tools.length, 67);
+  assert.equal(list.result.tools.length, 78);
   let r = await srv.call('deck_live_status');
   assert.equal(r.body.reachable, false, 'AI editing still off');
   r = await srv.call('deck_render', { facet: 'icon-mic', device: 'plus' });

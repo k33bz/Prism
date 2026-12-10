@@ -58,7 +58,7 @@ export function themeToken(theme, name, extra = null) {
   if (!t) return undefined;
   if (t.tokens[name] != null) return t.tokens[name];
   if (extra && extra[name] != null) return extra[name];
-  const night = getTheme(DEFAULT_THEME_ID);
+  const night = getTheme('prism-dark');
   const day = getTheme('prism-light');
   const base = t.mode === 'light' && day ? day : night;
   return refractionTokens(t.id)[name] ?? base?.tokens[name] ?? refractionTokens(base?.id)[name] ?? BASE_TOKENS[name];

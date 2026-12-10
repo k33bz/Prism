@@ -15,6 +15,9 @@
 // tokens is not part of the token map and is intentionally omitted here (this
 // mirror models `:root` tokens only).
 
+import { REFRACTION_VERSION } from './refraction-tokens.js';
+export { REFRACTION_VERSION };
+
 // The base every theme layers over: Cloudscape Dark's :root tokens. Dark is the
 // default, so its override set is empty (it IS the base) — matching the app,
 // where themeMatrix() uses THEMES['cloudscape-dark'] as the base.
@@ -195,6 +198,12 @@ export function usesTokens(effect) {
   let m;
   while ((m = re.exec(surface)) !== null) found.add(m[1]);
   return TOKEN_KEYS.filter((k) => found.has(k));
+}
+
+/** The --rf-* Refraction layer of a theme ({} for families without one). This fork keeps it inside `tokens`. */
+export function refractionTokens(themeId) {
+  const t = getTheme(themeId);
+  return t ? Object.fromEntries(Object.entries(t.tokens).filter(([k]) => k.startsWith('--rf-'))) : {};
 }
 
 /** Render an effect's :root override block for one theme (full CSS string). */
