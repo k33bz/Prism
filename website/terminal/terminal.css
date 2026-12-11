@@ -294,3 +294,11 @@ details.source pre{margin:0;max-height:420px;overflow:auto;padding:14px 16px;bor
   .t-hero .hero-note{order:6}
 }
 @media(prefers-reduced-motion:reduce){.term-title .caret{animation:none}}
+
+.glyph-import{margin-block:24px;padding:16px 20px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--card)}
+.glyph-import summary{cursor:pointer;font-weight:600}
+.glyph-editor{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2fr);gap:24px;padding-top:20px}
+.glyph-editor label{display:grid;gap:6px;margin-bottom:12px}
+.glyph-editor p{margin:12px 0;font-size:14px;color:var(--muted)}
+#glyph-preview{min-height:160px;display:grid;place-items:center;overflow:hidden}
+@media(max-width:650px){.glyph-editor{grid-template-columns:1fr}}

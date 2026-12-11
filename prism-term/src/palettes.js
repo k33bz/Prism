@@ -117,6 +117,11 @@ export const PALETTES = {
   viridis: { stops: ['#440154', '#3b528b', '#21918c', '#5ec962', '#fde725'] },
   candy: { stops: ['#ff9ad5', '#c39bff', '#8ec5ff', '#9fffe0', '#fff59a'], cyclic: true },
   gold: { stops: ['#0b0700', '#3d2600', '#8a5a00', '#d69a00', '#ffd75e', '#fff6d6'] },
+  parchment: { stops: ['#382616', '#75501b', '#b59355', '#ddc799', '#f4e8ca'] },
+  forest: { stops: ['#0b211c', '#294633', '#4c7850', '#86ae6e', '#d1e6a7'] },
+  molten: { stops: ['#25142a', '#6c2938', '#c45538', '#ffad5b', '#ffefb0'] },
+  moonlit: { stops: ['#111932', '#253955', '#326a72', '#71afa5', '#daecd0'] },
+  arcane: { stops: ['#211734', '#553368', '#915aab', '#d19ace', '#fff1e0'] },
   mono: { stops: ['#000000', '#ffffff'] },
 };
 

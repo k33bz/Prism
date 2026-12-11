@@ -310,7 +310,7 @@ function homePage(ctx, plain) {
   header(p, [], `${facets.length} FACETS · ${galleries.length} GALLERIES · ${version}`);
   beamRule(p);
   p.line({ text: 'Terminal art, widgets and TUI parts.' }, dim('  help '), cmd('/t/help'), dim(' · plain '), cmd('.txt'), dim(' · web '), cmd('/terminal/'));
-  p.blank();
+  if (p.rows.length + galleries.length + 3 <= 23) p.blank();
   // The spectral index: swatch, gallery, count, the command, its wavelength.
   const base = `curl -sL ${host(site)}/t/`;
   const cw = base.length + Math.max(...galleries.map((g) => g.id.length)) + 2;

@@ -350,6 +350,12 @@ import * as m347 from './ascii/operations.js';
 import * as m348 from './ascii/scenes.js';
 import * as m349 from './ascii/storm.js';
 import * as m350 from './ascii/waterline.js';
+import * as m351 from './fantasy/caravans.js';
+import * as m352 from './fantasy/lantern.js';
+import * as m353 from './fantasy/party.js';
+import * as m354 from './fantasy/room.js';
+import * as m355 from './fantasy/rumor.js';
+import * as m356 from './fantasy/sky.js';
 
 export const FACET_MODULES = [
   ['fx/aurora.js', m0],
@@ -703,4 +709,10 @@ export const FACET_MODULES = [
   ['ascii/scenes.js', m348],
   ['ascii/storm.js', m349],
   ['ascii/waterline.js', m350],
+  ['fantasy/caravans.js', m351],
+  ['fantasy/lantern.js', m352],
+  ['fantasy/party.js', m353],
+  ['fantasy/room.js', m354],
+  ['fantasy/rumor.js', m355],
+  ['fantasy/sky.js', m356],
 ];

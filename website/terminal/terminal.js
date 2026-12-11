@@ -741,6 +741,58 @@ function download(name, blob) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
+// User files are decoded locally. The same scene object drives the preview and the downloaded file.
+const glyphEditor = byId('glyph-art'), glyphFile = byId('glyph-file'), glyphEffect = byId('glyph-effect');
+const glyphStage = byId('glyph-preview'), glyphSave = byId('glyph-save'), glyphStatus = byId('glyph-status');
+let glyphData, glyphPlayer, glyphRequest = 0;
+function mountGlyph() {
+  glyphPlayer?.destroy(); glyphPlayer = null;
+  if (!glyphData || !glyphEditor.open) return;
+  const facet = web.glyphScene(glyphData);
+  glyphPlayer = web.mountFacet(glyphStage, facet, { cols: 80, rows: 24, theme: tileTheme, fps: 15,
+    fit: { width: Math.max(1, glyphStage.clientWidth), height: 240 }, label: facet.title });
+}
+async function readGlyphFile() {
+  const request = ++glyphRequest, file = glyphFile.files[0];
+  glyphData = null; glyphSave.disabled = true; mountGlyph();
+  if (!file) { glyphStatus.textContent = 'Choose an image or glyph-scene JSON.'; return; }
+  const json = /\.json$/i.test(file.name);
+  glyphEffect.disabled = json;
+  try {
+    let data;
+    if (json) {
+      if (file.size > 2 * 1024 * 1024) throw new Error('Glyph scene exceeds 2 MiB');
+      data = JSON.parse(await file.text());
+    } else {
+      const bitmap = await createImageBitmap(file);
+      try {
+        const scale = Math.min(1, 128 / bitmap.width, 128 / bitmap.height);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(bitmap.width * scale));
+        canvas.height = Math.max(1, Math.round(bitmap.height * scale));
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+        data = web.glyphSceneFromRgba(ctx.getImageData(0, 0, canvas.width, canvas.height), {
+          title: file.name.replace(/\.[^.]+$/, ''), effect: glyphEffect.value,
+        });
+      } finally { bitmap.close(); }
+    }
+    const facet = web.glyphScene(data);
+    if (request !== glyphRequest) return;
+    glyphData = data; mountGlyph(); glyphSave.disabled = false;
+    glyphStatus.textContent = 'Play the saved scene with prism-term play ' + facet.id + '.json';
+  } catch (error) {
+    if (request === glyphRequest) glyphStatus.textContent = 'Could not open this file. ' + error.message;
+  }
+}
+glyphFile.addEventListener('change', readGlyphFile);
+glyphEffect.addEventListener('change', readGlyphFile);
+glyphEditor.addEventListener('toggle', mountGlyph);
+new ResizeObserver(() => glyphPlayer?.set({ fit: { width: Math.max(1, glyphStage.clientWidth), height: 240 } })).observe(glyphStage);
+glyphSave.addEventListener('click', () => {
+  if (glyphData) download(web.glyphScene(glyphData).id + '.json', new Blob([JSON.stringify(glyphData)], { type: 'application/json' }));
+});
+
 document.querySelector('.d-downloads').addEventListener('click', (e) => {
   const b = e.target.closest('[data-dl]');
   const p = detail.player;
@@ -767,6 +819,7 @@ byId('d-source').addEventListener('toggle', async (e) => {
 
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
+  if (id === 'glyph-art') glyphEditor.open = true;
   if (byIdMap.has(id)) {
     if (!dialog.open) detail.fromPage = routedOnce;
     if (detail.rec?.id !== id || !dialog.open) openDetail(id);
@@ -790,6 +843,7 @@ onMode(() => {
   tileTheme = pageTheme(themes);
   defaultTheme = palettes.getTheme(tileTheme);
   paintTermBg();
+  glyphPlayer?.set({ theme: tileTheme });
   for (const m of mounted.values()) m.player?.set({ theme: tileTheme });
   hero.player?.set({ theme: tileTheme });
   if (detail.player && !detail.opts.theme) applyPlayer(true);

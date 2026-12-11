@@ -13,6 +13,7 @@ import {
   parseColorFgBg, parseOscColor, modeOfColor, detectThemeSync, canQueryBackground,
   queryBackground, detectTheme, detectedTheme, resetThemeDetection, themeForMode,
 } from '../src/theme-detect.js';
+import { GALLERIES } from '../src/facets/galleries.js';
 import { getTheme, defaultThemeId, palette, terminalScheme, THEME_IDS, DEFAULT_THEME_ID, TERMINAL_SCHEMES, SPECTRUM, PALETTE_NAMES } from '../src/palettes.js';
 import { to256, nearest256, pinned256, to16, ansi16Fg, ansi16Bg, fgParam, bgParam, toOklab, hex, NONE, ANSI16 } from '../src/color.js';
 import { FORMATS, exportTheme, schemeFor, formatId, themeFileName } from '../src/theme-export.js';
@@ -241,7 +242,7 @@ test('256 colors: Prism text (tokens, spectrum ink, gallery ink) clears 4.5:1 on
   }
   // Day's teal ink (text, λ 492 since tokens 1.3.0) would land on the too-light nearest, 30 #008787 (4.09:1 on the Day terminal).
   assert.equal(to256(hex('#007474')), 23);
-  assert.equal(TERMINAL_GALLERIES.length, 17);
+  assert.deepEqual(TERMINAL_GALLERIES.map(g => g.id), GALLERIES.map(g => g.id));
 });
 
 test('16 colors: Prism tokens use their designed ANSI slots; bg / ink are the terminal\'s own', () => {

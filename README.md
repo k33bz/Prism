@@ -8,7 +8,7 @@ Made by [crazy54](https://github.com/crazy54) (Jeremy Francis Hall) · modified 
 
 **[prism.k33bz.com](https://prism.k33bz.com)** · [open the gallery](https://prism.k33bz.com/Prism.html)
 
-A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **691 terminal facets** ([prism-term](./prism-term)) and **372 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
+A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, components, and backdrops, built to be browsed by humans *and* driven by AI agents, with two sibling catalogs: **698 terminal facets** ([prism-term](./prism-term)) and **372 Stream Deck facets** ([Prism Deck](./prism-deck)). Ships with a **zero-dependency MCP server** so Claude (Desktop, Code, or the API) can search the catalogs and compose production-ready HTML/CSS on demand.
 
 ![Effects](https://img.shields.io/badge/effects-3687-ff9900) ![Galleries](https://img.shields.io/badge/galleries-18-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Offline](https://img.shields.io/badge/offline-100%25-3fb950) ![MCP](https://img.shields.io/badge/MCP-server%20included-c879ff) ![Single file](https://img.shields.io/badge/single%20file-HTML-e0a52b)
 
@@ -20,6 +20,7 @@ A single-file gallery of **3,687** offline, self-contained CSS/SVG animations, c
 
 This is [k33bz/Prism](https://github.com/k33bz/Prism), a fork of [crazy54/Prism](https://github.com/crazy54/Prism). Upstream is the design library and the MCP server; the fork keeps both intact and adds, on top:
 
+- **Fantasy & RPG in Prism Terminal.** Explore a two-floor dungeon, inspect a party at camp, follow a rumor or trade caravan, and watch daylight turn to night. Five terminal themes and a local image-to-glyph converter accompany the seven facets. Play your own scene with `prism-term play ./my-logo.json`. See [Fantasy & RPG and glyph art](./prism-term/README.md#fantasy-scenes-and-custom-glyph-art).
 - **Two galleries:** 📋 Tables & Data Layouts (57 facets, including click-driven sorting demos and a holographic file tree) and 📐 Diagrams & Frameworks (58 facets: every fishbone variant, flow, hierarchy, comparison, timeline, network, strategy frameworks, flywheels).
 - **☁️ AWS Architecture gallery:** 87 animated reference architectures in 11 families drawn with the official AWS Architecture Icons: serverless, three-tier web applications, Active Directory (forest trusts, AD Connector, Windows and Kerberos auth for RDS, Aurora and FSx), databases, multi-Region resilience, VPC and hybrid networking, security groups and network ACLs (rule tables whose rows light as each packet is admitted or denied), IPv6 and dual stack (IPv6 packets as diamonds, two-line IPv4 and IPv6 CIDR notes, the egress-only internet gateway, NAT64), transit and segmentation (TGW route tables, Connect, Cloud WAN, Gateway Load Balancer, VPC Lattice, IPAM), service endpoints and private access, and Route 53 DNS (Resolver endpoints, Profiles, DNS Firewall, DNSSEC). They compile from plain-data specs (`catalog/aws-kit`), all 859 icons are embedded once with a searchable icon library, Copy carries the icons a diagram uses, and the MCP server can search and serve any icon.
 - **New facet families inside existing galleries:** the Elemental Base blocks and Pokémon Battle scenes in FX Store, a self-hosted-Forgejo landing kit in Animated Objects and Text Effects, presence status modifiers and a live avatar stack in Notifications.
@@ -50,7 +51,7 @@ It serves two audiences from the same source of truth:
 
 ## Prism for the terminal
 
-The second catalog is drawn in text: **691 terminal facets** in **17 galleries** (spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects), sorted into galleries and categories like the web catalog. Every facet is drawn by [`prism-term`](./prism-term), a zero-dependency Node engine that adapts to the terminal it lands in: truecolor down to mono, braille and block glyphs down to 7-bit ASCII, 80 by 24 and up.
+The second catalog is drawn in text: **698 terminal facets** in **18 galleries** (spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects), sorted into galleries and categories like the web catalog. Every facet is drawn by [`prism-term`](./prism-term), a zero-dependency Node engine that adapts to the terminal it lands in: truecolor down to mono, braille and block glyphs down to 7-bit ASCII, 80 by 24 and up.
 
 | Where | What you get | Start with |
 |---|---|---|
@@ -425,7 +426,7 @@ The MCP server's `compose` / `compose_with_template` tools do all of this for yo
 .
 ├── Prism.html              ← the whole tool: UI + all galleries + the JSON islands (web, terminal, deck)
 ├── README.md               ← you are here
-├── prism-term/             ← the terminal engine, its 691-facet catalog, CLI, curl-site builder, terminal color schemes
+├── prism-term/             ← the terminal engine, its 698-facet catalog, CLI, curl-site builder, terminal color schemes
 ├── prism-deck/             ← the Stream Deck engine, its 372-facet catalog, plugin and profile builders, Linux driver
 ├── prism-control/          ← upstream's native Windows plugin for the Stream Deck app (C#/.NET): Smart Deck, Sight, Game Link, data API; docs/
 ├── website/                ← prism.k33bz.com: landing page, /terminal/, /deck/; `node website/build.mjs site-dist`

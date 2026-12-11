@@ -31,7 +31,7 @@ const CHECK = argv.includes('--check');
 const TERM_FALLBACK = [['fx', 'FX Store'], ['objects', 'Animated Objects'], ['sim', 'Particles & Simulations'], ['retro', 'Retro & Demoscene'],
   ['text', 'Text Effects'], ['loaders', 'Spinners & Loaders'], ['progress', 'Progress & Counters'], ['charts', 'Charts & Metrics'],
   ['ai', 'AI Working'], ['status', 'Notifications & Status'], ['ops', 'Linux & Ops'], ['diagrams', 'Architecture Diagrams'],
-  ['callouts', 'Callouts & Layout'], ['input', 'Input & Menus'], ['maps', 'Maps & Geo'], ['lab', 'Animation Lab'], ['ascii', 'Pure ASCII']];
+  ['callouts', 'Callouts & Layout'], ['input', 'Input & Menus'], ['maps', 'Maps & Geo'], ['lab', 'Animation Lab'], ['ascii', 'Pure ASCII'], ['fantasy', 'Fantasy & RPG']];
 let TERM = TERM_FALLBACK;
 const termSrc = resolve(REPO, 'prism-term/src/facets/galleries.js');
 if (existsSync(termSrc)) {
@@ -167,11 +167,11 @@ function author(TERM) {
   const TERM_WEB = { status: 'notify', diagrams: 'arch' };
   const STEPS = WEB.length - 1;
   const webOf = (id) => web.find((g) => g.id === (TERM_WEB[id] || id)) || null;
-  const termOnly = TERM.filter(([id]) => !webOf(id)).map(([id]) => id);
+  const termOnly = TERM.filter(([id]) => !webOf(id) && id !== 'fantasy').map(([id]) => id);
   const halfStep = (j) => (Math.floor((j + 0.5) * STEPS / termOnly.length) + 0.5) / STEPS;
   const terminalGalleries = TERM.map(([id, label], i) => {
     const w = webOf(id);
-    const h = w ? hueAt((w.order - 1) / STEPS) : hueAt(halfStep(termOnly.indexOf(id)));
+    const h = w ? hueAt((w.order - 1) / STEPS) : hueAt(id === 'fantasy' ? 0.5 / STEPS : halfStep(termOnly.indexOf(id)));
     const p = pos(id, label, 'gallery', i + 1, h, { index: 'hue' });
     return { ...p, web: w ? w.id : null, webH: w ? w.h : null };
   });

@@ -180,7 +180,22 @@ const DEFAULT_THEME_ID = 'prism-dark';
 const TERMINAL_NAMES = { 'prism-dark': 'Prism Night', 'prism-light': 'Prism Day' };
 const opaque = (t) => KEYS.every((k) => /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i.test(String(t.tokens['--' + k])));
 const isPrism = (t) => t.ds === 'prism';
-const THEMES = [...REGISTRY.filter(isPrism), ...REGISTRY.filter((t) => !isPrism(t))]
+// Fantasy presets apply to the terminal and its web player. Shared semantic
+// colors come from Prism Day/Night, with distinct surfaces and primary inks.
+const fantasyPresets = [
+  ['parchment', 'Parchment', 'light', '#f4e8ca', '#eee0ba', '#e7d6ae', '#f7ecd5', '#a18d66', '#352619', '#61513e', '#705e46', '#75501b', '#71394c'],
+  ['forest', 'Forest', 'dark', '#0b211c', '#132b22', '#19362a', '#163128', '#395743', '#e0edcd', '#b3c9a1', '#96b38b', '#acde86', '#74ccb4'],
+  ['molten', 'Molten', 'dark', '#221419', '#321d22', '#41262b', '#382027', '#66414a', '#f8e7d8', '#d6b9a6', '#bb9f94', '#ffa56c', '#f2d184'],
+  ['arcane', 'Arcane', 'dark', '#1b172c', '#29213c', '#34294c', '#2d2443', '#514567', '#f2e8fa', '#cbb7db', '#b49ec6', '#d6a6fb', '#8ed4e6'],
+  ['moonlit', 'Moonlit', 'dark', '#101c2c', '#18263a', '#203248', '#1a2b40', '#3b5067', '#e3eff5', '#b7ccdc', '#9eb5c9', '#accff8', '#98d8cd'],
+];
+const fantasyKeys = ['bg', 'panel', 'panel2', 'card', 'line', 'ink', 'muted', 'dim', 'accent', 'accent2'];
+const fantasyThemes = fantasyPresets.map(([id, name, mode, ...colors]) => {
+  const base = REGISTRY.find(t => t.id === 'prism-' + mode);
+  const overrides = Object.fromEntries(fantasyKeys.map((key, i) => ['--' + key, colors[i]]));
+  return { id, name, ds: id, mode, tokens: { ...base.tokens, ...overrides } };
+});
+const THEMES = [...REGISTRY.filter(isPrism), ...REGISTRY.filter((t) => !isPrism(t)), ...fantasyThemes]
   .filter(opaque).map((t) => ({ ...t, name: TERMINAL_NAMES[t.id] || t.name }));
 if (!THEMES.some((t) => t.id === DEFAULT_THEME_ID)) throw new Error(`the registry has no ${DEFAULT_THEME_ID} theme for the terminal default`);
 let { source, schemes, spectrum, galleries, prev } = terminalSection();

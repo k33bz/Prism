@@ -2,7 +2,7 @@
 // prism-term CLI.
 //
 //   prism-term                         interactive catalog browser (galleries → facets → live preview)
-//   prism-term play <id…>              play facets fullscreen in the live player (playlist if several)
+//   prism-term play <id|scene.json…>              play facets fullscreen in the live player (playlist if several)
 //   prism-term play --gallery fx       play a whole gallery (or --category "Fields")
 //   prism-term showcase [--gallery g]  auto-advancing tour
 //   prism-term list [--gallery g]      facets grouped by gallery and category (--json for scripts)
@@ -13,7 +13,7 @@
 //   prism-term spinners                preview every spinner
 //   prism-term dashboard               PROTEUS-style live metrics + AI triage demo (needs 100×34)
 //   prism-term demo                    tour of the inline helpers (spinner, progress, tasks, thinking)
-//   prism-term snapshot <id>           render a frame (ANSI to stdout, or -o file.html/.txt)
+//   prism-term snapshot <id|scene.json>           render a frame (ANSI to stdout, or -o file.html/.txt)
 //   prism-term caps                    detected capabilities + test patterns
 //   prism-term themes | palettes       list Prism themes / gradient palettes
 //   prism-term theme [<format>]        a terminal color scheme (Prism Night / Day) for your emulator
@@ -316,11 +316,23 @@ function suggestFacets(q, facets, searchFacets) {
 }
 
 /** Resolve facet ids (or every facet when none are given); unknown ids fail with suggestions. */
-async function scenesOrDie(ids) {
+async function scenesOrDie(ids, localScenes = false) {
   const { allFacets, findFacet, searchFacets } = await registry();
   if (!ids.length) return allFacets();
   const out = [];
   for (const id of ids) {
+    if (localScenes && /\.json$/i.test(id)) {
+      try {
+        const stat = fs.statSync(id);
+        if (!stat.isFile()) throw new Error('expected a local file');
+        if (stat.size > 2 * 1024 * 1024) throw new Error('glyph scene exceeds 2 MiB');
+        const { glyphScene } = await import('./src/glyph-scene.js');
+        out.push(glyphScene(JSON.parse(fs.readFileSync(id, 'utf8'))));
+      } catch (error) {
+        throw new UsageError('Cannot load glyph scene ' + JSON.stringify(id) + ': ' + error.message);
+      }
+      continue;
+    }
     const f = findFacet(id);
     if (!f) {
       const near = suggestFacets(id, allFacets(), searchFacets);
@@ -332,9 +344,9 @@ async function scenesOrDie(ids) {
 }
 
 /** Facets selected by ids, --gallery, --category and --kind (in catalog order). */
-export async function selectFacets(args) {
+export async function selectFacets(args, localScenes = false) {
   const { allFacets, GALLERIES } = await registry();
-  let list = args._.length ? await scenesOrDie(args._) : allFacets();
+  let list = args._.length ? await scenesOrDie(args._, localScenes) : allFacets();
   if (args.gallery !== undefined) {
     const q = String(args.gallery).toLowerCase();
     const g = GALLERIES.find((x) => x.id === q || x.title.toLowerCase() === q);
@@ -378,11 +390,11 @@ const COMMANDS = {
 
   async play(args) {
     if (!args._.length && args.gallery === undefined && args.category === undefined && args.kind === undefined) {
-      throw new UsageError('usage: prism-term play <id…> | --gallery <g> | --category "<name>"   (see: prism-term list)');
+      throw new UsageError('usage: prism-term play <id…> | --gallery <g> | --category "<name>"   (a local scene.json also works; see: prism-term list)');
     }
-    const facets = await selectFacets(args);
+    const facets = await selectFacets(args, true);
     if (!facets.length) throw new Error('nothing matched — see: prism-term list');
-    if (!process.stdout.isTTY) throw new Error(`play needs an interactive terminal — try: prism-term snapshot ${facets[0].id}.${minttyHint()}`);
+    if (!process.stdout.isTTY) throw new Error(`play needs an interactive terminal — try: prism-term snapshot ${args._[0] || facets[0].id}.${minttyHint()}`);
     const { play } = await import('./src/player.js');
     const o = clean(runOpts(args));
     if (facets.length > 1 && o.duration === undefined) o.duration = 'auto';
@@ -478,7 +490,7 @@ const COMMANDS = {
   async snapshot(args) {
     const [id] = args._;
     if (!id) throw new UsageError('usage: prism-term snapshot <scene> [--at 2.5] [--size 100x30] [-o out.html|out.txt|out.ans] [--frames 60]');
-    const [scene] = await scenesOrDie([id]);
+    const [scene] = await scenesOrDie([id], true);
     const { renderScene, renderFrames } = await import('./src/render.js');
     const { detect, withOverrides } = await import('./src/caps.js');
     const o = runOpts(args);
@@ -706,13 +718,13 @@ Browse
   prism-term info <id> [--json]     size, needs, params and the commands for one facet
 
 Play
-  prism-term play <id…>             play facets fullscreen in the live player (several = playlist)
+  prism-term play <id|scene.json…>             play facets fullscreen in the live player (several = playlist)
   prism-term play --gallery <g>     play a gallery (or --category "<name>", --kind <k>)
   prism-term showcase [--gallery g] auto-advancing tour (--duration secs per facet)
   prism-term <id>                   shorthand for play <id>
 
 Make things
-  prism-term snapshot <id>          still frame → stdout (ANSI), -o x.html|x.txt, --frames N for animated html
+  prism-term snapshot <id|scene.json>          still frame → stdout (ANSI), -o x.html|x.txt, --frames N for animated html
   prism-term banner <text…>         big text (--font standard|tiny|bold --palette prism --mode half|braille|… --shadow)
   prism-term spin -- <command…>     run a command under a spinner (--text, --style)
   prism-term spinners               preview every spinner

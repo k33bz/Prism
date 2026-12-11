@@ -6,3 +6,5 @@ export { TermCanvas, renderToCanvas, fitCells, FONT_STACK } from './renderer.js'
 export { FacetPlayer, mountFacet, setGlobalMotion, isGlobalMotionPaused, prefersReducedMotion, playerStats, WEB_CAPS } from './player.js';
 export { parseAnsi } from './ansi.js';
 export { glyphClass, blockGeometry, brailleDots, sextantCells, boxGeometry } from './glyphs.js';
+
+export { glyphScene, glyphSceneFromRgba } from '../glyph-scene.js';
