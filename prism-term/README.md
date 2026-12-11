@@ -4,7 +4,7 @@
 
 **Prism, in the terminal.** The terminal catalog — hundreds of animated facets you can browse with `curl` and play live — and the zero-dependency engine that draws them.
 
-![Terminal facets](https://img.shields.io/badge/terminal%20facets-691-ff5fa2) ![Galleries](https://img.shields.io/badge/galleries-17-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Node](https://img.shields.io/badge/node-%E2%89%A518-3fb950) ![Themes](https://img.shields.io/badge/Prism%20themes-24-c879ff)
+![Terminal facets](https://img.shields.io/badge/terminal%20facets-698-ff5fa2) ![Galleries](https://img.shields.io/badge/galleries-18-4493f8) ![Dependencies](https://img.shields.io/badge/dependencies-0-3fb950) ![Node](https://img.shields.io/badge/node-%E2%89%A518-3fb950) ![Themes](https://img.shields.io/badge/Prism%20themes-37-c879ff)
 
 </div>
 
@@ -12,8 +12,8 @@
 
 prism-term is the terminal surface of [Prism](../README.md), next to the web catalog and the Stream Deck. It is two things in one package:
 
-- **The terminal catalog.** **691 facets** in **17 galleries** — spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects — sorted into galleries and categories exactly like [`Prism.html`](../Prism.html)'s web catalog. Every facet is a small ES module in [`src/facets/`](./src/facets), reads at 80×24, and adapts to the terminal it lands in: truecolor down to mono, braille and blocks down to 7-bit ASCII.
-- **The engine.** A sub-cell pixel canvas (braille, sextant, quadrant, half-block or ASCII), a flicker-free diff renderer, dashboard widgets, inline CLI feedback (spinners, progress bars, task lists), bitmap-font banners, Prism's 24 themes (Refraction's Prism Night / Prism Day by default, picked to match your terminal's background), and HTML export. Zero dependencies, Node.js 18+, and the same code runs the facets in the browser.
+- **The terminal catalog.** **698 facets** in **18 galleries** — spinners, progress bars and counters, charts, Linux and ops views, TUI controls, diagrams, text art and demoscene effects — sorted into galleries and categories exactly like [`Prism.html`](../Prism.html)'s web catalog. Every facet is a small ES module in [`src/facets/`](./src/facets), reads at 80×24, and adapts to the terminal it lands in: truecolor down to mono, braille and blocks down to 7-bit ASCII.
+- **The engine.** A sub-cell pixel canvas (braille, sextant, quadrant, half-block or ASCII), a flicker-free diff renderer, dashboard widgets, inline CLI feedback (spinners, progress bars, task lists), bitmap-font banners, 37 themes (Refraction's Prism Night / Prism Day by default, picked to match your terminal's background), and HTML export. Zero dependencies, Node.js 18+, and the same code runs the facets in the browser.
 
 There are four ways to see the catalog: with `curl` on the **terminal site**, live in your terminal with the **live player**, in the browser on the **terminal catalog** page, or as data in the **terminal JSON island**.
 
@@ -33,19 +33,19 @@ curl -sL https://prism.k33bz.com/f/ops-htop       # one facet: a still frame and
 **Play it live** — Node.js 18+, no global install:
 
 ```bash
-npx -y --package=https://prism.k33bz.com/dl/prism-term-0.2.0.tgz prism-term                 # the catalog browser
-npx -y --package=https://prism.k33bz.com/dl/prism-term-0.2.0.tgz prism-term play ops-htop   # one facet, fullscreen
+npx -y --package=https://prism.k33bz.com/dl/prism-term-0.3.0.tgz prism-term                 # the catalog browser
+npx -y --package=https://prism.k33bz.com/dl/prism-term-0.3.0.tgz prism-term play ops-htop   # one facet, fullscreen
 ```
 
 Each release is published as `/dl/prism-term-<version>.tgz`, with `/dl/SHA256SUMS` beside it; `/dl/prism-term.tgz` is an alias for the latest release (same bytes). To pin and verify one before running it:
 
 ```bash
-curl -sLO https://prism.k33bz.com/dl/prism-term-0.2.0.tgz
+curl -sLO https://prism.k33bz.com/dl/prism-term-0.3.0.tgz
 curl -sL https://prism.k33bz.com/dl/SHA256SUMS | sha256sum -c --ignore-missing   # macOS: shasum -a 256 -c
-npx -y --package=./prism-term-0.2.0.tgz prism-term
+npx -y --package=./prism-term-0.3.0.tgz prism-term
 ```
 
-For a permanent `prism-term` command, run `npm i -g https://prism.k33bz.com/dl/prism-term-0.2.0.tgz` once. The package ships a man page (`man prism-term` after a global install) and bash / zsh / fish completions in `completions/`.
+For a permanent `prism-term` command, run `npm i -g https://prism.k33bz.com/dl/prism-term-0.3.0.tgz` once. The package ships a man page (`man prism-term` after a global install) and bash / zsh / fish completions in `completions/`.
 
 **From a clone** — there is nothing to `npm install`:
 
@@ -65,32 +65,33 @@ To get a global `prism-term` command from a clone, run `npm link` here (or `npm 
 
 | Gallery | id | What's inside | Count |
 |---|---|---|--:|
-| ✺ **FX Store** | `fx` | Full-field effects: plasma, fire, fractals, water and light. | 24 |
-| ◈ **Animated Objects** | `objects` | 3D solids, wireframes, globes and mechanical things that move. | 18 |
-| ✦ **Particles & Simulations** | `sim` | Particles, cellular automata, physics, flocking and weather. | 18 |
-| ▚ **Retro & Demoscene** | `retro` | Cracktro scrollers, copper bars, BBS-era ANSI art and chiptune visuals. | 24 |
-| Aa **Text Effects** | `text` | Banners, bitmap fonts, reveals, glitches and color on type. | 29 |
+| ✺ **FX Store** | `fx` | Full-field effects: plasma, fire, fractals, water and light. | 50 |
+| ◈ **Animated Objects** | `objects` | 3D solids, wireframes, globes and mechanical things that move. | 50 |
+| ✦ **Particles & Simulations** | `sim` | Particles, cellular automata, physics, flocking and weather. | 50 |
+| ▚ **Retro & Demoscene** | `retro` | Cracktro scrollers, copper bars, BBS-era ANSI art and chiptune visuals. | 50 |
+| Aa **Text Effects** | `text` | Banners, bitmap fonts, reveals, glitches and color on type. | 50 |
 | ⠿ **Spinners & Loaders** | `loaders` | Every way to say "working…" in one or two cells. | 64 |
-| ▰ **Progress & Counters** | `progress` | Progress bars, multi-step pipelines, counters, timers and transfer meters. | 41 |
-| ▁▃▆ **Charts & Metrics** | `charts` | Sparklines, line and bar charts, gauges, heatmaps and KPI tiles. | 30 |
-| ✳ **AI Working** | `ai` | Thinking states, token streams, tool calls and agent pipelines. | 18 |
+| ▰ **Progress & Counters** | `progress` | Progress bars, multi-step pipelines, counters, timers and transfer meters. | 50 |
+| ▁▃▆ **Charts & Metrics** | `charts` | Sparklines, line and bar charts, gauges, heatmaps and KPI tiles. | 50 |
+| ✳ **AI Working** | `ai` | Thinking states, token streams, tool calls and agent pipelines. | 50 |
 | ● **Notifications & Status** | `status` | Toasts, status lines, badges, health indicators and log lines. | 18 |
-| $_ **Linux & Ops** | `ops` | What you see on a real box: monitors, disks, network, services, containers and logins. | 39 |
+| $_ **Linux & Ops** | `ops` | What you see on a real box: monitors, disks, network, services, containers and logins. | 50 |
 | ┌┐ **Architecture Diagrams** | `diagrams` | Box-drawing flows, trees, topologies, sequences and git graphs. | 16 |
 | ▌ **Callouts & Layout** | `callouts` | Panels, borders, admonitions, tables, dividers and key-value blocks. | 15 |
-| ❯ **Input & Menus** | `input` | TUI controls: selects, checkboxes, text fields, palettes, dialogs and tab bars. | 23 |
+| ❯ **Input & Menus** | `input` | TUI controls: selects, checkboxes, text fields, palettes, dialogs and tab bars. | 50 |
 | ◍ **Maps & Geo** | `maps` | World maps, radar sweeps, routes, arcs and floorplans in braille and blocks. | 11 |
 | ∿ **Animation Lab** | `lab` | Motion studies: easing curves, springs, timing and the building blocks of animation. | 17 |
-| # **Pure ASCII** | `ascii` | 7-bit only — no Unicode, no color required. Runs on a VT100, a serial console, anything. | 29 |
+| # **Pure ASCII** | `ascii` | 7-bit only — no Unicode, no color required. Runs on a VT100, a serial console, anything. | 50 |
+| ✧ **Fantasy & RPG** | `fantasy` | Character and party sheets, room maps, glyph art and world events. | 7 |
 
 The taxonomy — galleries and their categories — lives in [`src/facets/galleries.js`](./src/facets/galleries.js). `prism-term galleries` prints it with live counts:
 
 ```
 $ prism-term galleries
-fx         FX Store                     24  Full-field effects: plasma, fire, fractals, water and light.
-           Fields 7 · Fractals 4 · Fire & Water 5 · Light & Sky 4 · Glitch & Noise 4
-objects    Animated Objects             18  3D solids, wireframes, globes and mechanical things that move.
-           3D Solids 5 · Wireframes 3 · Globes & Planets 3 · Mechanical 4 · Icons & Logos 3
+fx         FX Store                     50  Full-field effects: plasma, fire, fractals, water and light.
+           Fields 10 · Fractals 10 · Fire & Water 10 · Light & Sky 10 · Glitch & Noise 10
+objects    Animated Objects             50  3D solids, wireframes, globes and mechanical things that move.
+           3D Solids 10 · Wireframes 10 · Globes & Planets 10 · Mechanical 10 · Icons & Logos 10
 …
 ```
 
@@ -136,7 +137,7 @@ A mechanical counter: each drum rolls to its next digit only while the drum to i
 
   play      prism-term play progress-odometer
   snapshot  prism-term snapshot progress-odometer --size 48x7
-  npx       npx -y --package=https://prism.k33bz.com/dl/prism-term-0.2.0.tgz prism-term play progress-odometer
+  npx       npx -y --package=https://prism.k33bz.com/dl/prism-term-0.3.0.tgz prism-term play progress-odometer
   curl      curl -sL https://prism.k33bz.com/f/progress-odometer
 ```
 
@@ -389,7 +390,7 @@ KPI tiles, a p50/p95/p99 chart, an animated service map, a latency histogram, sa
 
 ## Themes and palettes
 
-Themes come from Prism's theme registry — `npm run sync-themes` regenerates [`src/themes.js`](./src/themes.js) from [`prism-mcp-server/utils/themes.js`](../prism-mcp-server/utils/themes.js) and the terminal section of the Refraction design tokens (`../design/tokens.json`), so the terminal stays in step with `Prism.html`. `prism-term themes` lists all 24: **Prism Night** (`prism-dark`, the default) and **Prism Day** (`prism-light`), then Cloudscape, Primer, Material 3, Polaris, …. In this fork the registry defaults to Cloudscape; the terminal keeps its own default, **Prism Night** (the Prism themes are the only ones with a designed terminal scheme), lists the Prism themes first, and leaves out Liquid Glass, whose translucent panels a terminal cell cannot draw. Those three choices are set at the top of `scripts/sync-themes.mjs`.
+Themes come from Prism's theme registry — `npm run sync-themes` regenerates [`src/themes.js`](./src/themes.js) from [`prism-mcp-server/utils/themes.js`](../prism-mcp-server/utils/themes.js) and the terminal section of the Refraction design tokens (`../design/tokens.json`), so the terminal stays in step with `Prism.html`. `prism-term themes` lists all 37: **Prism Night** (`prism-dark`, the default) and **Prism Day** (`prism-light`), then Cloudscape, Primer, Material 3, Polaris, …. In this fork the registry defaults to Cloudscape; the terminal keeps its own default, **Prism Night** (the Prism themes are the only ones with a designed terminal scheme), lists the Prism themes first, and leaves out Liquid Glass, whose translucent panels a terminal cell cannot draw. Those three choices are set at the top of `scripts/sync-themes.mjs`.
 
 **Day or Night, automatically.** Without `--theme`, prism-term uses Prism Day on a light-background terminal: `PRISM_TERM_THEME` (a theme id, or `day` / `night` / `auto`) wins, then `COLORFGBG`, then — in interactive runs — an OSC 11 background query bounded by a 100 ms timeout (`PRISM_TERM_QUERY_MS`; `PRISM_TERM_NO_QUERY=1` turns it off). Pipes, files and CI are never probed, so output there is deterministic. A family name follows the detected mode (`--theme primer` → `primer-light` on a light terminal). See [`src/theme-detect.js`](./src/theme-detect.js).
 
@@ -410,6 +411,54 @@ prism-term theme alacritty --theme primer              # a scheme derived from a
 The same files are checked in under [`themes/`](./themes) and published on the site at `/themes/<format>/<file>` (`curl -sL prism.k33bz.com/themes/osc/prism-night.sh | sh`), with install notes in each: Windows Terminal, iTerm2, Alacritty, kitty, WezTerm, Ghostty, foot, GNOME Terminal (a script that only prints its dconf commands for your default profile, and stops if it can't find one), Konsole, Xresources, the VS Code terminal, Ptyxis, macOS Terminal.app, xfce4-terminal, and `osc`: one `printf` of OSC 4 / 10 / 11 / 12 / 17 codes that recolors any xterm-compatible terminal for the session, also on a remote host over SSH. In Prism Day, ANSI 7 and 15 (white, bright white) are light, as in Solarized and Tango light, so TUIs that put white text on colored status bars (htop, tmux, mc) stay readable; Prism's own 16-color output never puts them on the default background. They are generated by `node scripts/export-themes.mjs` from `exportTheme(format, themeId)` in [`src/theme-export.js`](./src/theme-export.js).
 
 Palettes: `prism` (Refraction's 12-stop OKLCH spectrum, violet → rose, in the tier made for the theme's mode), `prism-ink` (its text-safe tier), `neon` (the classic saturated rainbow), `fire`, `ocean`, `aurora`, `synthwave`, `matrix`, `ice`, `sunset`, `toxic`, `magma`, `viridis`, `candy`, `gold`, `mono`, plus `theme` and `theme-heat`, which are derived from the active theme.
+
+## Fantasy scenes and custom glyph art
+
+Open `prism-term --gallery fantasy` to browse the Fantasy & RPG gallery. The
+five fantasy presets work with every facet as either UI themes or gradients.
+Try `--theme parchment` for a light character sheet, or choose `forest`,
+`molten`, `arcane`, or `moonlit`. A facet that uses gradients also accepts
+`--palette molten`.
+
+```bash
+prism-term play fantasy-character-sheet --theme parchment
+prism-term play fantasy-party --theme forest
+prism-term play fantasy-room
+prism-term play fantasy-watchtower
+prism-term snapshot fantasy-waylamp --size 56x22
+```
+
+Use **Import your own glyph art** on the [terminal catalog](https://prism.k33bz.com/terminal/#glyph-art)
+to convert a PNG, JPEG, WebP or GIF frame, preview an effect, and save a local
+JSON scene. It also opens existing Emberfall glyph-scene JSON. File contents
+stay in your browser. The same drawing runs in Node and the web player.
+
+```bash
+prism-term play ./my-logo.json
+prism-term snapshot ./my-logo.json --at 2 --size 80x24 -o my-logo.html
+```
+
+In JavaScript, pass the parsed object to `glyphScene(data)`, then pass the
+result to `play([scene])`, `renderScene(scene)`, or the browser's
+`mountFacet(element, scene)`. `glyphSceneFromRgba(imageData, { title, effect })`
+builds a JSON scene from a square-pixel thumbnail. The format takes `cols`,
+`rows`, a single-cell `ramp`, a hex `palette`, and rows of decimal indices in
+`levels` and `colors`. Level zero is transparent. Optional effects in `fx`
+include `embers`, `rain`, `sparkle`, `spiral` and `swirl`, with coordinates
+in source cells (for example `{ "type": "spiral", "at": [8, 12] }`).
+
+The gallery also includes `fantasy-rumor` and `fantasy-caravans`. Try
+`prism-term play fantasy-rumor --set carry=0` to see how the delivery route
+changes when the rider stays home.
+
+Two exports let a game supply its own data. `createRumorScene({ title, nodes })`
+returns a playable scene. Each node has a place `name`, its arrival time in
+`hours`, an optional `from` index into the original array, and an optional
+`via: "you"` for a personal delivery. Leave `from` empty when the source is
+unknown. [`drawRoomMap(surface, data)`](./src/widgets/room-map.js) draws a tile
+grid with optional tokens, visibility and camera focus. The
+[Tidal Vault example](./src/facets/fantasy/room.js) shows how to switch floors
+and track explored squares.
 
 ## Development
 

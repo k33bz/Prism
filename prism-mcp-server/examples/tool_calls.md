@@ -1080,7 +1080,7 @@ Result:
     { "path": "prism-term/src/facets/retro/_kit.js",
       "source": "// Shared helpers for the retro and fx galleries (underscore → not a facet).\n…" }
   ],
-  "engine": { "package": "prism-term", "version": "0.2.0",
+  "engine": { "package": "prism-term", "version": "0.3.0",
               "npx": "npx -y --package=https://prism.k33bz.com/dl/prism-term.tgz prism-term",
               "repo": "https://github.com/k33bz/Prism/tree/main/prism-term" }
 }
@@ -1095,15 +1095,15 @@ Request:
 Result:
 ```json
 {
-  "totalFacets": 434, "galleryCount": 17,
-  "byGallery": { "fx": 24, "loaders": 64, "progress": 41, "ops": 39, "…": "…" },
-  "byKind": { "scene": 99, "spinner": 68, "tui": 67, "chart": 44, "progress": 43, "…": "…" },
-  "byGlyphs": { "unicode": 303, "ascii": 86, "braille": 45 },
-  "byColor": { "mono": 5, "16": 164, "256": 83, "truecolor": 182 },
-  "animated": 434, "still": 0, "uniqueTags": 1231,
-  "topTags": [ { "tag": "spinner", "count": 69 }, { "tag": "loader", "count": 65 } ],
-  "engine": { "package": "prism-term", "version": "0.2.0", "…": "…" },
-  "schema": 2, "sourceModules": 252,
+  "totalFacets": 698, "galleryCount": 18,
+  "byGallery": {"fx": 50, "loaders": 64, "progress": 50, "ops": 50, "fantasy": 7, "…": "…"},
+  "byKind": {"scene": 206, "spinner": 70, "tui": 137, "chart": 64, "progress": 60, "…": "…"},
+  "byGlyphs": {"unicode": 532, "braille": 48, "ascii": 118},
+  "byColor": {"truecolor": 320, "256": 113, "16": 260, "mono": 5},
+  "animated": 698, "still": 0, "uniqueTags": 2148,
+  "topTags": [{"tag": "spinner", "count": 70}, {"tag": "loader", "count": 66}],
+  "engine": { "package": "prism-term", "version": "0.3.0", "…": "…" },
+  "schema": 2, "sourceModules": 418,
   "source": "island", "filePath": "…/Prism.html"
 }
 ```

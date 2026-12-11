@@ -1,6 +1,6 @@
 {
   "name": "prism-term",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Zero-dependency terminal animation + high-res Unicode drawing engine from Prism — braille/sextant/quadrant/half-block canvases, truecolor with graceful fallback, flicker-free diff rendering, scenes, widgets, spinners and big text.",
   "type": "module",
   "bin": {

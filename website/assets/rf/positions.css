@@ -16,6 +16,7 @@
 [data-rf-gallery="maps"]{--rf-hue:#83d9ad;--rf-hue-v:#5fd09a;--rf-hue-rgb:95,208,154}
 [data-rf-gallery="lab"]{--rf-hue:#98bcff;--rf-hue-v:#76a2f4;--rf-hue-rgb:118,162,244}
 [data-rf-gallery="ascii"]{--rf-hue:#ffaa96;--rf-hue-v:#f68f78;--rf-hue-rgb:246,143,120}
+[data-rf-gallery="fantasy"]{--rf-hue:#b8b2fc;--rf-hue-v:#9f95f0;--rf-hue-rgb:159,149,240}
 :root[data-theme="prism-light"] [data-rf-gallery="fx"]{--rf-hue:#5b5cbe;--rf-hue-v:#7a7eeb;--rf-hue-rgb:122,126,235}
 :root[data-theme="prism-light"] [data-rf-gallery="objects"]{--rf-hue:#007093;--rf-hue-v:#0094c1;--rf-hue-rgb:0,148,193}
 :root[data-theme="prism-light"] [data-rf-gallery="sim"]{--rf-hue:#4a60bf;--rf-hue-v:#6882ec;--rf-hue-rgb:104,130,236}
@@ -33,3 +34,4 @@
 :root[data-theme="prism-light"] [data-rf-gallery="maps"]{--rf-hue:#00774e;--rf-hue-v:#009d68;--rf-hue-rgb:0,157,104}
 :root[data-theme="prism-light"] [data-rf-gallery="lab"]{--rf-hue:#3664be;--rf-hue-v:#5487eb;--rf-hue-rgb:84,135,235}
 :root[data-theme="prism-light"] [data-rf-gallery="ascii"]{--rf-hue:#b2432c;--rf-hue-v:#df634a;--rf-hue-rgb:223,99,74}
+:root[data-theme="prism-light"] [data-rf-gallery="fantasy"]{--rf-hue:#6958bc;--rf-hue-v:#8a7ae9;--rf-hue-rgb:138,122,233}

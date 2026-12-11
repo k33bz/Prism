@@ -6,7 +6,7 @@ A **facet** is one entry in Prism's terminal catalog: a scene, widget, spinner, 
 
 ```
 prism-term/src/facets/
-  galleries.js          the taxonomy: 17 galleries and their categories (source of truth)
+  galleries.js          the taxonomy: galleries and their categories (source of truth)
   schema.js             the contract + validator
   index.js              the registry (allFacets, findFacet, catalogTree, searchFacets)
   manifest.js           GENERATED static list of modules — `npm run facets:manifest`

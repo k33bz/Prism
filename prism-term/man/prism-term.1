@@ -1,4 +1,4 @@
-.TH PRISM-TERM 1 "2026-10-16" "prism-term 0.2.0" "User Commands"
+.TH PRISM-TERM 1 "2026-12-10" "prism-term 0.3.0" "User Commands"
 .SH NAME
 prism-term \- Prism's terminal catalog: animated facets for any terminal
 .SH SYNOPSIS
@@ -23,6 +23,7 @@ prints the list otherwise.
 The catalog browser: galleries, facets and a live preview.
 .TP
 .BI play " id ..."
+A local glyph-scene JSON file can be used in place of a facet ID.
 Play facets fullscreen in the live player (several make a playlist; or
 \fB\-\-gallery\fR, \fB\-\-category\fR, \fB\-\-kind\fR).
 .TP
@@ -42,7 +43,7 @@ Size, needs, parameters and the commands for one facet (\fB\-\-json\fR).
 .BI snapshot " id"
 A still frame to stdout (ANSI), or to \fB\-o\fR \fIfile\fR: \fI.html\fR (\fB\-\-frames\fR
 \fIN\fR for an animated page), \fI.ans\fR (ANSI) or \fI.txt\fR (plain text, shaded).
-Image files are refused: prism-term writes text.
+Accepts a local glyph-scene JSON file as the scene. Convert your own image in the terminal catalog's glyph art importer.
 .TP
 .BI banner " text ..."
 Big text into scrollback (\fB\-\-font\fR, \fB\-\-mode\fR, \fB\-\-palette\fR, \fB\-\-shadow\fR).
@@ -168,7 +169,7 @@ program with 128 plus its number: 130 for SIGINT (Ctrl-C), 129 for SIGHUP, 143 f
 Git Bash's mintty (without ConPTY) gives programs pipes instead of a console;
 run \fBwinpty prism-term\fR there, or use Windows Terminal.
 .PP
-Without installing: \fBnpx \-y \-\-package=https://prism.k33bz.com/dl/prism-term-0.2.0.tgz prism-term\fR
+Without installing: \fBnpx \-y \-\-package=https://prism.k33bz.com/dl/prism-term-0.3.0.tgz prism-term\fR
 (checksums: https://prism.k33bz.com/dl/SHA256SUMS; /dl/prism-term.tgz is the
 latest-release alias). Browse with curl: \fBcurl \-sL prism.k33bz.com/tty\fR.
 .SH SEE ALSO

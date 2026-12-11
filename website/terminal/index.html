@@ -39,7 +39,7 @@
       <a class="brand" href="../" aria-label="Prism home"><span class="prism-mark" data-fl="mark" aria-hidden="true"><span class="pm-rotor"><span class="pm-face"><i class="pm-rim"></i><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 50 0M0 100h100"/></svg></span><span class="pm-face"><i class="pm-rim"></i><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 50 0M0 100h100"/></svg></span><span class="pm-face"><i class="pm-rim"></i><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 50 0M0 100h100"/></svg></span><span class="pm-face"><i class="pm-rim"></i><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 50 0M0 100h100"/></svg></span><i class="pm-apex"></i></span></span><span class="brand-word">prism<span class="brand-dot">.</span></span></a>
       <nav class="surface-nav" aria-label="Prism surfaces">
         <a href="../Prism.html" data-rf-surface="web" data-fl="index"><i class="rf-index is-dot" data-fl-tick aria-hidden="true"></i>Web<span class="surface-count" data-web-stat="facets">2,668</span></a>
-        <a href="./" aria-current="page" data-rf-surface="terminal" data-fl="index"><i class="rf-index is-dot" data-fl-tick aria-hidden="true"></i>Terminal<span class="surface-count" data-terminal-stat="facets">434</span></a>
+        <a href="./" aria-current="page" data-rf-surface="terminal" data-fl="index"><i class="rf-index is-dot" data-fl-tick aria-hidden="true"></i>Terminal<span class="surface-count" data-terminal-stat="facets">698</span></a>
         <a href="../deck/" data-rf-surface="deck" data-fl="index"><i class="rf-index is-dot" data-fl-tick aria-hidden="true"></i>Stream Deck<span class="surface-count" data-deck-stat="facets">200</span></a>
       </nav>
       <div class="header-actions">
@@ -58,7 +58,7 @@
       <div>
         <p class="eyebrow" data-fl="text"><span class="status-dot"></span>PRISM FOR THE TERMINAL<span class="rf-sep">·</span><span class="rf-lambda" data-rf-lambda="terminal">λ 514</span></p>
         <h1 id="hero-title" data-fl="text">Terminal facets,<br>live in your <span class="surface-text">browser.</span></h1>
-        <p class="hero-description" data-fl="text"><strong><span data-terminal-stat="facets">434</span> facets</strong> — spinners, progress counters, charts, Linux ops views and demoscene art — drawn in braille, blocks and plain ASCII by prism-term, the same zero-dependency engine that runs them in your terminal. Every tile below runs the real facet code, cell for cell.</p>
+        <p class="hero-description" data-fl="text"><strong><span data-terminal-stat="facets">698</span> facets</strong> — spinners, progress counters, charts, Linux ops views and demoscene art — drawn in braille, blocks and plain ASCII by prism-term, the same zero-dependency engine that runs them in your terminal. Every tile below runs the real facet code, cell for cell.</p>
         <div class="hero-actions" data-fl="text"><a class="button primary" href="#catalog">Browse the catalog <svg class="ic" aria-hidden="true"><use href="#i-arrow-down"/></svg></a><a class="button" href="tty.html">Browse from your terminal <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
         <p class="hero-note" data-fl="text">Zero dependencies · curl to browse · <code>npx</code> to play live</p>
       </div>
@@ -70,11 +70,28 @@
     </section>
 
     <section class="stats wrap" aria-label="Terminal catalog at a glance">
-      <div data-fl="tile"><strong data-terminal-stat="facets">434</strong><span>terminal facets</span></div>
-      <div data-fl="tile"><strong data-terminal-stat="galleries">17</strong><span>galleries</span></div>
-      <div data-fl="tile"><strong id="stat-themes">24</strong><span>terminal themes</span></div>
+      <div data-fl="tile"><strong data-terminal-stat="facets">698</strong><span>terminal facets</span></div>
+      <div data-fl="tile"><strong data-terminal-stat="galleries">18</strong><span>galleries</span></div>
+      <div data-fl="tile"><strong id="stat-themes">37</strong><span>terminal themes</span></div>
       <div data-fl="tile"><strong>0</strong><span>dependencies</span></div>
     </section>
+
+    <details class="wrap wide glyph-import" id="glyph-art">
+      <summary>Import your own glyph art</summary>
+      <div class="glyph-editor">
+        <div>
+          <label class="field" for="glyph-file">Image or glyph-scene JSON
+            <input id="glyph-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,.json">
+          </label>
+          <label class="field" for="glyph-effect">Image effect
+            <select class="select" id="glyph-effect"><option value="">Still portrait</option><option value="embers">Embers</option><option value="sparkle">Sparkle</option><option value="rain">Rain</option></select>
+          </label>
+          <p id="glyph-status" role="status">Choose a local file to preview it. Images are processed in your browser.</p>
+          <button type="button" id="glyph-save" class="ctl-btn" disabled>Save glyph-scene JSON</button>
+        </div>
+        <div id="glyph-preview" aria-label="Glyph art preview"></div>
+      </div>
+    </details>
 
     <section class="section wrap wide" id="catalog" aria-labelledby="catalog-title">
       <div class="section-head">

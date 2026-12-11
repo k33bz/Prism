@@ -5,6 +5,10 @@ Source of truth: `design/tokens.json`. The theme strings in `design/themes.js` a
 blocks in `design/prism.css` are regenerated from it — if you pasted the strings into
 `shell-script.html`, re-paste them after any entry below.
 
+## Unreleased
+
+The Fantasy & RPG terminal gallery occupies the first half-step of the spectrum (λ 458). Existing galleries retain their assigned wavelengths.
+
 ## 1.3.0 — 2026-10-16 — one λ per gallery across surfaces; section type tier (judges' fix J1 §G)
 
 **One λ per gallery.** The terminal catalog used to take its own even steps (t = (order − 1)/16 over its nav

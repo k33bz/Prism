@@ -297,6 +297,7 @@ CSS per position: `--rf-g-<id>` (ink), `--rf-g-<id>-v` (vivid), `--rf-g-<id>-rgb
 | 15 | `maps` | Maps & Geo | 160.5 | λ 519 | `#83d9ad` | `#5fd09a` | `#00774e` | `#009d68` | `maps` (web h 160.5°) |
 | 16 | `lab` | Animation Lab | 262.1 | λ 474 | `#98bcff` | `#76a2f4` | `#3664be` | `#5487eb` | `lab` (web h 262.1°) |
 | 17 | `ascii` | Pure ASCII | 33.4 | λ 597 | `#ffaa96` | `#f68f78` | `#b2432c` | `#df634a` | — |
+| 18 | `fantasy` | Fantasy & RPG | 287.5 | λ 458 | `#b8b2fc` | `#9f95f0` | `#6958bc` | `#8a7ae9` | — |
 
 <!-- /gen:terminal-galleries -->
 
@@ -514,7 +515,7 @@ Animate at ≤ 10 fps with precomputed frames; static between interactions. Redu
 WCAG 2.2 AA in both modes. Text 4.5:1 (SC 1.4.3); control boundaries, focus indicators, index ticks and vivid marks 3:1 (SC 1.4.11). Ratios computed by script (`design/tools/contrast.mjs`) from `tokens.json`; the specimen also recomputes its subset live.
 
 <!-- gen:contrast -->
-Computed by `design/tools/contrast.mjs` from tokens.json v1.3.0 (WCAG 2.2 relative-luminance contrast; rgba washes are composited over the surface they sit on). **1079 / 1079 checks pass.** Text targets 4.5:1 (SC 1.4.3); control boundaries, focus rings, index ticks and vivid marks target 3:1 (SC 1.4.11).
+Computed by `design/tools/contrast.mjs` from tokens.json v1.3.0 (WCAG 2.2 relative-luminance contrast; rgba washes are composited over the surface they sit on). **1093 / 1093 checks pass.** Text targets 4.5:1 (SC 1.4.3); control boundaries, focus rings, index ticks and vivid marks target 3:1 (SC 1.4.11).
 
 | Check (worst case shown) | Night | Day | Target |
 |---|---|---|---|
@@ -542,7 +543,7 @@ Computed by `design/tools/contrast.mjs` from tokens.json v1.3.0 (WCAG 2.2 relati
 | Terminal status bars — light slots on colored fills, dark slots on light fills | 9.67:1 | 4.56:1 | 4.5:1 |
 | Stream Deck key text + on-state glyphs | 7.86:1 | 5.07:1 | 4.5:1 |
 
-<details><summary>All 1079 pairs</summary>
+<details><summary>All 1093 pairs</summary>
 
 | Mode | Group | Foreground | Background | Ratio | Target |
 |---|---|---|---|---|---|
@@ -1009,6 +1010,14 @@ Computed by `design/tools/contrast.mjs` from tokens.json v1.3.0 (WCAG 2.2 relati
 | night | Terminal 256 tick | ascii vivid → 209 `#ff875f` | 256 surface 232 `#080808` | 8.47 | 3 |
 | night | Terminal 256 tick | ascii vivid → 209 `#ff875f` | 256 surface 233 `#121212` | 7.92 | 3 |
 | night | Terminal 256 tick | ascii vivid → 209 `#ff875f` | 256 surface 234 `#1c1c1c` | 7.21 | 3 |
+| night | Terminal 256 | fantasy ink → 147 `#afafff` | term bg `#0a0c12` | 9.68 | 4.5 |
+| night | Terminal 256 | fantasy ink → 147 `#afafff` | 256 surface 232 `#080808` | 9.92 | 4.5 |
+| night | Terminal 256 | fantasy ink → 147 `#afafff` | 256 surface 233 `#121212` | 9.28 | 4.5 |
+| night | Terminal 256 | fantasy ink → 147 `#afafff` | 256 surface 234 `#1c1c1c` | 8.44 | 4.5 |
+| night | Terminal 256 tick | fantasy vivid → 140 `#af87d7` | term bg `#0a0c12` | 6.77 | 3 |
+| night | Terminal 256 tick | fantasy vivid → 140 `#af87d7` | 256 surface 232 `#080808` | 6.93 | 3 |
+| night | Terminal 256 tick | fantasy vivid → 140 `#af87d7` | 256 surface 233 `#121212` | 6.49 | 3 |
+| night | Terminal 256 tick | fantasy vivid → 140 `#af87d7` | 256 surface 234 `#1c1c1c` | 5.90 | 3 |
 | night | Terminal 256 | ANSI 1 red → 210 `#ff8787` | term bg `#0a0c12` | 8.44 | 4.5 |
 | night | Terminal 256 | ANSI 1 red → 210 `#ff8787` | 256 surface 232 `#080808` | 8.65 | 4.5 |
 | night | Terminal 256 | ANSI 1 red → 210 `#ff8787` | 256 surface 233 `#121212` | 8.09 | 4.5 |
@@ -1540,6 +1549,12 @@ Computed by `design/tools/contrast.mjs` from tokens.json v1.3.0 (WCAG 2.2 relati
 | day | Terminal 256 tick | ascii vivid → 167 `#d75f5f` | term bg `#f8f7fb` | 3.46 | 3 |
 | day | Terminal 256 tick | ascii vivid → 167 `#d75f5f` | 256 surface 255 `#eeeeee` | 3.18 | 3 |
 | day | Terminal 256 tick | ascii vivid → 167 `#d75f5f` | 256 surface 15 `#ffffff` | 3.69 | 3 |
+| day | Terminal 256 | fantasy ink → 61 `#5f5faf` | term bg `#f8f7fb` | 5.26 | 4.5 |
+| day | Terminal 256 | fantasy ink → 61 `#5f5faf` | 256 surface 255 `#eeeeee` | 4.84 | 4.5 |
+| day | Terminal 256 | fantasy ink → 61 `#5f5faf` | 256 surface 15 `#ffffff` | 5.61 | 4.5 |
+| day | Terminal 256 tick | fantasy vivid → 98 `#875fd7` | term bg `#f8f7fb` | 4.24 | 3 |
+| day | Terminal 256 tick | fantasy vivid → 98 `#875fd7` | 256 surface 255 `#eeeeee` | 3.89 | 3 |
+| day | Terminal 256 tick | fantasy vivid → 98 `#875fd7` | 256 surface 15 `#ffffff` | 4.52 | 3 |
 | day | Terminal 256 | ANSI 0 black → 235 `#262626` | term bg `#f8f7fb` | 14.19 | 4.5 |
 | day | Terminal 256 | ANSI 0 black → 235 `#262626` | 256 surface 255 `#eeeeee` | 13.04 | 4.5 |
 | day | Terminal 256 | ANSI 0 black → 235 `#262626` | 256 surface 15 `#ffffff` | 15.13 | 4.5 |

@@ -95,6 +95,11 @@ export const GALLERIES = [
     blurb: '7-bit only — no Unicode, no color required. Runs on a VT100, a serial console, anything.',
     categories: ['ASCII Animations', 'ASCII Art', 'ASCII Spinners & Bars', 'Classics'],
   },
+  {
+    id: 'fantasy', title: 'Fantasy & RPG', icon: '✧',
+    blurb: 'Character sheets, party status, explorable rooms, glyph portraits and a changing world.',
+    categories: ['Characters & Parties', 'Rooms & Maps', 'World & Lore', 'Glyph Art'],
+  },
 ];
 
 export const GALLERY_IDS = GALLERIES.map((g) => g.id);
