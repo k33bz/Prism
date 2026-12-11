@@ -30,6 +30,8 @@ This is [k33bz/Prism](https://github.com/k33bz/Prism), a fork of [crazy54/Prism]
 - **From upstream's `main` (October 2026):** [Prism Control](./prism-control), its Game Link for Counter-Strike 2 and 136 new glyphs in Prism Deck, the Game Link demo page, and the nine Smart Deck preference tools in the MCP server, all by Jeremy Hall. The deck plugin id stays `com.k33bz.prism` here.
 - **From upstream's `main` (November 2026):** 256 more terminal facets (435 to 691, in the same 17 galleries) and the **New** filter on the Terminal and Stream Deck pages, by Jeremy Hall.
 - **From upstream's `main` (December 2026):** the 24 Prism Deck MCP tools, the `theme` / `snippet` / `wrapper` / `includeRefraction` options on five existing tools (all off by default), the Cloudflare terminal color themes, [`design/`](./design) and [`CHANGELOG.md`](./CHANGELOG.md), by Jeremy Hall.
+- **Staying in step with upstream.** [`.github/upstream-sync.json`](./.github/upstream-sync.json) records the last upstream commit brought over (the histories share no commits, so git cannot tell); a daily check ([`upstream-watch.yml`](./.github/workflows/upstream-watch.yml)) opens an issue, or fails with the list, when upstream has moved past it. Update the record in the same pull request as each sync.
+- **Checks before `main`.** Every branch push builds the site without publishing it ([`site-check.yml`](./.github/workflows/site-check.yml)); a merge to `main` publishes.
 
 Every facet records who introduced it (`author`: `crazy54` upstream, `k33bz` fork), so attribution travels with the catalog rather than living in this paragraph.
 
