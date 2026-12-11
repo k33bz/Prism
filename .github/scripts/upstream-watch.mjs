@@ -65,7 +65,9 @@ export function report(record, state) {
 /** Open, update or close the one tracking issue. Returns what it did; throws Error with .cannotWrite when the server refuses. */
 export async function track(wanted, { repoApi, repo, token, fetchImpl }) {
   const refuse = (r, what) => Object.assign(new Error(`cannot ${what} in ${repo}: HTTP ${r.status} ${r.text}`), { cannotWrite: true });
-  const list = await api(repoApi, `/repos/${repo}/issues?state=open&type=issues&per_page=100&limit=100`, { token, fetchImpl });
+  // No `type=issues` filter: Forgejo takes it, GitHub answers 422 to it. Both list pull requests here too, each
+  // marked with `pull_request`, and those are skipped below. (per_page is GitHub's page size, limit is Forgejo's.)
+  const list = await api(repoApi, `/repos/${repo}/issues?state=open&per_page=100&limit=100`, { token, fetchImpl });
   if (!list.ok) throw refuse(list, 'list issues');
   const mine = (list.json || []).filter((i) => !i.pull_request && String(i.title).startsWith(TITLE_PREFIX));
   const [current, ...extra] = mine;

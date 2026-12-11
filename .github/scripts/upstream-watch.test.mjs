@@ -18,6 +18,7 @@ function world({ ahead = 0, compareStatus = 200, issues = [], refuse = 0 } = {})
     const u = new URL(url); calls.push(`${method} ${u.pathname}`);
     if (u.pathname.includes('/compare/')) return compareStatus === 200 ? reply(200, { ahead_by: ahead, behind_by: 0, commits: Array.from({ length: ahead }, (_, k) => commit(k + 1)) }) : reply(compareStatus, { message: 'Not Found' });
     if (refuse) return reply(refuse, { message: 'no' });
+    if (u.searchParams.has('type')) return reply(422, { message: 'Validation Failed' });   // GitHub refuses ?type=issues
     if (method === 'GET') return reply(200, state.issues.filter((i) => i.state === 'open'));
     if (method === 'POST') { const i = { number: state.issues.length + 1, state: 'open', ...JSON.parse(body) }; state.issues.push(i); return reply(201, i); }
     const i = state.issues.find((x) => u.pathname.endsWith('/' + x.number)); Object.assign(i, JSON.parse(body)); return reply(200, i);
@@ -49,10 +50,10 @@ test('the same news twice leaves the issue alone; more commits update it; one co
   assert.match((await run(more)).out, /updated issue #1/); assert.match(more.state.issues[0].title, /5 new commits/); assert.equal(more.state.issues.length, 1);
   assert.equal(report(record, { ahead: 1, commits: [] }).title, `${TITLE_PREFIX} 1 new commit on up/stream main`);
 });
-test('caught up: the open issue is closed, other issues are not touched', async () => {
-  const w = world({ issues: [{ title: `${TITLE_PREFIX} 4 new commits on up/stream main`, body: 'x' }, { title: 'A bug', body: 'y' }] });
+test('caught up: the open issue is closed; other issues and pull requests are not touched', async () => {
+  const w = world({ issues: [{ title: `${TITLE_PREFIX} 4 new commits on up/stream main`, body: 'x' }, { title: 'A bug', body: 'y' }, { title: `${TITLE_PREFIX} a pull request that updates the record`, body: 'z', pull_request: { merged: false } }] });
   const r = await run(w); assert.equal(r.code, 0); assert.match(r.out, /closed #1/);
-  assert.deepEqual(w.state.issues.map((i) => i.state), ['closed', 'open']);
+  assert.deepEqual(w.state.issues.map((i) => i.state), ['closed', 'open', 'open']);
 });
 test('a dry run reports and writes nothing', async () => {
   const w = world({ ahead: 2 }); const r = await run(w, ['--dry-run']);
