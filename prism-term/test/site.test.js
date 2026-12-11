@@ -445,7 +445,10 @@ const islandIn = (html) => {
 /** An element carrying a build-filled stat hook: [, key, text]. */
 const HOOK = /<[a-z][a-z0-9-]*\b[^>]*\s(data-web-stat="[^"]*"|data-terminal-stat="[^"]*"|data-mcp-tools|data-prism-size)(?=[\s>=])[^>]*>([^<]*)</gi;
 
-test('build: full island in Prism.html, lean island on /terminal/, live numbers filled', { skip: !fs.existsSync(SITE_BUILD) && 'no website/build.mjs', timeout: 240000 }, async () => {
+// From a clean checkout the site build first makes the Stream Deck plugin and icon packs (prism-deck/plugin/dist is
+// git-ignored), which alone takes several minutes: about 6.5 minutes in all on an M-series Mac, over the 4 this
+// test used to allow. With dist already built it takes under 2.
+test('build: full island in Prism.html, lean island on /terminal/, live numbers filled', { skip: !fs.existsSync(SITE_BUILD) && 'no website/build.mjs', timeout: 900000 }, async () => {
   const out = tmpDir('site');
   // The build regenerates tracked files in website/assets/; it must not touch them when only line endings would differ.
   const assets = path.join(path.dirname(SITE_BUILD), 'assets');

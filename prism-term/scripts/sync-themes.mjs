@@ -166,7 +166,23 @@ function terminalSection() {
   return { source: `design/tokens.json${version}`, schemes, spectrum: spectrumFrom(json), galleries: galleriesFrom(json), prev };
 }
 
-const { THEMES, DEFAULT_THEME_ID } = await import(pathToFileURL(SRC).href);
+const { THEMES: REGISTRY } = await import(pathToFileURL(SRC).href);
+// ── the terminal's own choices, whatever the web catalog's registry says ─────
+// This fork's registry defaults to Cloudscape and lists the Prism themes last, as "Prism Dark" / "Prism Light".
+// The terminal keeps its own:
+//   · the default is Prism Night: the Prism themes are the only ones with a designed terminal scheme
+//     (TERMINAL_SCHEMES below), so every other theme is an approximation on a 16-color terminal;
+//   · the Prism themes come first, under the names the design language gives them;
+//   · a theme with a translucent token is left out (Liquid Glass has rgba() panels): a terminal cell has
+//     no alpha, and src/color.js would read the panel as opaque white.
+// With upstream's registry (Prism first, Night / Day, default prism-dark, no translucent themes) this changes nothing.
+const DEFAULT_THEME_ID = 'prism-dark';
+const TERMINAL_NAMES = { 'prism-dark': 'Prism Night', 'prism-light': 'Prism Day' };
+const opaque = (t) => KEYS.every((k) => /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i.test(String(t.tokens['--' + k])));
+const isPrism = (t) => t.ds === 'prism';
+const THEMES = [...REGISTRY.filter(isPrism), ...REGISTRY.filter((t) => !isPrism(t))]
+  .filter(opaque).map((t) => ({ ...t, name: TERMINAL_NAMES[t.id] || t.name }));
+if (!THEMES.some((t) => t.id === DEFAULT_THEME_ID)) throw new Error(`the registry has no ${DEFAULT_THEME_ID} theme for the terminal default`);
 let { source, schemes, spectrum, galleries, prev } = terminalSection();
 // Without tokens.json, keep the spectrum and gallery blocks already baked into src/themes.js.
 const prevBlock = (name) => {

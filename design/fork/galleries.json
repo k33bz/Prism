@@ -1,0 +1,33 @@
+{
+  "what": "This fork's own web galleries, which upstream's design/ does not know. website/scripts/sync-refraction.mjs reads this beside design/icons/icons.json and design/tokens.json; nothing else in design/ is changed, so upstream's design files keep merging cleanly.",
+  "icons_note": "Same format as design/icons/icons.json: 24 grid, 1.5 stroke, the f (facet fill) and a (accent) hooks. Drawn for this fork; not part of the upstream icon family or its terminal glyph table. On the landing page these win over an upstream icon of the same name (`diagrams` is upstream's alias of `arch`, which the terminal pages keep); on every other page upstream's wins.",
+  "icons": {
+    "aws": {
+      "viewBox": "0 0 24 24",
+      "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-width:var(--icon-stroke,1.5)\"><path class=\"f\" style=\"fill:var(--icon-fill,none);fill-opacity:var(--icon-fill-opacity,1)\" d=\"M7 18.5h10a3.75 3.75 0 0 0 .55-7.46A5.5 5.5 0 0 0 7.1 9.62 4.45 4.45 0 0 0 7 18.5Z\"/><path class=\"a\" style=\"stroke:var(--icon-accent,currentColor)\" d=\"M9.5 15.25h5\"/></g>"
+    },
+    "tables": {
+      "viewBox": "0 0 24 24",
+      "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-width:var(--icon-stroke,1.5)\"><rect class=\"f\" style=\"fill:var(--icon-fill,none);fill-opacity:var(--icon-fill-opacity,1)\" x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9.5h17M3.5 14.5h17M10 9.5v10\"/><path class=\"a\" style=\"stroke:var(--icon-accent,currentColor)\" d=\"M6.5 7h4\"/></g>"
+    },
+    "diagrams": {
+      "viewBox": "0 0 24 24",
+      "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-width:var(--icon-stroke,1.5)\"><path d=\"M3.5 12h12.5M6 6.5l3 5.5M11 6.5l3 5.5M6 17.5l3-5.5M11 17.5l3-5.5\"/><path class=\"f\" style=\"fill:var(--icon-fill,none);fill-opacity:var(--icon-fill-opacity,1)\" d=\"M16 8.5 20.5 12 16 15.5Z\"/></g>"
+    }
+  },
+  "web_note": "Spectral positions on the landing page (website/index.html). AWS Architecture sits between Architecture Diagrams (λ 563) and Callouts (λ 570); Tables & Data Layouts and Diagrams & Frameworks between Menus (λ 581) and Spectrums (λ 586). Their hues are interpolated from those neighbours in website/styles.css (\"This fork's extra galleries\"). The web gallery `diagrams` is not the terminal gallery `diagrams`, which shares Architecture Diagrams' λ 563.",
+  "web": {
+    "aws": {
+      "label": "AWS Architecture",
+      "lambda": "λ 566"
+    },
+    "tables": {
+      "label": "Tables & Data Layouts",
+      "lambda": "λ 583"
+    },
+    "diagrams": {
+      "label": "Diagrams & Frameworks",
+      "lambda": "λ 585"
+    }
+  }
+}

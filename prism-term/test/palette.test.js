@@ -57,9 +57,6 @@ test('src/themes.js is in step with the registry and design tokens (sync-themes 
   // A checkout without either (this fork's registry has no prism-dark yet) cannot regenerate it.
   if (!fs.existsSync(path.join(ROOT, '..', 'design', 'tokens.json'))) return t.skip('no design/tokens.json');
   if (!/id:\s*'prism-dark'/.test(fs.readFileSync(path.join(ROOT, '..', 'prism-mcp-server', 'utils', 'themes.js'), 'utf8'))) return t.skip('the theme registry has no prism-dark theme');
-  // This fork keeps upstream's snapshot (Prism Night / Day as the default) while its registry defaults to Cloudscape
-  // and carries extra packs, so regenerating would change the terminal's default theme.
-  if (!/DEFAULT_THEME_ID\s*=\s*'prism-dark'/.test(fs.readFileSync(path.join(ROOT, '..', 'prism-mcp-server', 'utils', 'themes.js'), 'utf8'))) return t.skip('fork registry: terminal themes stay upstream\'s snapshot');
   const out = execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'sync-themes.mjs'), '--check'], { encoding: 'utf8' });
   assert.match(out, /up to date/);
 });

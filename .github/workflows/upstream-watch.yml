@@ -1,0 +1,46 @@
+# Once a day, ask whether upstream (crazy54/Prism) has commits this fork has not brought over yet.
+# The two histories share no commits, so the fork records its sync point in
+# .github/upstream-sync.json, and .github/scripts/upstream-watch.mjs compares upstream's main with it.
+#
+# When upstream is ahead, the news goes into one issue in this repository ("Upstream sync: N new
+# commits …"), updated as upstream moves and closed when the record catches up. Where the issue
+# cannot be written the run fails instead and prints the list, so a red "Upstream watch" run means
+# "there is something to sync", not "this workflow is broken":
+#   - Forgejo (the primary repo): the job's own token may not be allowed to write issues. If so,
+#     add a repository secret UPSTREAM_WATCH_TOKEN holding a token with write:issue.
+#   - GitHub (the mirror): issues are turned off there, so it is always the red run. GitHub also
+#     stops scheduled workflows after 60 days without a push, so Forgejo's run is the one to rely on.
+#
+# A push that changes the record or this check runs it too: on main for real (after a sync, that is
+# what closes the issue), on any other branch as a dry run.
+name: Upstream watch
+on:
+  schedule:
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/upstream-sync.json
+      - .github/scripts/upstream-watch.mjs
+      - .github/scripts/upstream-watch.test.mjs
+      - .github/workflows/upstream-watch.yml
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test .github/scripts/upstream-watch.test.mjs
+      - name: Compare with upstream
+        env:
+          REPO_API: ${{ github.api_url }}
+          REPO: ${{ github.repository }}
+          REPO_TOKEN: ${{ secrets.UPSTREAM_WATCH_TOKEN || github.token }}
+          UPSTREAM_TOKEN: ${{ github.server_url == 'https://github.com' && github.token || '' }}
+        run: node .github/scripts/upstream-watch.mjs ${{ github.ref != 'refs/heads/main' && '--dry-run' || '' }}

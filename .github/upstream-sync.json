@@ -1,0 +1,7 @@
+{
+  "what": "Where this fork stands against upstream. `synced` is the last upstream commit whose changes are in this fork's main. The histories share no commits, so git cannot tell: update this by hand in the same pull request as each sync. .github/workflows/upstream-watch.yml reads it.",
+  "repository": "crazy54/Prism",
+  "branch": "main",
+  "synced": "6967691ba664fd4c8046af3214679202a35f16ef",
+  "date": "2026-12-10"
+}
